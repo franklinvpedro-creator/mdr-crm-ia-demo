@@ -1,0 +1,602 @@
+/* Ajustes da reunião de 13/11 (CRM comercial). Base funcional; o acabamento visual fica com o Codex. Autor: Pedro. */
+.rn-cap {
+  display: grid;
+  gap: 8px;
+  margin: 4px 0 16px;
+}
+.rn-cap-linha {
+  display: grid;
+  grid-template-columns: 64px minmax(80px, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.rn-cap-linha small {
+  color: var(--muted);
+}
+.rn-barra {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--vd-trilho-barra, var(--line-soft));
+  overflow: hidden;
+}
+.rn-barra i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--vd-menta, var(--primary));
+}
+.rn-aviso {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 12px 14px;
+  margin: 0 0 16px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 12px;
+  background: var(--vd-chip, var(--surface-soft));
+  font-size: 13px;
+  line-height: 1.55;
+}
+.rn-aviso p {
+  margin: 0;
+  max-width: 64ch;
+}
+.rn-nota {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--vd-texto-2, var(--muted));
+  margin: 12px 0 0;
+}
+.rn-nota .pill {
+  margin-right: 6px;
+}
+.rn-tempo {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.rn-tempo.ok {
+  color: var(--vd-menta-texto, var(--primary));
+}
+.rn-tempo.atencao {
+  color: var(--amber);
+}
+.rn-tempo.estourou {
+  color: var(--danger);
+}
+.rn-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.rn-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rn-sub {
+  font-size: 14px;
+  margin: 18px 0 8px;
+}
+.rn-abas {
+  margin-bottom: 14px;
+}
+.rn-painel .panel-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rn-painel .panel-head h2 svg {
+  flex: none;
+  color: var(--vd-menta-texto, var(--primary));
+}
+.rn-painel .panel-head .pill {
+  white-space: nowrap;
+}
+.rn-grade-agenda td,
+.rn-grade-agenda th {
+  text-align: center;
+  white-space: nowrap;
+}
+.rn-grade-agenda td:first-child {
+  text-align: left;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.rn-grade-agenda td.ocupado {
+  background: var(--vd-chip, var(--surface-soft));
+  font-weight: 600;
+}
+.rn-grade-agenda td.livre {
+  color: var(--vd-menta-texto, var(--primary));
+}
+.rn-grade-agenda td.passou {
+  opacity: 0.4;
+}
+.rn-livres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.rn-livres .btn.on {
+  outline: 2px solid var(--vd-menta, var(--primary));
+}
+/* Fase 6: indicações em três categorias. */
+.rn-ind-resumo {
+  margin: 0 0 14px;
+}
+.rn-ind-card {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 12px;
+  background: var(--vd-chip, var(--surface-soft));
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.rn-ind-card span {
+  font-size: 13px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-ind-card b {
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.rn-ind-card small {
+  font-size: 12px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-ind-card.on {
+  border-color: var(--vd-menta, var(--primary));
+}
+.rn-ind-card:focus-visible {
+  outline: 2px solid var(--vd-menta, var(--primary));
+  outline-offset: 2px;
+}
+/* Fase 7: Social Seller. */
+.rn-roteiro {
+  list-style: none;
+  counter-reset: passo;
+  display: grid;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.rn-roteiro li {
+  counter-increment: passo;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  align-items: baseline;
+  padding: 10px 12px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 12px;
+  font-size: 13px;
+}
+.rn-roteiro li::before {
+  content: counter(passo);
+  grid-row: 1 / span 2;
+  font-weight: 600;
+  color: var(--vd-menta-texto, var(--primary));
+}
+.rn-roteiro li small {
+  grid-column: 2;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-roteiro-n {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.rn-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  align-self: end;
+  padding-bottom: 10px;
+}
+.rn-social .rn-grade {
+  margin-bottom: 14px;
+}
+/* Fase 8: respostas que não batem, Instagram na lista, ficha em abas. */
+.cv-inc {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.cv-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  color: var(--vd-texto-2, var(--muted));
+}
+.cv-ig svg {
+  width: 12px;
+  height: 12px;
+}
+.rn-ficha-abas {
+  margin: 0 0 14px;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+/* Abas dentro de modais ficam fora do .shell: sublinhado em vez de pílula, como nas telas (vale para a ficha e o editor de scripts). */
+[role="dialog"] .tabbar > .vd-thumb {
+  top: auto !important;
+  bottom: -1px;
+  height: 2px !important;
+  border-radius: 2px;
+  box-shadow: 0 0 12px #6ee0a1aa;
+}
+[role="dialog"] .tabbar button.active {
+  border-bottom-color: transparent;
+}
+/* Fase 10: discador (Ligações) e aba Social Seller. */
+.rn-lg-controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.rn-lg-contagem {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-contagem b {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  margin-right: 4px;
+}
+.rn-lg-chamando {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  margin: 0 0 14px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 14px;
+  background: var(--vd-chip, var(--surface-soft));
+  font-size: 14px;
+}
+.rn-lg-chamando small {
+  display: block;
+  font-size: 12px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-toque {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: var(--vd-menta-texto, var(--primary));
+  background: var(--primary-soft);
+  animation: rn-toque 1.4s ease-out infinite;
+}
+@keyframes rn-toque {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--vd-menta, var(--primary)) 55%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 14px transparent;
+  }
+}
+.rn-lg-ficha {
+  margin: 0 0 16px;
+  padding: 16px;
+  border: 1px solid var(--vd-menta, var(--primary));
+  border-radius: 16px;
+  background: var(--vd-chip, var(--surface-soft));
+}
+.rn-lg-ficha-topo {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+.rn-lg-ficha-topo h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 18px;
+}
+.rn-lg-ficha-topo p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-tempo {
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--vd-menta-texto, var(--primary));
+}
+.rn-lg-porque {
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.rn-lg-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+}
+.rn-lg-bloco {
+  padding: 12px 14px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 12px;
+  background: var(--vd-card, var(--surface));
+  font-size: 13px;
+  line-height: 1.5;
+}
+.rn-lg-bloco h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.rn-lg-bloco p {
+  margin: 0 0 6px;
+}
+.rn-lg-bloco dl {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0 0;
+}
+.rn-lg-bloco dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+.rn-lg-bloco dt {
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-bloco dd {
+  margin: 0;
+}
+.rn-lg-largo {
+  grid-column: span 2;
+}
+.rn-lg-bant,
+.rn-lg-lista {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  margin: 0 0 6px;
+  padding: 0;
+}
+.rn-lg-bant li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rn-lg-lista small {
+  display: block;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-roteiro {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 20px;
+}
+.rn-lg-resultado {
+  margin-top: 14px;
+}
+.rn-lg-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.rn-lg-pos p {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.rn-lg-pos p svg {
+  flex: none;
+  margin-top: 3px;
+}
+.rn-lg-fila {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.rn-lg-fila li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 12px;
+  font-size: 13px;
+}
+.rn-lg-fila li.on {
+  border-color: var(--vd-menta, var(--primary));
+}
+.rn-lg-n {
+  font-variant-numeric: tabular-nums;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-quem small {
+  display: block;
+  font-size: 12px;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-fora {
+  font-size: 13px;
+}
+.rn-lg-fora summary {
+  cursor: pointer;
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-lg-fora ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 4px 16px;
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+.rn-lg-fora small {
+  color: var(--vd-texto-2, var(--muted));
+}
+.rn-ss-funil {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(200px, 1fr));
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+.rn-ss-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 14px;
+  background: var(--vd-chip, var(--surface-soft));
+}
+.rn-ss-coluna-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14px;
+}
+.rn-ss-coluna > small {
+  font-size: 12px;
+}
+.rn-ss-coluna ul {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+}
+.rn-ss-coluna li {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  padding: 9px 10px;
+  border: 1px solid var(--vd-chip-borda, var(--line));
+  border-radius: 10px;
+  background: var(--vd-card, var(--surface));
+  font-size: 13px;
+}
+.rn-ss-coluna li.rn-ss-vazio {
+  color: var(--vd-texto-2, var(--muted));
+  background: transparent;
+  border-style: dashed;
+}
+.rn-ss-quem {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+.rn-ss-quem small {
+  font-size: 12px;
+  color: var(--vd-texto-2, var(--muted));
+  overflow-wrap: anywhere;
+}
+.rn-ss-crm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 12px;
+}
+@media (max-width: 900px) {
+  .rn-lg-largo {
+    grid-column: auto;
+  }
+  .rn-lg-ficha-topo {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .rn-lg-tempo {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rn-lg-toque {
+    animation: none;
+  }
+}
+.rn-lg-prova {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--vd-chip-borda, var(--line));
+}
+/* Fase 10: o menu ganhou Ligações e Social Seller (11 itens). Linhas um pouco mais baixas para caber sem rolar. */
+html[data-visual] .shell .sidebar nav.nav {
+  gap: 3px;
+  grid-auto-rows: 42px;
+}
+html[data-visual] .shell .sidebar nav.nav > button {
+  height: 42px;
+  min-height: 42px;
+}
+@media (max-height: 900px) {
+  html[data-visual] .shell .sidebar nav.nav {
+    gap: 2px;
+    grid-auto-rows: 38px;
+  }
+  html[data-visual] .shell .sidebar nav.nav > button {
+    height: 38px;
+    min-height: 38px;
+  }
+}
+/* No vidro original, o rodapé do menu compacta em telas baixas, como no Esmeralda. */
+@media (max-height: 900px) {
+  html[data-visual="verdelo"] .shell .sidebar {
+    padding-block: 14px 10px;
+  }
+  html[data-visual="verdelo"] .shell .sidebar .brand {
+    margin-bottom: 12px;
+  }
+  html[data-visual="verdelo"] .shell .sidebar .sidebar-bottom {
+    padding-top: 12px;
+    gap: 0;
+  }
+  html[data-visual="verdelo"] .shell .sidebar .sidebar-bottom .btn {
+    min-height: 30px;
+    padding-block: 5px;
+  }
+  html[data-visual="verdelo"] .shell .sidebar .offline {
+    margin-top: 0;
+    padding-block: 8px;
+  }
+  html[data-visual="verdelo"] .shell .sidebar .user {
+    padding-top: 10px;
+  }
+}

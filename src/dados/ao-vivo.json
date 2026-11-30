@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L-0021-V001",
+    "lead_id": "L-0021",
+    "tipo": "mensagem",
+    "em": "2026-11-12T18:08:00-03:00",
+    "canal": "whatsapp",
+    "direcao": "entrada",
+    "autor": { "id": "L-0021", "nome": "Ravi Campoverde", "papel": "lead" },
+    "texto": "Oi! Desculpa a demora, plantão puxado. Quero reduzir dois plantões até março. Como funciona?"
+  },
+  {
+    "id": "L-0005-V001",
+    "lead_id": "L-0005",
+    "tipo": "mensagem",
+    "em": "2026-11-12T18:21:00-03:00",
+    "canal": "whatsapp",
+    "direcao": "entrada",
+    "autor": { "id": "L-0005", "nome": "Elisa Rioalto", "papel": "lead" },
+    "texto": "Oi, Lia! Só vi agora, desculpa. Quero retomar sim. Meu marido quer entender junto."
+  },
+  {
+    "id": "L-0012-V001",
+    "lead_id": "L-0012",
+    "tipo": "mensagem",
+    "em": "2026-11-12T18:27:00-03:00",
+    "canal": "whatsapp",
+    "direcao": "entrada",
+    "autor": { "id": "L-0012", "nome": "Luan Pedraluz", "papel": "lead" },
+    "texto": "Falei com meu sócio hoje. Ele topa participar de uma conversa. Pode ser quinta à tarde?"
+  }
+]

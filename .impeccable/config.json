@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "space grotesk",
+        "files": [
+          "src/redesign.css"
+        ],
+        "createdAt": "2026-11-13T00:48:06.213Z",
+        "reason": "Codex: Space Grotesk foi herdada do CRM MDR, conforme docs/LEITURA-DO-CRM.md:15 e a exigencia do usuario de preservar a identidade do sistema; uso intencional nos indicadores e no funil."
+      }
+    ]
+  }
+}

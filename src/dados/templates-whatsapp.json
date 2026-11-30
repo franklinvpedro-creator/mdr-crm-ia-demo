@@ -1,0 +1,30 @@
+[
+  {
+    "id": "tpl-no-show",
+    "nome": "reabertura_no_show",
+    "segmento": "no_show",
+    "status": "aprovado",
+    "texto": "E aí, {{1}}, beleza? Sentimos sua falta na nossa conversa. Se quiser marcar outro horário, é só me responder por aqui."
+  },
+  {
+    "id": "tpl-perdido",
+    "nome": "reabertura_perdido",
+    "segmento": "perdido",
+    "status": "aprovado",
+    "texto": "E aí, {{1}}, beleza? Faz um tempo que conversamos sobre a sua rotina. Se o seu momento mudou, posso te ouvir de novo. É só responder."
+  },
+  {
+    "id": "tpl-sem-resposta",
+    "nome": "reabertura_sem_resposta",
+    "segmento": "sem_resposta",
+    "status": "aprovado",
+    "texto": "E aí, {{1}}, beleza? Aqui é a {{2}}, do MDR. Ainda faz sentido conversarmos sobre a sua agenda?"
+  },
+  {
+    "id": "tpl-follow-up",
+    "nome": "reabertura_follow_up",
+    "segmento": "follow_up_parado",
+    "status": "em análise",
+    "texto": "E aí, {{1}}, beleza? Ficou alguma dúvida da nossa última conversa?"
+  }
+]

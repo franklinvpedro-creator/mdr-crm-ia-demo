@@ -1,0 +1,129 @@
+{
+  "lead_id": "L-0008",
+  "analisado_em": "2026-11-12T11:16:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "necessidade": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "prazo": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      }
+    },
+    "decisores": [],
+    "dor": {
+      "texto": "",
+      "trecho": ""
+    },
+    "desejo": {
+      "texto": "",
+      "trecho": ""
+    },
+    "objecoes": [],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "",
+      "data": "",
+      "trecho": ""
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "fez",
+      "observacao": "Nenhum contato foi feito após o pedido; próximos disparos bloqueados.",
+      "trecho": "Por favor, não me mande mais mensagens. Quero que pare o contato."
+    }
+  ]
+}

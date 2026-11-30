@@ -1,0 +1,205 @@
+/* Assinatura original e segunda opção. Autor: Pedro.
+   O escopo data-visual preserva a versão Verdelo já aprovada. */
+:root { --font-brand: "Michroma", sans-serif; }
+.shell .brand-mark {
+  display: block;
+  font-family: var(--font-brand);
+  font-weight: 400;
+  font-size: 27px;
+  letter-spacing: -.04em;
+  line-height: 1.4;
+  color: var(--vd-menta);
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  padding: 0;
+  flex: none;
+}
+.shell .brand { gap: 10px; }
+.shell.sidebar-collapsed .brand-mark { font-size: 13px; }
+@media (max-width: 1320px) {
+  .shell:not(.sidebar-collapsed) .brand-mark { font-size: 25px; }
+  .shell:not(.sidebar-collapsed) .brand { gap: 8px; }
+}
+
+/* A comparação pertence às preferências, sem ocupar a área de trabalho. */
+.visual-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.visual-options button {
+  display: grid; gap: 7px; padding: 12px; text-align: left;
+  color: var(--text); background: var(--surface-soft);
+  border: 1px solid var(--line); border-radius: 16px;
+}
+.visual-options button.selected { border-color: var(--primary); background: var(--primary-soft); }
+.visual-options button > span:last-child { font-size: 12px; color: var(--muted); }
+.visual-sample { display: grid; grid-template-columns: 24% 1fr 1fr; height: 58px; gap: 5px; padding: 7px; border-radius: 9px; }
+.visual-sample i { border-radius: 4px; }
+.sample-verdelo { background: #485c4b; border: 1px solid #779d83; }
+.sample-verdelo i { background: #b2d5bc22; border: 1px solid #c5e4ce33; }
+.sample-verdelo i:first-child { background: #6ee0a147; }
+.sample-esmeralda { background: #071e17; border: 1px solid #2b6650; gap: 7px; }
+.sample-esmeralda i { background: #173d30; border: 1px solid #38745a; }
+.sample-esmeralda i:first-child { background: #06140f; border-color: #2b6650; }
+.visual-options button:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
+
+html[data-visual="esmeralda"] {
+  --vd-gap: 22px;
+  --vd-raio-janela: 24px;
+  --vd-raio-card: 18px;
+  --vd-raio-btn: 10px;
+  --es-gutter: 12px;
+  --es-sidebar: #071b15f0;
+  --es-sidebar-line: #b6f3d323;
+  --es-main: rgba(8, 30, 23, calc(.52 + var(--vd-frost) * .22));
+  --es-selected: #154e36;
+  --es-selected-text: #90edba;
+  --es-stroke: #bbf9d82b;
+  --es-metric: #0a271c;
+  --es-chat: #10291f;
+  --es-shadow: 0 16px 48px -22px #00000080;
+}
+html[data-visual="esmeralda"][data-theme="dark"] {
+  --surface: #10291f;
+  --surface-2: #142f25;
+  --surface-soft: #10261e;
+  --line: #2c4a3a;
+  --muted: #acc3b6;
+  --text: #f0f7f2;
+  --primary: #7ae5ab;
+  --vd-texto: #f0f7f2;
+  --vd-texto-2: #b5cec0;
+  --vd-menta: #7ae5ab;
+  --vd-menta-texto: #a0f0c2;
+  --vd-menta-claro: #a0efc0;
+  --vd-menta-escuro: #5ad996;
+  --vd-card: rgba(9, 32, 23, calc(.60 + var(--vd-frost) * .22));
+  --vd-card-brilho: none;
+  --vd-chip: #d0ffe60b;
+  --vd-chip-hover: #d0ffe618;
+  --vd-linha-suave: #b6f3d31f;
+  --vd-chanfro: inset 0 0 0 1px #b6f3d324, inset 0 1px 0 #d5ffe52b, 0 10px 28px -24px #00000099;
+  --vd-veu-dentro: rgba(8, 30, 23, calc(.52 + var(--vd-frost) * .22));
+  --outgoing: #204f36;
+}
+html[data-visual="esmeralda"][data-theme="light"] {
+  --es-sidebar: #f5fbf7f2;
+  --es-sidebar-line: #18593930;
+  --es-main: rgba(242, 250, 245, calc(.62 + var(--vd-frost) * .22));
+  --es-selected: #d0eddb;
+  --es-selected-text: #0d5d38;
+  --es-stroke: #24664030;
+  --es-metric: #e5f2e9;
+  --es-chat: #ffffff;
+  --es-shadow: 0 16px 48px -22px #1b4a3540;
+  --vd-card: rgba(255, 255, 255, calc(.68 + var(--vd-frost) * .2));
+  --vd-card-brilho: none;
+  --vd-chanfro: inset 0 0 0 1px #24664026, 0 6px 20px -18px #1b4a3533;
+  --vd-texto-2: #3d594a;
+}
+
+/* Duas peças independentes, com a mesma fotografia contínua atrás. */
+html[data-visual="esmeralda"] .vd-janela {
+  left: calc(var(--vd-gap) + 232px + var(--es-gutter));
+  box-shadow: var(--es-shadow);
+  transition: left 360ms var(--vd-ease);
+}
+html[data-visual="esmeralda"]:has(.sidebar-collapsed) .vd-janela {
+  left: calc(var(--vd-gap) + 76px + var(--es-gutter));
+}
+html[data-visual="esmeralda"] .vd-janela .vd-cena { inset: 0; }
+html[data-visual="esmeralda"] .vd-janela::after {
+  background: var(--es-main);
+  box-shadow: inset 0 0 0 1px var(--es-stroke), inset 0 1px 0 #e4ffee30;
+}
+html[data-visual="esmeralda"] .shell .sidebar {
+  border-radius: 24px;
+  border: 1px solid var(--es-sidebar-line);
+  background: var(--es-sidebar);
+  box-shadow: var(--es-shadow);
+  padding-top: 23px;
+}
+html[data-visual="esmeralda"] .shell .main {
+  margin-left: calc(var(--nav-width) + var(--vd-gap) + var(--es-gutter));
+  border-radius: 24px;
+}
+html[data-visual="esmeralda"] .shell .brand { margin-bottom: 28px; }
+html[data-visual="esmeralda"] .shell .sidebar-toggle { top: 27px; }
+html[data-visual="esmeralda"] .shell.sidebar-collapsed .sidebar-toggle { top: auto; }
+html[data-visual="esmeralda"] .shell.sidebar-collapsed .brand { margin-bottom: 14px; }
+html[data-visual="esmeralda"] .shell .sidebar .nav { gap: 8px; }
+html[data-visual="esmeralda"] .vd-navpill {
+  background: var(--es-selected);
+  border: 1px solid var(--es-stroke);
+  box-shadow: inset 0 1px 0 #c7ffe51c, 0 8px 20px -14px #00000080;
+  border-radius: 12px;
+}
+html[data-visual="esmeralda"] .shell .sidebar .nav button.active { color: var(--es-selected-text); }
+html[data-visual="esmeralda"] .shell .sidebar .nav button.active .nav-badge { color: #092418; background: #7ae5ab; }
+html[data-visual="esmeralda"] .shell .sidebar .offline { border-radius: 10px; box-shadow: none; background: transparent; }
+html[data-visual="esmeralda"] .shell .sidebar .user { border-top: 1px solid var(--es-stroke); padding-top: 18px; }
+html[data-visual="esmeralda"] .shell .sidebar .avatar.gold { background: var(--es-selected); color: var(--es-selected-text); border-radius: 12px; }
+
+html[data-visual="esmeralda"] .shell .main .topbar { height: 65px; border-bottom: 1px solid var(--vd-linha-suave); }
+html[data-visual="esmeralda"] .shell .page { padding-top: 24px; }
+html[data-visual="esmeralda"] .shell .page-heading { margin-bottom: 22px; }
+html[data-visual="esmeralda"] .shell .page-heading h1 { font-size: clamp(30px, 2.7vw, 39px); letter-spacing: -.035em; }
+html[data-visual="esmeralda"] .shell .summary-line {
+  gap: 0; padding: 8px 0; margin-bottom: 20px;
+  background: var(--es-metric); box-shadow: var(--vd-chanfro); border-radius: 18px;
+}
+html[data-visual="esmeralda"] .shell .summary-line > div {
+  background: transparent; box-shadow: none; border-radius: 0;
+  min-height: 96px; padding: 16px 22px;
+}
+html[data-visual="esmeralda"] .shell .summary-line > div + div { border-left: 1px solid var(--es-stroke); }
+html[data-visual="esmeralda"] .shell .summary-line > div > strong { font-size: clamp(28px, 2.5vw, 36px); font-weight: 500; }
+html[data-visual="esmeralda"] .shell .summary-line .vd-tile { background: transparent; box-shadow: none; width: 26px; height: 26px; right: 16px; }
+html[data-visual="esmeralda"] .shell .summary-line .vd-tile svg { width: 19px; height: 19px; }
+html[data-visual="esmeralda"] .shell .panel-head h2 { font-size: 18px; }
+html[data-visual="esmeralda"] .shell :is(.panel, .queue) { padding: 20px 22px; }
+html[data-visual="esmeralda"] .shell .vc-activity { background-color: var(--vd-card); }
+html[data-visual="esmeralda"] .shell .vc-origins { background-color: var(--es-metric); }
+html[data-visual="esmeralda"] .shell .vc-origin-list small { font-size: 11px; }
+html[data-visual="esmeralda"] .shell .activity-total strong { font-size: 36px; font-weight: 500; }
+html[data-visual="esmeralda"] .shell .vc-donut-center strong { font-size: 40px; font-weight: 500; }
+html[data-visual="esmeralda"] .shell :is(.funnel-step, .cv-card, .sc-prev-box, .sc-ck-g, .rs-lado) { border-radius: 12px; }
+html[data-visual="esmeralda"] .shell .column { background: var(--vd-card); border-radius: 18px; }
+html[data-visual="esmeralda"] .shell .lead-card { background: var(--es-chat); border-radius: 12px; }
+html[data-visual="esmeralda"] .shell .lead-card:hover { background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--primary); }
+
+/* A leitura da conversa recebe base estável; a foto fica no entorno. */
+html[data-visual="esmeralda"] .shell .cv { padding: 14px; gap: 12px; }
+html[data-visual="esmeralda"] .shell :is(.cv-list, .cv-chat, .cv-cop) { background: var(--vd-card); border-radius: 18px; }
+html[data-visual="esmeralda"] .shell .cv-row.on { background: var(--es-selected); }
+html[data-visual="esmeralda"] .shell .cv-msg.in { background: var(--es-chat); box-shadow: inset 0 0 0 1px var(--es-stroke); }
+html[data-visual="esmeralda"] .shell .cv-msg.out { background: var(--outgoing); box-shadow: inset 0 0 0 1px var(--es-stroke); }
+html[data-visual="esmeralda"] .shell .cv-hero { background: var(--es-selected); box-shadow: inset 0 0 0 1px var(--es-stroke); }
+html[data-visual="esmeralda"] .shell .cv-hero :is(.cv-hero-k, .cv-hero-s, .cv-hero-canal, .cv-hero-h) { color: var(--es-selected-text); }
+html[data-visual="esmeralda"] .shell .cv-hero .g { color: var(--es-selected-text); background: transparent; box-shadow: inset 0 0 0 1px var(--es-stroke); }
+html[data-visual="esmeralda"] .shell :is(.pp-table thead, .sc-table thead) { background: var(--es-metric); }
+html[data-visual="esmeralda"] .vd-tela-entra { animation-name: es-revelar; animation-duration: 480ms; }
+@keyframes es-revelar { from { opacity: .6; clip-path: inset(0 0 2% 0 round 18px); transform: translateY(5px); } to { opacity: 1; clip-path: inset(0 round 18px); transform: none; } }
+
+@media (max-width: 1320px) {
+  html[data-visual="esmeralda"] { --vd-gap: 16px; --es-gutter: 10px; }
+  html[data-visual="esmeralda"] .vd-janela { left: calc(var(--vd-gap) + 212px + var(--es-gutter)); }
+  html[data-visual="esmeralda"] .shell .summary-line > div { padding: 16px; }
+  html[data-visual="esmeralda"] .shell .summary-line > div > strong { font-size: 28px; }
+  html[data-visual="esmeralda"] .shell :is(.panel, .queue) { padding: 18px; }
+}
+@media (max-height: 900px) {
+  html[data-visual="esmeralda"] .shell .sidebar { padding-block: 14px 10px; }
+  html[data-visual="esmeralda"] .shell .brand { margin-bottom: 12px; }
+  html[data-visual="esmeralda"] .shell .sidebar .nav { gap: 3px; grid-auto-rows: 40px; }
+  html[data-visual="esmeralda"] .shell .sidebar .nav button { height: 40px; min-height: 40px; }
+  html[data-visual="esmeralda"] .shell .sidebar .sidebar-bottom { padding-top: 12px; gap: 0; }
+  html[data-visual="esmeralda"] .shell .sidebar-bottom .btn { min-height: 30px; padding-block: 5px; }
+  html[data-visual="esmeralda"] .shell .sidebar .offline { margin-top: 0; padding-block: 8px; }
+  html[data-visual="esmeralda"] .shell .sidebar .user { padding-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-visual="esmeralda"] .vd-janela,
+  html[data-visual="esmeralda"] .vd-tela-entra { transition: none; animation: none; }
+}

@@ -1,0 +1,753 @@
+{
+  "autor": "Pedro",
+  "checks": [
+    {
+      "name": "esmeralda total inicial",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-1\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-1\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-1\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "operação não mistura SDR",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-1\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "operação não mistura SDR",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"hoje\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"hoje\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"hoje\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"hoje\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"  luan pedraluz  \"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"  luan pedraluz  \"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"  luan pedraluz  \"} Operação",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"  luan pedraluz  \"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"pessoa que não existe\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Visão geral",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"pessoa que não existe\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"pessoa que não existe\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Operação",
+      "pass": true
+    },
+    {
+      "name": "esmeralda recorte {\"busca\":\"pessoa que não existe\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Aquisição",
+      "pass": true
+    },
+    {
+      "name": "setas selecionam área",
+      "pass": true
+    },
+    {
+      "name": "funil herda SDR",
+      "pass": true
+    },
+    {
+      "name": "funil e painel mesmo recorte",
+      "pass": true
+    },
+    {
+      "name": "aba do painel preservada",
+      "pass": true
+    },
+    {
+      "name": "perda abre conversa verificável",
+      "pass": true
+    },
+    {
+      "name": "volta ao contexto de investigação",
+      "pass": true
+    },
+    {
+      "name": "busca de atendimento preservada",
+      "pass": true
+    },
+    {
+      "name": "rascunho preservado",
+      "pass": true
+    },
+    {
+      "name": "lista vazia explica conversa fora do filtro",
+      "pass": true
+    },
+    {
+      "name": "recupera lista vazia",
+      "pass": true
+    },
+    {
+      "name": "busca da fila preservada",
+      "pass": true
+    },
+    {
+      "name": "limpeza da fila funciona",
+      "pass": true
+    },
+    {
+      "name": "fila antecede agenda",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 1",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 2",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 3",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 4",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 5",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 6",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 7",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 8",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 9",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 10",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 11",
+      "pass": true
+    },
+    {
+      "name": "esmeralda ciclo 12",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Painel de growth 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Funil de leads 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Conversas 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Prospecção 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Painel de growth 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Funil de leads 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Conversas 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Prospecção 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Painel de growth 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Funil de leads 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Conversas 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Prospecção 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Painel de growth 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Funil de leads 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Conversas 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "esmeralda Prospecção 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "gráfico de equipe disponível após aba",
+      "pass": true
+    },
+    {
+      "name": "reiniciar limpa busca",
+      "pass": true
+    },
+    {
+      "name": "reiniciar limpa rascunho",
+      "pass": true
+    },
+    {
+      "name": "vidro total inicial",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-1\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-1\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-1\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "operação não mistura SDR",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-1\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "operação não mistura SDR",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"sdr\":\"sdr-2\",\"origem\":\"Tráfego\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"hoje\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"hoje\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"hoje\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"hoje\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"periodo\":\"7dias\",\"etapa\":\"novo\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"  luan pedraluz  \"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"  luan pedraluz  \"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"  luan pedraluz  \"} Operação",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"  luan pedraluz  \"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"pessoa que não existe\"} Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Visão geral",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"pessoa que não existe\"} Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Equipe e perdas",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"pessoa que não existe\"} Operação",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Operação",
+      "pass": true
+    },
+    {
+      "name": "vidro recorte {\"busca\":\"pessoa que não existe\"} Aquisição",
+      "pass": true
+    },
+    {
+      "name": "vazio tem recuperação Aquisição",
+      "pass": true
+    },
+    {
+      "name": "setas selecionam área",
+      "pass": true
+    },
+    {
+      "name": "funil herda SDR",
+      "pass": true
+    },
+    {
+      "name": "funil e painel mesmo recorte",
+      "pass": true
+    },
+    {
+      "name": "aba do painel preservada",
+      "pass": true
+    },
+    {
+      "name": "perda abre conversa verificável",
+      "pass": true
+    },
+    {
+      "name": "volta ao contexto de investigação",
+      "pass": true
+    },
+    {
+      "name": "busca de atendimento preservada",
+      "pass": true
+    },
+    {
+      "name": "rascunho preservado",
+      "pass": true
+    },
+    {
+      "name": "lista vazia explica conversa fora do filtro",
+      "pass": true
+    },
+    {
+      "name": "recupera lista vazia",
+      "pass": true
+    },
+    {
+      "name": "busca da fila preservada",
+      "pass": true
+    },
+    {
+      "name": "limpeza da fila funciona",
+      "pass": true
+    },
+    {
+      "name": "fila antecede agenda",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 1",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 2",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 3",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 4",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 5",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 6",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 7",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 8",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 9",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 10",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 11",
+      "pass": true
+    },
+    {
+      "name": "vidro ciclo 12",
+      "pass": true
+    },
+    {
+      "name": "vidro Painel de growth 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Funil de leads 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Conversas 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Prospecção 1280 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Painel de growth 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Funil de leads 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Conversas 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Prospecção 1280 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Painel de growth 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Funil de leads 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Conversas 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Prospecção 1440 light sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Painel de growth 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Funil de leads 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Conversas 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "vidro Prospecção 1440 dark sem overflow global",
+      "pass": true
+    },
+    {
+      "name": "selo de demonstração",
+      "pass": true
+    },
+    {
+      "name": "gráfico de equipe disponível após aba",
+      "pass": true
+    },
+    {
+      "name": "reiniciar limpa busca",
+      "pass": true
+    },
+    {
+      "name": "reiniciar limpa rascunho",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "prints": [
+    "docs/prints/gestao/esmeralda-Painel-de-growth-light.png",
+    "docs/prints/gestao/esmeralda-Funil-de-leads-light.png",
+    "docs/prints/gestao/esmeralda-Conversas-light.png",
+    "docs/prints/gestao/esmeralda-Prospecção-light.png",
+    "docs/prints/gestao/esmeralda-Painel-de-growth-dark.png",
+    "docs/prints/gestao/esmeralda-Funil-de-leads-dark.png",
+    "docs/prints/gestao/esmeralda-Conversas-dark.png",
+    "docs/prints/gestao/esmeralda-Prospecção-dark.png",
+    "docs/prints/gestao/vidro-Painel-de-growth-light.png",
+    "docs/prints/gestao/vidro-Funil-de-leads-light.png",
+    "docs/prints/gestao/vidro-Conversas-light.png",
+    "docs/prints/gestao/vidro-Prospecção-light.png",
+    "docs/prints/gestao/vidro-Painel-de-growth-dark.png",
+    "docs/prints/gestao/vidro-Funil-de-leads-dark.png",
+    "docs/prints/gestao/vidro-Conversas-dark.png",
+    "docs/prints/gestao/vidro-Prospecção-dark.png"
+  ]
+}

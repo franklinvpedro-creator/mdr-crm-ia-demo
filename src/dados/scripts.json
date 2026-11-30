@@ -1,0 +1,367 @@
+[
+  {
+    "id": "s-abertura-whatsapp",
+    "variante": "A",
+    "titulo": "Abertura no WhatsApp",
+    "categoria": "abertura",
+    "canal": "mensagem",
+    "etapas": ["novo", "contatado"],
+    "corpo": "Oi, {{nome}}! Sou a {{meu_nome}}, do MDR. O que você quer mudar na sua rotina médica hoje?",
+    "versao": 2,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-05T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Oi! O que você quer mudar na sua rotina médica?", "em": "2026-10-01T09:00:00-03:00", "autor": "Caio Alvor", "comentario": "Primeira versão do time." },
+      { "versao": 2, "corpo": "Oi, {{nome}}! Sou a {{meu_nome}}, do MDR. O que você quer mudar na sua rotina médica hoje?", "em": "2026-11-05T09:00:00-03:00", "autor": "Lia Venturi", "comentario": "Nome e apresentação deixam a abertura menos fria." }
+    ],
+    "tags": ["whatsapp", "primeiro contato"],
+    "comentarios": [
+      { "versao": 2, "autor": "Caio Alvor", "texto": "Aprovado. Acompanhar a taxa de resposta contra a versão 1.", "em": "2026-11-05T09:00:00-03:00" }
+    ]
+  },
+  {
+    "id": "s-abertura-indicacao",
+    "titulo": "Abertura por indicação",
+    "categoria": "abertura",
+    "canal": "mensagem",
+    "etapas": ["novo", "contatado"],
+    "corpo": "Oi, {{nome}}! Sou a {{meu_nome}}, do MDR. {{quem_indicou}} falou de você com carinho. O que mais pesa na sua rotina hoje?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-03T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Oi, {{nome}}! Sou a {{meu_nome}}, do MDR. {{quem_indicou}} falou de você com carinho. O que mais pesa na sua rotina hoje?", "em": "2026-11-03T10:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["indicação", "primeiro contato"]
+  },
+  {
+    "id": "s-ligacao-inicial",
+    "titulo": "Roteiro da ligação inicial",
+    "categoria": "abertura",
+    "canal": "ligacao",
+    "etapas": ["novo", "contatado", "respondido"],
+    "corpo": "1. Apresente-se: “Oi, {{nome}}, aqui é a {{meu_nome}}, do MDR. Tem dois minutos?”\n2. Dor: “O que mais pesa na sua rotina hoje?” Deixe a pessoa falar.\n3. Desejo: “E se isso mudasse, como seria sua semana?”\n4. Momento: “Quando faria sentido começar de verdade?”\n5. Quem decide: “Alguém decide isso junto com você?”\n6. Próximo passo: proponha a call com dia e hora, com quem decide junto.\n7. Valores ficam para a call. Agradeça e registre o resumo falado.",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "1. Apresente-se: “Oi, {{nome}}, aqui é a {{meu_nome}}, do MDR. Tem dois minutos?”\n2. Dor: “O que mais pesa na sua rotina hoje?” Deixe a pessoa falar.\n3. Desejo: “E se isso mudasse, como seria sua semana?”\n4. Momento: “Quando faria sentido começar de verdade?”\n5. Quem decide: “Alguém decide isso junto com você?”\n6. Próximo passo: proponha a call com dia e hora, com quem decide junto.\n7. Valores ficam para a call. Agradeça e registre o resumo falado.", "em": "2026-11-02T09:00:00-03:00", "autor": "Caio Alvor" }
+    ],
+    "tags": ["ligação", "roteiro"]
+  },
+  {
+    "id": "s-followup-d1",
+    "titulo": "Follow-up D1 com valor",
+    "categoria": "follow_up",
+    "canal": "mensagem",
+    "etapas": ["contatado", "respondido"],
+    "dia": 1,
+    "corpo": "{{nome}}, deixei uma ideia pra você: mapear os custos fixos antes de reduzir a escala ajuda a planejar a transição com calma. Faz sentido olhar isso junto?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T11:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, deixei uma ideia pra você: mapear os custos fixos antes de reduzir a escala ajuda a planejar a transição com calma. Faz sentido olhar isso junto?", "em": "2026-11-02T11:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["D1", "cadência"]
+  },
+  {
+    "id": "s-followup-d3",
+    "titulo": "Follow-up D3: caso da mesma especialidade",
+    "categoria": "follow_up",
+    "canal": "mensagem",
+    "etapas": ["contatado", "respondido"],
+    "dia": 3,
+    "corpo": "{{nome}}, lembrei de um caso de {{especialidade}} que começou parecido com o seu: muito plantão e pouco consultório. Quer que eu te conte como foi a primeira mudança?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T11:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, lembrei de um caso de {{especialidade}} que começou parecido com o seu: muito plantão e pouco consultório. Quer que eu te conte como foi a primeira mudança?", "em": "2026-11-02T11:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["D3", "cadência", "caso"]
+  },
+  {
+    "id": "s-followup-d7",
+    "titulo": "Follow-up D7: pergunta de sim ou não",
+    "categoria": "follow_up",
+    "canal": "mensagem",
+    "etapas": ["contatado", "respondido"],
+    "dia": 7,
+    "corpo": "{{nome}}, uma pergunta rápida: mudar a rotina ainda é prioridade pra você neste semestre?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T11:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, uma pergunta rápida: mudar a rotina ainda é prioridade pra você neste semestre?", "em": "2026-11-02T11:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["D7", "cadência"]
+  },
+  {
+    "id": "s-followup-d14",
+    "titulo": "Follow-up D14: encerramento respeitoso",
+    "categoria": "follow_up",
+    "canal": "mensagem",
+    "etapas": ["contatado", "respondido"],
+    "dia": 14,
+    "corpo": "{{nome}}, vou encerrar esta sequência por aqui pra não ocupar seu tempo. Se fizer sentido retomar, é só me chamar. Fico na torcida pela sua rotina.",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T11:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, vou encerrar esta sequência por aqui pra não ocupar seu tempo. Se fizer sentido retomar, é só me chamar. Fico na torcida pela sua rotina.", "em": "2026-11-02T11:00:00-03:00", "autor": "Caio Alvor" }
+    ],
+    "tags": ["D14", "cadência", "encerramento"]
+  },
+  {
+    "id": "s-envio-bant",
+    "variante": "A",
+    "titulo": "Envio do BANT",
+    "categoria": "qualificacao",
+    "canal": "mensagem",
+    "etapas": ["respondido", "contatado"],
+    "corpo": "{{nome}}, pra eu entender seu momento, te mando um formulário rápido: {{link_bant}}. Quando terminar, me conta aqui o que mais pesou nas respostas?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T14:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, pra eu entender seu momento, te mando um formulário rápido: {{link_bant}}. Quando terminar, me conta aqui o que mais pesou nas respostas?", "em": "2026-11-02T14:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["BANT", "formulário"]
+  },
+  {
+    "id": "s-requalificacao",
+    "titulo": "Requalificação: urgência, valor e recursos",
+    "categoria": "qualificacao",
+    "canal": "mensagem",
+    "etapas": ["respondido", "qualificacao"],
+    "corpo": "{{nome}}, antes de seguir quero entender melhor o seu momento: o que acontece se a sua rotina continuar igual nos próximos meses?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-02T14:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, antes de seguir quero entender melhor o seu momento: o que acontece se a sua rotina continuar igual nos próximos meses?", "em": "2026-11-02T14:00:00-03:00", "autor": "Caio Alvor" }
+    ],
+    "tags": ["requalificação"]
+  },
+  {
+    "id": "s-convite-decisor",
+    "titulo": "Convite ao decisor",
+    "categoria": "decisor",
+    "canal": "mensagem",
+    "etapas": ["qualificacao", "agendado", "respondido"],
+    "corpo": "{{nome}}, decisões assim costumam ser tomadas a dois. Consegue trazer {{decisor}} pra call de {{dia_call}} às {{hora_call}}?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, decisões assim costumam ser tomadas a dois. Consegue trazer {{decisor}} pra call de {{dia_call}} às {{hora_call}}?", "em": "2026-11-04T09:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["decisor", "call"]
+  },
+  {
+    "id": "s-confirmacao-vespera",
+    "titulo": "Confirmação na véspera",
+    "categoria": "confirmacao",
+    "canal": "mensagem",
+    "etapas": ["agendado"],
+    "corpo": "Oi, {{nome}}! Passando pra confirmar nossa call de amanhã, {{dia_call}}, às {{hora_call}}, com você e {{decisor}}. Continua de pé?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Oi, {{nome}}! Passando pra confirmar nossa call de amanhã, {{dia_call}}, às {{hora_call}}, com você e {{decisor}}. Continua de pé?", "em": "2026-11-04T09:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["véspera", "lembrete"]
+  },
+  {
+    "id": "s-lembrete-1h",
+    "titulo": "Lembrete 1 h antes",
+    "categoria": "confirmacao",
+    "canal": "mensagem",
+    "etapas": ["agendado"],
+    "corpo": "{{nome}}, nossa call é daqui a 1 hora, às {{hora_call}}. Te espero junto com {{decisor}}. Ficou alguma dúvida antes?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, nossa call é daqui a 1 hora, às {{hora_call}}. Te espero junto com {{decisor}}. Ficou alguma dúvida antes?", "em": "2026-11-04T09:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["1 h antes", "lembrete"]
+  },
+  {
+    "id": "s-no-show",
+    "titulo": "No-show: remarcar sem cobrança",
+    "categoria": "no_show",
+    "canal": "mensagem",
+    "etapas": ["no-show"],
+    "corpo": "{{nome}}, senti sua falta na call de hoje. Imprevisto acontece. Qual dia fica melhor pra remarcarmos com {{decisor}}?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, senti sua falta na call de hoje. Imprevisto acontece. Qual dia fica melhor pra remarcarmos com {{decisor}}?", "em": "2026-11-04T09:00:00-03:00", "autor": "Caio Alvor" }
+    ],
+    "tags": ["no-show", "remarcar"]
+  },
+  {
+    "id": "s-objecao-preco",
+    "titulo": "Objeção: preço",
+    "categoria": "objecao",
+    "canal": "mensagem",
+    "objecao": "preço",
+    "etapas": ["respondido", "qualificacao", "agendado"],
+    "corpo": "Faz sentido querer entender o investimento, {{nome}}. Os valores a gente apresenta na call, com as formas de pagamento e com calma. O que mais pesa pra você nessa decisão?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Faz sentido querer entender o investimento, {{nome}}. Os valores a gente apresenta na call, com as formas de pagamento e com calma. O que mais pesa pra você nessa decisão?", "em": "2026-11-04T10:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["objeção", "valores na call"]
+  },
+  {
+    "id": "s-objecao-conjuge",
+    "titulo": "Objeção: cônjuge ou sócio",
+    "categoria": "objecao",
+    "canal": "mensagem",
+    "objecao": "cônjuge ou sócio",
+    "etapas": ["respondido", "qualificacao", "agendado"],
+    "corpo": "Ótimo que vocês decidem juntos, {{nome}}. Que tal fazermos a call com {{decisor}}? Assim os dois tiram as dúvidas na mesma conversa.",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Ótimo que vocês decidem juntos, {{nome}}. Que tal fazermos a call com {{decisor}}? Assim os dois tiram as dúvidas na mesma conversa.", "em": "2026-11-04T10:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["objeção", "decisor"]
+  },
+  {
+    "id": "s-objecao-pensar",
+    "titulo": "Objeção: vou pensar",
+    "categoria": "objecao",
+    "canal": "mensagem",
+    "objecao": "vou pensar",
+    "etapas": ["respondido", "qualificacao", "agendado", "call_feita"],
+    "corpo": "Claro, {{nome}}, é uma decisão importante. Pra eu te ajudar a pensar: o que ainda falta ficar claro pra você?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Caio Alvor",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-04T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Claro, {{nome}}, é uma decisão importante. Pra eu te ajudar a pensar: o que ainda falta ficar claro pra você?", "em": "2026-11-04T10:00:00-03:00", "autor": "Caio Alvor" }
+    ],
+    "tags": ["objeção"]
+  },
+  {
+    "id": "s-reengajamento-banco",
+    "titulo": "Reengajamento do banco",
+    "categoria": "reengajamento",
+    "canal": "mensagem",
+    "etapas": ["banco", "agora_nao", "perdido"],
+    "corpo": "Oi, {{nome}}! Aqui é a {{meu_nome}}, do MDR. Faz um tempo que conversamos sobre sua rotina. O que mudou de lá pra cá?",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Nina Valença",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-05T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "Oi, {{nome}}! Aqui é a {{meu_nome}}, do MDR. Faz um tempo que conversamos sobre sua rotina. O que mudou de lá pra cá?", "em": "2026-11-05T10:00:00-03:00", "autor": "Nina Valença" }
+    ],
+    "tags": ["banco", "reativação"]
+  },
+  {
+    "id": "s-indicacao-pos-venda",
+    "titulo": "Pedido de indicação no pós-venda",
+    "categoria": "indicacao",
+    "canal": "mensagem",
+    "etapas": ["vendido"],
+    "corpo": "{{nome}}, que bom ter você com a gente! Conhece algum colega que também quer mudar a rotina? Se quiser, eu chamo com cuidado, citando você.",
+    "versao": 1,
+    "status": "aprovado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-11-05T10:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "{{nome}}, que bom ter você com a gente! Conhece algum colega que também quer mudar a rotina? Se quiser, eu chamo com cuidado, citando você.", "em": "2026-11-05T10:00:00-03:00", "autor": "Lia Venturi" }
+    ],
+    "tags": ["indicação", "pós-venda"]
+  },
+  {
+    "id": "s-abertura-resultado",
+    "titulo": "Abertura com resultado",
+    "categoria": "abertura",
+    "canal": "mensagem",
+    "etapas": ["novo"],
+    "corpo": "Oi, {{nome}}! No MDR você vai faturar 50 mil por mês em 90 dias. O que te impede de começar agora?",
+    "versao": 1,
+    "status": "em_validacao",
+    "autor": "Lia Venturi",
+    "historico": [],
+    "tags": ["primeiro contato"]
+  },
+  {
+    "id": "s-qualificacao-rapida",
+    "variante": "B",
+    "titulo": "Qualificação rápida",
+    "categoria": "qualificacao",
+    "canal": "mensagem",
+    "etapas": ["respondido"],
+    "corpo": "{{nome}}, como está sua agenda de consultório hoje? E quem decide isso junto com você?",
+    "versao": 1,
+    "status": "em_validacao",
+    "autor": "Nina Valença",
+    "historico": [],
+    "tags": ["BANT"]
+  },
+  {
+    "id": "s-followup-d7-antigo",
+    "titulo": "Follow-up D7 antigo",
+    "categoria": "follow_up",
+    "canal": "mensagem",
+    "etapas": ["contatado"],
+    "dia": 7,
+    "corpo": "{{nome}}, conseguiu ver minha última mensagem?",
+    "versao": 2,
+    "status": "arquivado",
+    "autor": "Lia Venturi",
+    "aprovado_por": "Caio Alvor",
+    "aprovado_em": "2026-10-10T09:00:00-03:00",
+    "historico": [
+      { "versao": 1, "corpo": "e aí?", "em": "2026-10-01T09:00:00-03:00", "autor": "Lia Venturi" },
+      { "versao": 2, "corpo": "{{nome}}, conseguiu ver minha última mensagem?", "em": "2026-10-10T09:00:00-03:00", "autor": "Lia Venturi", "comentario": "Ainda sem valor. Substituído pela pergunta de sim ou não." }
+    ],
+    "tags": ["D7", "substituído"]
+  }
+]

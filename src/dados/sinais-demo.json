@@ -1,0 +1,46 @@
+[
+  {
+    "id": "SN-L-0051-1",
+    "lead_id": "L-0051",
+    "tipo": "pagamento",
+    "em": "2026-11-04T10:00:00-03:00",
+    "canal": "pagamento",
+    "direcao": "interno",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Sinal fictício registrado e vinculado à call.",
+    "payload": { "pagamento_id": "L-0051-P1", "call_id": "L-0051-C1", "valor": 2000, "tipo": "sinal" }
+  },
+  {
+    "id": "SN-L-0051-2",
+    "lead_id": "L-0051",
+    "tipo": "pagamento",
+    "em": "2026-11-09T10:00:00-03:00",
+    "canal": "pagamento",
+    "direcao": "interno",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Restante fictício pago: venda fechada.",
+    "payload": { "pagamento_id": "L-0051-P2", "call_id": "L-0051-C1", "valor": 25000, "tipo": "restante" }
+  },
+  {
+    "id": "SN-L-0052-1",
+    "lead_id": "L-0052",
+    "tipo": "pagamento",
+    "em": "2026-10-28T10:00:00-03:00",
+    "canal": "pagamento",
+    "direcao": "interno",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Sinal fictício registrado e vinculado à call.",
+    "payload": { "pagamento_id": "L-0052-P1", "call_id": "L-0052-C1", "valor": 2000, "tipo": "sinal" }
+  },
+  {
+    "id": "SN-L-0052-2",
+    "lead_id": "L-0052",
+    "tipo": "sinal",
+    "em": "2026-11-03T11:00:00-03:00",
+    "canal": "sistema",
+    "direcao": "interno",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Desistiu do sinal: pediu a devolução depois de conversar em casa.",
+    "payload": { "acao": "desistiu", "motivo": "Pediu a devolução depois de conversar em casa.", "motivo_perda": "cônjuge ou sócio" }
+  }
+]

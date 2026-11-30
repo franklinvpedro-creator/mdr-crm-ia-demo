@@ -1,0 +1,129 @@
+{
+  "lead_id": "L-0007",
+  "analisado_em": "2026-11-10T12:35:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade.",
+        "validado_na_conversa": true,
+        "trecho": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade.",
+        "validado_na_conversa": true,
+        "trecho": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade."
+      }
+    },
+    "decisores": [],
+    "dor": {
+      "texto": "",
+      "trecho": ""
+    },
+    "desejo": {
+      "texto": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade.",
+      "trecho": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade."
+    },
+    "objecoes": [],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "Retomar após a mudança",
+      "data": "2027-03-01T10:00:00-03:00",
+      "trecho": "Claro. Pode ser dia 1º de março de 2027 às 10h?"
+    }
+  },
+  "sugestao": {
+    "etapa": "agora_nao",
+    "motivo": "A lead pediu março e confirmou uma data de retorno.",
+    "confianca": 0.96,
+    "motivo_perda": null,
+    "data_retorno": "2027-03-01T10:00:00-03:00",
+    "trecho": "Quero organizar meu consultório, mas agora não. Me chama em março, depois que terminar minha mudança de cidade."
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Transformou o pedido de tempo em um retorno combinado.",
+      "trecho": "Claro. Pode ser dia 1º de março de 2027 às 10h?"
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

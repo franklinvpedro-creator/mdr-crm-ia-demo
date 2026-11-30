@@ -1,0 +1,135 @@
+{
+  "lead_id": "L-0011",
+  "analisado_em": "2026-11-12T11:43:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "colhido",
+        "resumo": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+        "validado_na_conversa": true,
+        "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+        "validado_na_conversa": true,
+        "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+        "validado_na_conversa": true,
+        "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+        "validado_na_conversa": true,
+        "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+      }
+    },
+    "decisores": [
+      {
+        "papel": "proprio",
+        "vai_estar_na_call": "nao_colhido",
+        "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+      }
+    ],
+    "dor": {
+      "texto": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+      "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+    },
+    "desejo": {
+      "texto": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h.",
+      "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+    },
+    "objecoes": [],
+    "especialidade": "Dermatologia",
+    "cidade": "Serra Serena",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "Confirmar horário da call",
+      "data": "2026-11-13T09:00:00-03:00",
+      "trecho": "Isso, amanhã às 9h a gente confirma o horário. Quero começar nos próximos 30 dias e organizar a agenda."
+    }
+  },
+  "sugestao": {
+    "etapa": "qualificacao",
+    "motivo": "Resumo da ligação registra os quatro itens. Prazo confirmado também em áudio da lead.",
+    "confianca": 0.88,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "fez",
+      "observacao": "Resumo falado preserva o que foi colhido na ligação; conferir transcrição indicada como duvidosa.",
+      "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "parcial",
+      "observacao": "Decisão própria registrada, ainda sem call confirmada.",
+      "trecho": "Resumo da ligação: Kiara disse que é dermatologista em Serra Serena. Quer organizar a agenda particular para reduzir os plantões. Tem uma reserva para investir, decide sozinha e quer começar nos próximos 30 dias. Combinamos confirmar a call amanhã às 9h."
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Lead confirmou retorno por áudio.",
+      "trecho": "Isso, amanhã às 9h a gente confirma o horário. Quero começar nos próximos 30 dias e organizar a agenda."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

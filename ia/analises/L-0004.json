@@ -1,0 +1,140 @@
+{
+  "lead_id": "L-0004",
+  "analisado_em": "2026-11-09T12:43:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call.",
+        "validado_na_conversa": true,
+        "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Quero sair da escala aos poucos. Ainda dependo dos meus pais pra pagar uma mentoria.",
+        "validado_na_conversa": true,
+        "trecho": "Quero sair da escala aos poucos. Ainda dependo dos meus pais pra pagar uma mentoria."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call.",
+        "validado_na_conversa": true,
+        "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+      }
+    },
+    "decisores": [
+      {
+        "papel": "pai",
+        "vai_estar_na_call": "nao_colhido",
+        "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+      },
+      {
+        "papel": "mae",
+        "vai_estar_na_call": "nao_colhido",
+        "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+      }
+    ],
+    "dor": {
+      "texto": "Quero sair da escala aos poucos. Ainda dependo dos meus pais pra pagar uma mentoria.",
+      "trecho": "Quero sair da escala aos poucos. Ainda dependo dos meus pais pra pagar uma mentoria."
+    },
+    "desejo": {
+      "texto": "",
+      "trecho": ""
+    },
+    "objecoes": [],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "",
+      "data": "",
+      "trecho": ""
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "parcial",
+      "observacao": "Prazo e decisores apareceram; orçamento e necessidade pedem aprofundamento.",
+      "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_fez",
+      "observacao": "Confirmar presença dos pais antes de fechar o horário.",
+      "trecho": "Sim, agora. Meus pais decidem e pagam comigo, mas não sei se conseguem entrar na call."
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "fez",
+      "observacao": "Explicou que os valores são apresentados na call.",
+      "trecho": "Vamos deixar a call de quarta às 14h então. Os valores são apresentados nela."
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "parcial",
+      "observacao": "Horário combinado sem garantir quem decide.",
+      "trecho": "Vamos deixar a call de quarta às 14h então. Os valores são apresentados nela."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

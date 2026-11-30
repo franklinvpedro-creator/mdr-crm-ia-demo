@@ -1,0 +1,154 @@
+{
+  "autor": "Pedro",
+  "relogio": "2026-11-12T18:30:00-03:00",
+  "leads": 62,
+  "recebido": 165000,
+  "vendas": 7,
+  "funil": [
+    {
+      "id": "novo",
+      "nome": "Novo",
+      "entraram": 62,
+      "passaram": 55,
+      "conversao": 88.70967741935483,
+      "medianaHoras": 0.13333333333333333,
+      "amostraTempo": 55,
+      "ordem": 0
+    },
+    {
+      "id": "contatado",
+      "nome": "Contatado",
+      "entraram": 55,
+      "passaram": 49,
+      "conversao": 89.0909090909091,
+      "medianaHoras": 0.16666666666666666,
+      "amostraTempo": 50,
+      "ordem": 1
+    },
+    {
+      "id": "respondido",
+      "nome": "Respondido",
+      "equivalencia": "Respondeu",
+      "entraram": 49,
+      "passaram": 25,
+      "conversao": 51.02040816326531,
+      "medianaHoras": 0.16666666666666666,
+      "amostraTempo": 27,
+      "ordem": 2
+    },
+    {
+      "id": "qualificacao",
+      "nome": "Qualificação",
+      "equivalencia": "Qualificado",
+      "entraram": 27,
+      "passaram": 19,
+      "conversao": 70.37037037037037,
+      "medianaHoras": 0.16666666666666666,
+      "amostraTempo": 19,
+      "ordem": 3
+    },
+    {
+      "id": "agendado",
+      "nome": "Agendado",
+      "equivalencia": "Call marcada",
+      "entraram": 19,
+      "passaram": 11,
+      "conversao": 57.89473684210526,
+      "medianaHoras": 2.9833333333333334,
+      "amostraTempo": 13,
+      "ordem": 4
+    },
+    {
+      "id": "call_feita",
+      "nome": "Call feita",
+      "entraram": 11,
+      "passaram": 7,
+      "conversao": 63.63636363636363,
+      "medianaHoras": 0.3333333333333333,
+      "amostraTempo": 8,
+      "ordem": 5
+    },
+    {
+      "id": "vendido",
+      "nome": "Vendido",
+      "equivalencia": "Venda",
+      "entraram": 7,
+      "passaram": 0,
+      "conversao": null,
+      "medianaHoras": null,
+      "amostraTempo": 0,
+      "ordem": 6
+    }
+  ],
+  "sdrs": [
+    {
+      "id": "sdr-1",
+      "nome": "Lia Venturi",
+      "iniciais": "LV",
+      "papel": "sdr",
+      "leads": 35,
+      "mensagens": 41,
+      "ativas": 22,
+      "ligacoes": 0,
+      "atendidas": 0,
+      "respostaMediana": 3,
+      "respostaRapida": 86.20689655172414,
+      "respondidos": 29,
+      "followFeito": 2,
+      "followDevido": 146,
+      "parados": 30,
+      "bantPct": 0,
+      "bantN": 0,
+      "avaliadas": 23,
+      "decisorPct": null,
+      "calls": 0,
+      "requalPct": 0,
+      "fora": 1,
+      "proximoPct": 0
+    },
+    {
+      "id": "sdr-2",
+      "nome": "Nina Valença",
+      "iniciais": "NV",
+      "papel": "sdr",
+      "leads": 27,
+      "mensagens": 49,
+      "ativas": 17,
+      "ligacoes": 2,
+      "atendidas": 1,
+      "respostaMediana": 17.5,
+      "respostaRapida": 7.6923076923076925,
+      "respondidos": 26,
+      "followFeito": 0,
+      "followDevido": 68,
+      "parados": 14,
+      "bantPct": 84.61538461538461,
+      "bantN": 22,
+      "avaliadas": 26,
+      "decisorPct": 80,
+      "calls": 20,
+      "requalPct": 100,
+      "fora": 1,
+      "proximoPct": 92.3076923076923
+    }
+  ],
+  "mes": {
+    "indicados": 3,
+    "callsIndicados": 0,
+    "vendasIndicados": 0,
+    "marcadas": 9,
+    "realizadas": 6,
+    "noShow": 1,
+    "reagendadas": 0
+  },
+  "perdas": [
+    {
+      "lead": "L-0059",
+      "nome": "Pietro Valenovo",
+      "motivo": "não é o momento",
+      "etapa": "call_feita",
+      "sdr": "sdr-2",
+      "origem": "Mesa"
+    }
+  ]
+}

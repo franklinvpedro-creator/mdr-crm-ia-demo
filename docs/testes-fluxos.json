@@ -1,0 +1,126 @@
+{
+  "checks": [
+    [
+      "abre em Conversas no lead mais quente",
+      true
+    ],
+    [
+      "tema lembrado",
+      true
+    ],
+    [
+      "sem botão de aceitar antes da requalificação",
+      true
+    ],
+    [
+      "etapa preservada",
+      true
+    ],
+    [
+      "desqualificação depois da tentativa",
+      true
+    ],
+    [
+      "evento da IA aceita aparece na conversa",
+      true
+    ],
+    [
+      "aviso de conversa nova depois da leitura",
+      true
+    ],
+    [
+      "aceitar perda confirmada",
+      true
+    ],
+    [
+      "edição do nome",
+      true
+    ],
+    [
+      "edição com precedência indicada",
+      true
+    ],
+    [
+      "selo de edição da SDR",
+      true
+    ],
+    [
+      "retrocesso manual",
+      true
+    ],
+    [
+      "marcar call realizada",
+      true
+    ],
+    [
+      "opt-out mostra o bloqueio",
+      true
+    ],
+    [
+      "opt-out desativa agendar",
+      true
+    ],
+    [
+      "opt-out sem campo de mensagem",
+      true
+    ],
+    [
+      "primeiro contato move card",
+      true
+    ],
+    [
+      "mensagem aparece na conversa",
+      true
+    ],
+    [
+      "desfazer volta a etapa",
+      true
+    ],
+    [
+      "filtro vazio",
+      true
+    ],
+    [
+      "reset remove edições",
+      true
+    ],
+    [
+      "roteiro L-0001 até o fim",
+      true
+    ],
+    [
+      "roteiro L-0001 volta um passo",
+      true
+    ],
+    [
+      "roteiro L-0002 até o fim",
+      true
+    ],
+    [
+      "roteiro L-0002 volta um passo",
+      true
+    ],
+    [
+      "roteiro L-0004 até o fim",
+      true
+    ],
+    [
+      "roteiro L-0004 volta um passo",
+      true
+    ],
+    [
+      "roteiro L-0011 até o fim",
+      true
+    ],
+    [
+      "roteiro L-0011 volta um passo",
+      true
+    ],
+    [
+      "autoplay avança e pausa",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

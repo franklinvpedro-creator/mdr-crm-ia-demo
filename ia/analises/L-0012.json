@@ -1,0 +1,142 @@
+{
+  "lead_id": "L-0012",
+  "analisado_em": "2026-11-12T18:00:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho.",
+        "validado_na_conversa": true,
+        "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+      },
+      "necessidade": {
+        "status": "parcial",
+        "resumo": "Quero organizar minha clínica, mas as escolhas maiores passam pelo meu sócio.",
+        "validado_na_conversa": true,
+        "trecho": "Quero organizar minha clínica, mas as escolhas maiores passam pelo meu sócio."
+      },
+      "prazo": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      }
+    },
+    "decisores": [
+      {
+        "papel": "socio",
+        "vai_estar_na_call": "nao",
+        "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+      }
+    ],
+    "dor": {
+      "texto": "",
+      "trecho": ""
+    },
+    "desejo": {
+      "texto": "",
+      "trecho": ""
+    },
+    "objecoes": [
+      {
+        "tipo": "conjuge_socio",
+        "texto": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho.",
+        "tratada": false,
+        "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+      }
+    ],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "",
+      "data": "",
+      "trecho": ""
+    }
+  },
+  "sugestao": {
+    "etapa": "perdido",
+    "motivo": "Após a call e a cadência sem resposta, a última barreira explícita foi a decisão com o sócio. Requer confirmação da SDR.",
+    "confianca": 0.84,
+    "motivo_perda": "cônjuge ou sócio",
+    "data_retorno": null,
+    "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_fez",
+      "observacao": "O sócio deveria ter sido convidado antes da call.",
+      "trecho": "Quero organizar minha clínica, mas as escolhas maiores passam pelo meu sócio."
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "fez",
+      "observacao": "Explicou que os valores são apresentados na call.",
+      "trecho": "Vamos conversar na call e te mostrar o método. Valores são apresentados nela."
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "nao_fez",
+      "observacao": "Faltou combinar uma conversa com o sócio e uma data.",
+      "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+    },
+    {
+      "item": "objecao",
+      "resultado": "parcial",
+      "observacao": "A dependência ficou explícita, sem resposta conclusiva registrada.",
+      "trecho": "Depois dessa call eu preciso falar com meu sócio. Ainda não consegui combinar com ele e não vou decidir sozinho."
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

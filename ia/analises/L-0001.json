@@ -1,0 +1,135 @@
+{
+  "lead_id": "L-0001",
+  "analisado_em": "2026-11-09T11:48:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "colhido",
+        "resumo": "Continua sim. Tenho uma reserva para investir e quero começar agora, sem largar tudo de uma vez.",
+        "validado_na_conversa": true,
+        "trecho": "Continua sim. Tenho uma reserva para investir e quero começar agora, sem largar tudo de uma vez."
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Minha esposa decide comigo e já confirmou que vai estar na call.",
+        "validado_na_conversa": true,
+        "trecho": "Minha esposa decide comigo e já confirmou que vai estar na call."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Tô fazendo 5 plantões na semana. Quero uma agenda particular mais previsível.",
+        "validado_na_conversa": true,
+        "trecho": "Tô fazendo 5 plantões na semana. Quero uma agenda particular mais previsível."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Continua sim. Tenho uma reserva para investir e quero começar agora, sem largar tudo de uma vez.",
+        "validado_na_conversa": true,
+        "trecho": "Continua sim. Tenho uma reserva para investir e quero começar agora, sem largar tudo de uma vez."
+      }
+    },
+    "decisores": [
+      {
+        "papel": "conjuge",
+        "vai_estar_na_call": "sim",
+        "trecho": "Minha esposa decide comigo e já confirmou que vai estar na call."
+      }
+    ],
+    "dor": {
+      "texto": "Tô fazendo 5 plantões na semana. Quero uma agenda particular mais previsível.",
+      "trecho": "Tô fazendo 5 plantões na semana. Quero uma agenda particular mais previsível."
+    },
+    "desejo": {
+      "texto": "Quero ter duas noites livres com minha família e organizar o consultório. Sou clínica e atendo em Aurora das Palmeiras.",
+      "trecho": "Quero ter duas noites livres com minha família e organizar o consultório. Sou clínica e atendo em Aurora das Palmeiras."
+    },
+    "objecoes": [],
+    "especialidade": "Clínica médica ou MFC",
+    "cidade": "Aurora das Palmeiras",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "Call com a esposa",
+      "data": "2026-11-10T14:00:00-03:00",
+      "trecho": "Fechado, amanhã às 14h. Vou entrar com ela."
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "fez",
+      "observacao": "Abriu espaço para dor e desejo.",
+      "trecho": "Oi, Amélia! Sou a Nina, do MDR. O que mais pesa na sua rotina hoje?"
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "fez",
+      "observacao": "Conferiu o formulário e a disponibilidade de investimento.",
+      "trecho": "Continua sim. Tenho uma reserva para investir e quero começar agora, sem largar tudo de uma vez."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "fez",
+      "observacao": "A esposa confirmou presença.",
+      "trecho": "Minha esposa decide comigo e já confirmou que vai estar na call."
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "fez",
+      "observacao": "Explicou que os valores são apresentados na call.",
+      "trecho": "Os valores são apresentados na call. Podemos conversar amanhã às 14h, com vocês duas?"
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Horário e participantes combinados.",
+      "trecho": "Fechado, amanhã às 14h. Vou entrar com ela."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

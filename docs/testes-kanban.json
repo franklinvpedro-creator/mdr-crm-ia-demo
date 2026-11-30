@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "name": "Fila recolhida no início",
+      "ok": true
+    },
+    {
+      "name": "Fila abre pelo botão",
+      "ok": true
+    },
+    {
+      "name": "Cartão habilitado para arrastar",
+      "ok": true
+    },
+    {
+      "name": "Mover funciona pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "Escape fecha sem mover",
+      "ok": true
+    },
+    {
+      "name": "Arrastar abre revisão do destino",
+      "ok": true
+    },
+    {
+      "name": "Destino do drop preselecionado",
+      "ok": true
+    },
+    {
+      "name": "Nada muda antes da confirmação",
+      "ok": true
+    },
+    {
+      "name": "Card mudou após confirmação",
+      "ok": true
+    },
+    {
+      "name": "Estado visual do drag limpo",
+      "ok": true
+    },
+    {
+      "name": "Soltar na mesma etapa não abre diálogo",
+      "ok": true
+    },
+    {
+      "name": "Banco recebe card pelo fluxo acessível",
+      "ok": true
+    },
+    {
+      "name": "Todas as saídas têm área de drop",
+      "ok": true
+    },
+    {
+      "name": "Opt-out não pode arrastar",
+      "ok": true
+    },
+    {
+      "name": "Opt-out informa bloqueio no Mover",
+      "ok": true
+    },
+    {
+      "name": "Seta desloca quadro horizontalmente",
+      "ok": true
+    },
+    {
+      "name": "Seta permite voltar às etapas iniciais",
+      "ok": true
+    },
+    {
+      "name": "Nenhum erro de console",
+      "ok": true
+    },
+    {
+      "name": "Nenhuma chamada de rede",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

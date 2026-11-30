@@ -1,0 +1,108 @@
+[
+  {
+    "id": "L-0061",
+    "nome": "Bárbara Serralva",
+    "especialidade": "Dermatologia",
+    "cidade": "Vila Aurora",
+    "origem": "Tráfego",
+    "utm": { "source": "meta_ads", "medium": "paid", "campaign": "black-november", "content": "reel-agenda" },
+    "instagram": "barbara.serralva.derm",
+    "opt_in": true,
+    "sdr_id": "sdr-1",
+    "telefone": "+55 00 90000-0061",
+    "email": "lead061@example.invalid",
+    "created_at": "2026-11-12T18:27:00-03:00",
+    "funil": "principal",
+    "eventos": [
+      {
+        "id": "L-0061-E001",
+        "lead_id": "L-0061",
+        "tipo": "entrada",
+        "em": "2026-11-12T18:27:00-03:00",
+        "canal": "formulario",
+        "direcao": "interno",
+        "autor": { "id": "sistema", "nome": "Sistema", "papel": "sistema" },
+        "texto": "Formulário do anúncio recebido. Origem: Tráfego."
+      },
+      {
+        "id": "L-0061-E002",
+        "lead_id": "L-0061",
+        "tipo": "bant",
+        "em": "2026-11-12T18:27:00-03:00",
+        "canal": "formulario",
+        "direcao": "interno",
+        "autor": { "id": "sistema", "nome": "Sistema", "papel": "sistema" },
+        "texto": "Formulário BANT preenchido. Decisor não é perguntado neste formulário.",
+        "payload": {
+          "formulario": {
+            "nome": "Bárbara Serralva",
+            "whatsapp": "+55 00 90000-0061",
+            "email": "lead061@example.invalid",
+            "medico": true,
+            "tem_especialidade": "Sim",
+            "especialidade": "Dermatologia",
+            "semana": "Faço quatro plantões e sobra pouco tempo pro consultório",
+            "desejo": "ter agenda cheia no consultório e escolher meus horários",
+            "faturamento": "De 20 a 50 mil",
+            "prazo": "Agora",
+            "atendimento": "plantao",
+            "dificuldade": "Encher a agenda do consultório sem largar o plantão de uma vez"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "L-0062",
+    "nome": "Caetano Rivalta",
+    "especialidade": "Pediatria",
+    "cidade": "Porto Brisa",
+    "origem": "Instagram orgânico",
+    "ref": "bio",
+    "instagram": "caetano.rivalta.ped",
+    "opt_in": true,
+    "sdr_id": "sdr-2",
+    "telefone": "+55 00 90000-0062",
+    "email": "lead062@example.invalid",
+    "created_at": "2026-11-12T18:23:00-03:00",
+    "funil": "principal",
+    "eventos": [
+      {
+        "id": "L-0062-E001",
+        "lead_id": "L-0062",
+        "tipo": "entrada",
+        "em": "2026-11-12T18:23:00-03:00",
+        "canal": "formulario",
+        "direcao": "interno",
+        "autor": { "id": "sistema", "nome": "Sistema", "papel": "sistema" },
+        "texto": "Formulário do link da bio recebido. Origem: Instagram orgânico."
+      },
+      {
+        "id": "L-0062-E002",
+        "lead_id": "L-0062",
+        "tipo": "bant",
+        "em": "2026-11-12T18:23:00-03:00",
+        "canal": "formulario",
+        "direcao": "interno",
+        "autor": { "id": "sistema", "nome": "Sistema", "papel": "sistema" },
+        "texto": "Formulário BANT preenchido. Decisor não é perguntado neste formulário.",
+        "payload": {
+          "formulario": {
+            "nome": "Caetano Rivalta",
+            "whatsapp": "+55 00 90000-0062",
+            "email": "lead062@example.invalid",
+            "medico": true,
+            "tem_especialidade": "Sim",
+            "especialidade": "Pediatria",
+            "semana": "Muito plantão de fim de semana e quase nada de consultório",
+            "desejo": "passar os fins de semana com meus filhos",
+            "faturamento": "De 50 a 100 mil",
+            "prazo": "Nos próximos 30 dias",
+            "atendimento": "misto",
+            "dificuldade": "Ter pacientes particulares que voltam"
+          }
+        }
+      }
+    ]
+  }
+]

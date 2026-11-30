@@ -1,0 +1,39 @@
+[
+  {
+    "id": "L-0046-A001",
+    "lead_id": "L-0046",
+    "tipo": "mensagem",
+    "em": "2026-11-10T11:00:00-03:00",
+    "canal": "whatsapp",
+    "direcao": "saida",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Combinado, Sílvia. Deixo a call marcada pra sexta às 15h. Quem decide isso junto com você consegue estar?"
+  },
+  {
+    "id": "L-0046-A002",
+    "lead_id": "L-0046",
+    "tipo": "agenda",
+    "em": "2026-11-10T11:02:00-03:00",
+    "canal": "agenda",
+    "direcao": "interno",
+    "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+    "texto": "Call criada pela SDR.",
+    "payload": {
+      "call_id": "L-0046-C1",
+      "inicio": "2026-11-13T15:00:00-03:00",
+      "decisor_confirmado": false,
+      "motivo": "Agendamento combinado pela SDR.",
+      "retomada_manual": false
+    }
+  },
+  {
+    "id": "L-0046-A003",
+    "lead_id": "L-0046",
+    "tipo": "mensagem",
+    "em": "2026-11-12T18:05:00-03:00",
+    "canal": "whatsapp",
+    "direcao": "entrada",
+    "autor": { "id": "L-0046", "nome": "Sílvia Florserra", "papel": "lead" },
+    "texto": "Oi, Nina! Surgiu um plantão e não vou poder amanhã às 15h. Dá pra remarcar?"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "_sobre": "Indicações fictícias da demonstração (reunião de 13/11): quem indicou cada lead e pedidos de indicação das SDRs. Só a App aplica.",
+  "leads": {
+    "L-0009": { "ref": "men_teo" },
+    "L-0053": { "ref": "men_teo" },
+    "L-0017": { "ref": "men_beatriz" },
+    "L-0005": { "ref": "tools_clarice" },
+    "L-0041": { "ref": "tools_miguel" },
+    "L-0029": { "indicado_por": "L-0001" }
+  },
+  "eventos": [
+    {
+      "id": "IND-L-0051-1",
+      "lead_id": "L-0051",
+      "tipo": "indicacao",
+      "em": "2026-11-09T11:00:00-03:00",
+      "canal": "sistema",
+      "direcao": "interno",
+      "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+      "texto": "Pedido de indicação feito por ligação.",
+      "payload": { "acao": "pediu", "canal": "ligacao" }
+    },
+    {
+      "id": "IND-L-0001-1",
+      "lead_id": "L-0001",
+      "tipo": "mensagem",
+      "em": "2026-11-11T10:00:00-03:00",
+      "canal": "whatsapp",
+      "direcao": "saida",
+      "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+      "texto": "Amélia, que bom ter você com a gente! Conhece algum colega que também quer mudar a rotina? Se quiser, eu chamo com cuidado, citando você.",
+      "payload": { "script_id": "s-indicacao-pos-venda", "versao": 1, "editado": false }
+    },
+    {
+      "id": "IND-L-0001-2",
+      "lead_id": "L-0001",
+      "tipo": "mensagem",
+      "em": "2026-11-11T10:40:00-03:00",
+      "canal": "whatsapp",
+      "direcao": "entrada",
+      "autor": { "id": "L-0001", "nome": "Amélia Valeverde", "papel": "lead" },
+      "texto": "Conheço sim! O Ravi, meu colega de plantão, vive falando disso. Vou mandar o link pra ele."
+    },
+    {
+      "id": "IND-L-0001-3",
+      "lead_id": "L-0001",
+      "tipo": "mensagem",
+      "em": "2026-11-11T10:45:00-03:00",
+      "canal": "whatsapp",
+      "direcao": "saida",
+      "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+      "texto": "Obrigada, Amélia! Quando ele chegar, a gente cuida dele com carinho."
+    },
+    {
+      "id": "IND-L-0058-1",
+      "lead_id": "L-0058",
+      "tipo": "mensagem",
+      "em": "2026-11-12T17:30:00-03:00",
+      "canal": "whatsapp",
+      "direcao": "saida",
+      "autor": { "id": "sdr-2", "nome": "Nina Valença", "papel": "sdr" },
+      "texto": "Olívia, que bom ter você com a gente! Conhece algum colega que também quer mudar a rotina? Se quiser, eu chamo com cuidado, citando você.",
+      "payload": { "script_id": "s-indicacao-pos-venda", "versao": 1, "editado": false }
+    }
+  ]
+}

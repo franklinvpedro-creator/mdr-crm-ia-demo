@@ -1,0 +1,406 @@
+{
+  "checks": [
+    {
+      "name": "abre no vidro escuro da referência",
+      "pass": true
+    },
+    {
+      "name": "fundo fotográfico incorporado",
+      "pass": true
+    },
+    {
+      "name": "fotografia desfocada incorporada",
+      "pass": true
+    },
+    {
+      "name": "menu ativo visível sem movimento",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "conversas/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "kanban/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "scripts/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "painel/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1440/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/dark: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/dark: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/dark: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "conversas/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "prospeccao/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "kanban/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "scripts/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "painel/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/light: sem overflow da página",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/light: selo fictício visível",
+      "pass": true
+    },
+    {
+      "name": "apresentacao/1280/light: menu ativo",
+      "pass": true
+    },
+    {
+      "name": "anel e painel contam os mesmos leads",
+      "pass": true
+    },
+    {
+      "name": "legenda soma o total do painel",
+      "pass": true
+    },
+    {
+      "name": "origem pode ser destacada",
+      "pass": true
+    },
+    {
+      "name": "série do gráfico muda",
+      "pass": true
+    },
+    {
+      "name": "valores do gráfico acessíveis",
+      "pass": true
+    },
+    {
+      "name": "recorte vazio zera anel",
+      "pass": true
+    },
+    {
+      "name": "recorte vazio explica recuperação",
+      "pass": true
+    },
+    {
+      "name": "intensidade atualiza vidro",
+      "pass": true
+    },
+    {
+      "name": "preferência visual persiste",
+      "pass": true
+    },
+    {
+      "name": "cliques rápidos respeitam último destino",
+      "pass": true
+    },
+    {
+      "name": "números finais estáveis depois da animação",
+      "pass": true
+    },
+    {
+      "name": "menu recolhido mantém navegação",
+      "pass": true
+    },
+    {
+      "name": "reduced motion não anima menu",
+      "pass": true
+    },
+    {
+      "name": "notebook 720p mantém controles inferiores",
+      "pass": true
+    },
+    {
+      "name": "nenhuma chamada de rede",
+      "pass": true
+    },
+    {
+      "name": "nenhum erro no console",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "captures": [
+    "docs/prints-verdelo/1440-dark-conversas.png",
+    "docs/prints-verdelo/1440-dark-prospeccao.png",
+    "docs/prints-verdelo/1440-dark-kanban.png",
+    "docs/prints-verdelo/1440-dark-scripts.png",
+    "docs/prints-verdelo/1440-dark-painel.png",
+    "docs/prints-verdelo/1440-dark-apresentacao.png",
+    "docs/prints-verdelo/1440-light-conversas.png",
+    "docs/prints-verdelo/1440-light-prospeccao.png",
+    "docs/prints-verdelo/1440-light-kanban.png",
+    "docs/prints-verdelo/1440-light-scripts.png",
+    "docs/prints-verdelo/1440-light-painel.png",
+    "docs/prints-verdelo/1440-light-apresentacao.png",
+    "docs/prints-verdelo/1280-dark-conversas.png",
+    "docs/prints-verdelo/1280-dark-prospeccao.png",
+    "docs/prints-verdelo/1280-dark-kanban.png",
+    "docs/prints-verdelo/1280-dark-scripts.png",
+    "docs/prints-verdelo/1280-dark-painel.png",
+    "docs/prints-verdelo/1280-dark-apresentacao.png",
+    "docs/prints-verdelo/1280-light-conversas.png",
+    "docs/prints-verdelo/1280-light-prospeccao.png",
+    "docs/prints-verdelo/1280-light-kanban.png",
+    "docs/prints-verdelo/1280-light-scripts.png",
+    "docs/prints-verdelo/1280-light-painel.png",
+    "docs/prints-verdelo/1280-light-apresentacao.png",
+    "docs/prints-verdelo/1440-dark-painel-vazio.png",
+    "docs/prints-verdelo/1440-dark-aparencia.png",
+    "docs/prints-verdelo/1440-light-aparencia.png",
+    "docs/prints-verdelo/1440-dark-painel-animado.png",
+    "docs/prints-verdelo/1440-dark-menu-recolhido.png",
+    "docs/prints-verdelo/1280x720-dark-prospeccao.png"
+  ]
+}

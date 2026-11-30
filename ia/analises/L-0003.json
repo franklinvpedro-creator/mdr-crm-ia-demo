@@ -1,0 +1,136 @@
+{
+  "lead_id": "L-0003",
+  "analisado_em": "2026-11-11T11:20:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "parcial",
+        "resumo": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular.",
+        "validado_na_conversa": false,
+        "trecho": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular."
+      },
+      "decisor": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular.",
+        "validado_na_conversa": true,
+        "trecho": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular."
+      },
+      "prazo": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      }
+    },
+    "decisores": [],
+    "dor": {
+      "texto": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular.",
+      "trecho": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular."
+    },
+    "desejo": {
+      "texto": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular.",
+      "trecho": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular."
+    },
+    "objecoes": [
+      {
+        "tipo": "confianca",
+        "texto": "Tá, eu queria entender as opções. Nunca fiz mentoria, tenho medo.",
+        "tratada": false,
+        "trecho": "Tá, eu queria entender as opções. Nunca fiz mentoria, tenho medo."
+      }
+    ],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "",
+      "data": "",
+      "trecho": ""
+    }
+  },
+  "sugestao": {
+    "etapa": "desqualificado",
+    "motivo": "O BANT veio fora do critério. Revisar com a SDR: a aceitação exige tentativa de requalificação.",
+    "confianca": 0.78,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": "É. Só faço SUS e plantão. Se largar o plantão fico sem caixa, mas queria conhecer o caminho pro particular."
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "parcial",
+      "observacao": "Começou pelo faturamento sem explorar o desejo.",
+      "trecho": "Oi, Cecília! Vi que você fatura até 20 mil. É isso mesmo?"
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "parcial",
+      "observacao": "Confirmou apenas uma faixa, sem validar os quatro itens.",
+      "trecho": "Oi, Cecília! Vi que você fatura até 20 mil. É isso mesmo?"
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_fez",
+      "observacao": "Há espaço para explorar dor, prazo e viabilidade antes de descartar.",
+      "trecho": "Então acho que ainda não é seu momento. Depois você volta."
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "nao_fez",
+      "observacao": "Pode combinar um retorno com data e objetivo.",
+      "trecho": "Então acho que ainda não é seu momento. Depois você volta."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_fez",
+      "observacao": "Vale acolher o receio antes de encerrar.",
+      "trecho": "Tá, eu queria entender as opções. Nunca fiz mentoria, tenho medo."
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

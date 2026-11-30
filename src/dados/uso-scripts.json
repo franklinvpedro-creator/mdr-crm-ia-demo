@@ -1,0 +1,686 @@
+[
+  {
+    "evento_id": "L-0001-E002",
+    "lead_id": "L-0001",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Apresentou-se e perguntou da rotina, com outras palavras."
+  },
+  {
+    "evento_id": "L-0001-E006",
+    "lead_id": "L-0001",
+    "script_id": "s-requalificacao",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Requalificou por urgência e recursos."
+  },
+  {
+    "evento_id": "L-0001-E008",
+    "lead_id": "L-0001",
+    "script_id": "s-convite-decisor",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Chamou quem decide junto."
+  },
+  {
+    "evento_id": "L-0001-E010",
+    "lead_id": "L-0001",
+    "script_id": "s-objecao-preco",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Deixou os valores para a call."
+  },
+  {
+    "evento_id": "L-0002-E002",
+    "lead_id": "L-0002",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Pergunta aberta de dor ou desejo, sem a apresentação."
+  },
+  {
+    "evento_id": "L-0002-E004",
+    "lead_id": "L-0002",
+    "script_id": "s-requalificacao",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Requalificou por urgência e recursos."
+  },
+  {
+    "evento_id": "L-0002-E010",
+    "lead_id": "L-0002",
+    "script_id": "s-objecao-preco",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Deixou os valores para a call."
+  },
+  {
+    "evento_id": "L-0003-E002",
+    "lead_id": "L-0003",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Começou pelo faturamento, não pela dor."
+  },
+  {
+    "evento_id": "L-0004-E002",
+    "lead_id": "L-0004",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Pergunta aberta de dor ou desejo, sem a apresentação."
+  },
+  {
+    "evento_id": "L-0004-E006",
+    "lead_id": "L-0004",
+    "script_id": "s-objecao-preco",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Deixou os valores para a call."
+  },
+  {
+    "evento_id": "L-0005-E002",
+    "lead_id": "L-0005",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Apresentou-se e perguntou da rotina, com outras palavras."
+  },
+  {
+    "evento_id": "L-0005-E003",
+    "lead_id": "L-0005",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0005-E004",
+    "lead_id": "L-0005",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0005-E005",
+    "lead_id": "L-0005",
+    "script_id": "s-followup-d3",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Trouxe um ponto novo, no lugar do caso."
+  },
+  {
+    "evento_id": "L-0005-E006",
+    "lead_id": "L-0005",
+    "script_id": "s-convite-decisor",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Chamou quem decide junto."
+  },
+  {
+    "evento_id": "L-0005-E007",
+    "lead_id": "L-0005",
+    "script_id": "s-followup-d14",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Encerramento respeitoso, com a porta aberta."
+  },
+  {
+    "evento_id": "L-0006-E002",
+    "lead_id": "L-0006",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Perguntou da origem, não da dor. O roteiro pede dor e desejo."
+  },
+  {
+    "evento_id": "L-0006-E005",
+    "lead_id": "L-0006",
+    "script_id": "s-followup-d7-antigo",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Cobrança sem valor. O roteiro atual pede uma pergunta de sim ou não."
+  },
+  {
+    "evento_id": "L-0006-E006",
+    "lead_id": "L-0006",
+    "script_id": "s-followup-d7-antigo",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Cobrança sem valor. O roteiro atual pede uma pergunta de sim ou não."
+  },
+  {
+    "evento_id": "L-0007-E002",
+    "lead_id": "L-0007",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Pergunta aberta de dor ou desejo, sem a apresentação."
+  },
+  {
+    "evento_id": "L-0008-E002",
+    "lead_id": "L-0008",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Apresentação sem pergunta. Faltou a pergunta de dor."
+  },
+  {
+    "evento_id": "L-0009-E002",
+    "lead_id": "L-0009",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "pulou",
+    "observacao": "Perguntou da origem, não da dor. O roteiro pede dor e desejo."
+  },
+  {
+    "evento_id": "L-0010-E002",
+    "lead_id": "L-0010",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Pergunta aberta de dor ou desejo, sem a apresentação."
+  },
+  {
+    "evento_id": "L-0010-E006",
+    "lead_id": "L-0010",
+    "script_id": "s-objecao-preco",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Deixou os valores para a call."
+  },
+  {
+    "evento_id": "L-0012-E002",
+    "lead_id": "L-0012",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Pergunta aberta de dor ou desejo, sem a apresentação."
+  },
+  {
+    "evento_id": "L-0012-E004",
+    "lead_id": "L-0012",
+    "script_id": "s-objecao-preco",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Deixou os valores para a call."
+  },
+  {
+    "evento_id": "L-0012-E007",
+    "lead_id": "L-0012",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0012-E008",
+    "lead_id": "L-0012",
+    "script_id": "s-followup-d3",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Trouxe um ponto novo, no lugar do caso."
+  },
+  {
+    "evento_id": "L-0012-E009",
+    "lead_id": "L-0012",
+    "script_id": "s-convite-decisor",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Chamou quem decide junto."
+  },
+  {
+    "evento_id": "L-0012-E010",
+    "lead_id": "L-0012",
+    "script_id": "s-followup-d14",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Encerramento respeitoso, com a porta aberta."
+  },
+  {
+    "evento_id": "L-0018-E002",
+    "lead_id": "L-0018",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0019-E002",
+    "lead_id": "L-0019",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0019-E003",
+    "lead_id": "L-0019",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0020-E002",
+    "lead_id": "L-0020",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0021-E002",
+    "lead_id": "L-0021",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0021-E003",
+    "lead_id": "L-0021",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0022-E002",
+    "lead_id": "L-0022",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0023-E002",
+    "lead_id": "L-0023",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0023-E003",
+    "lead_id": "L-0023",
+    "script_id": "s-followup-d1",
+    "versao": 1,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Follow-up com valor, como o D1 pede."
+  },
+  {
+    "evento_id": "L-0024-E002",
+    "lead_id": "L-0024",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0025-E002",
+    "lead_id": "L-0025",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0026-E002",
+    "lead_id": "L-0026",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0027-E002",
+    "lead_id": "L-0027",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0028-E002",
+    "lead_id": "L-0028",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0029-E002",
+    "lead_id": "L-0029",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0030-E002",
+    "lead_id": "L-0030",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0031-E002",
+    "lead_id": "L-0031",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0032-E002",
+    "lead_id": "L-0032",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0033-E002",
+    "lead_id": "L-0033",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0034-E002",
+    "lead_id": "L-0034",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0035-E002",
+    "lead_id": "L-0035",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0036-E002",
+    "lead_id": "L-0036",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0037-E002",
+    "lead_id": "L-0037",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0038-E002",
+    "lead_id": "L-0038",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0039-E002",
+    "lead_id": "L-0039",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0040-E002",
+    "lead_id": "L-0040",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0041-E002",
+    "lead_id": "L-0041",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0042-E002",
+    "lead_id": "L-0042",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0043-E002",
+    "lead_id": "L-0043",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0044-E002",
+    "lead_id": "L-0044",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0045-E002",
+    "lead_id": "L-0045",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0046-E002",
+    "lead_id": "L-0046",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0047-E002",
+    "lead_id": "L-0047",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0048-E002",
+    "lead_id": "L-0048",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0049-E002",
+    "lead_id": "L-0049",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0050-E002",
+    "lead_id": "L-0050",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0051-E002",
+    "lead_id": "L-0051",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0052-E002",
+    "lead_id": "L-0052",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0053-E002",
+    "lead_id": "L-0053",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0054-E002",
+    "lead_id": "L-0054",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0055-E002",
+    "lead_id": "L-0055",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0056-E002",
+    "lead_id": "L-0056",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0057-E002",
+    "lead_id": "L-0057",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0058-E002",
+    "lead_id": "L-0058",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 2,
+    "editado": true,
+    "aderencia": "adaptou",
+    "observacao": "Usou a pergunta do roteiro, sem o nome e a apresentação da versão atual."
+  },
+  {
+    "evento_id": "L-0059-E002",
+    "lead_id": "L-0059",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  },
+  {
+    "evento_id": "L-0060-E002",
+    "lead_id": "L-0060",
+    "script_id": "s-abertura-whatsapp",
+    "versao": 1,
+    "editado": false,
+    "aderencia": "seguiu",
+    "observacao": "Abriu com pergunta de dor, como o roteiro."
+  }
+]

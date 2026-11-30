@@ -1,0 +1,21 @@
+node_modules/
+.npm-cache/
+.env
+.env.*
+!.env.example
+dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# referências com dado real · nunca versionar
+referencias-locais/
+.env.local
+data/real/
+docs/prints-reais/
+
+# worktrees do Claude Code
+.claude/worktrees/
+
+# prompts internos · ficam só neste computador
+docs/PROMPT-*.md

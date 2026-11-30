@@ -1,0 +1,6 @@
+[
+  { "categoria": "mentorado", "codigo": "teo", "nome": "Dr. Téo Brisamar", "especialidade": "Clínica médica", "desde": "2026-04-15" },
+  { "categoria": "mentorado", "codigo": "beatriz", "nome": "Dra. Beatriz Solano", "especialidade": "Ginecologia", "desde": "2026-06-02" },
+  { "categoria": "tools", "codigo": "clarice", "nome": "Dra. Clarice Fontes", "especialidade": "Pediatria", "desde": "2026-07-20" },
+  { "categoria": "tools", "codigo": "miguel", "nome": "Dr. Miguel Arantes", "especialidade": "Ortopedia", "desde": "2026-09-05" }
+]

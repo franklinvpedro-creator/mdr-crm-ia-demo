@@ -1,0 +1,88 @@
+{
+  "titulo": "Playbook de vendas do MDR",
+  "versao": 1,
+  "situacao": "Rascunho para a liderança revisar",
+  "atualizado_em": "2026-11-12T09:00:00-03:00",
+  "regras": [
+    "Todo contato começa descobrindo dor e desejo, com pergunta aberta.",
+    "Uma pergunta por mensagem. Espere a resposta.",
+    "Nunca prometer renda, faturamento, resultado garantido ou prazo de resultado.",
+    "Nunca criar urgência falsa.",
+    "Na abertura, não listar entregáveis. O que o MDR entrega aparece na call.",
+    "Valores ficam para a call.",
+    "Quem decide junto vai para a call. Sem decisor, a call vira repetição.",
+    "Pedido para parar encerra o contato na hora."
+  ],
+  "bant": {
+    "orcamento": "Tem como investir agora, ou sabe como vai se organizar para isso. Não é o faturamento do formulário: é o que a pessoa diz na conversa.",
+    "decisor": "Quem decide junto (cônjuge, sócio, pais) está identificado e confirmado na call.",
+    "necessidade": "A dor está dita com as palavras do lead: plantão demais, agenda imprevisível, consultório vazio.",
+    "prazo": "Quer começar agora ou nos próximos 30 dias."
+  },
+  "quem_decide": "Pergunte sempre: “Quem decide isso junto com você?”. Se houver alguém, a call só é marcada com essa pessoa presente. O formulário não pergunta decisor; a conversa precisa perguntar.",
+  "etapas": [
+    {
+      "etapa": "novo",
+      "entrada": "Lead entrou por formulário, Direct, indicação ou lista.",
+      "saida": "A SDR fez o primeiro contato real (mensagem, áudio ou ligação).",
+      "sdr_faz": ["Primeiro contato em até 5 minutos.", "Abrir com pergunta de dor ou desejo.", "Em indicação, citar quem indicou."],
+      "scripts": ["s-abertura-whatsapp", "s-abertura-indicacao", "s-ligacao-inicial"]
+    },
+    {
+      "etapa": "contatado",
+      "entrada": "Primeiro contato feito.",
+      "saida": "O lead respondeu, ou a cadência terminou sem resposta (vai para o Banco).",
+      "sdr_faz": ["Seguir a cadência D1, D3, D7 e D14.", "Cada follow-up leva algo de valor.", "No D14, encerrar com respeito."],
+      "scripts": ["s-followup-d1", "s-followup-d3", "s-followup-d7", "s-followup-d14"]
+    },
+    {
+      "etapa": "respondido",
+      "entrada": "O lead respondeu depois do contato.",
+      "saida": "BANT colhido na conversa ou formulário dentro do critério.",
+      "sdr_faz": ["Responder rápido: quem responde rápido agenda mais.", "Descobrir dor, desejo e prazo.", "Mandar o BANT e perguntar quem decide junto."],
+      "scripts": ["s-envio-bant", "s-requalificacao", "s-convite-decisor"]
+    },
+    {
+      "etapa": "qualificacao",
+      "entrada": "Critério confirmado: médico, prazo e possibilidade de investir.",
+      "saida": "Call agendada com quem decide junto.",
+      "sdr_faz": ["Confirmar os quatro itens do BANT na conversa.", "Convidar quem decide.", "Propor dia e hora."],
+      "scripts": ["s-convite-decisor", "s-objecao-preco", "s-objecao-conjuge", "s-objecao-pensar"]
+    },
+    {
+      "etapa": "agendado",
+      "entrada": "Call criada na agenda.",
+      "saida": "A SDR marcou a call como realizada ou no-show.",
+      "sdr_faz": ["Lembrete na véspera e 1 h antes.", "Confirmar que quem decide estará junto.", "Marcar o comparecimento depois do horário."],
+      "scripts": ["s-confirmacao-vespera", "s-lembrete-1h"]
+    },
+    {
+      "etapa": "no-show",
+      "entrada": "O lead não apareceu na call.",
+      "saida": "Call reagendada, ou cadência de no-show encerrada.",
+      "sdr_faz": ["Remarcar no mesmo dia, sem cobrança.", "Ligar no dia seguinte."],
+      "scripts": ["s-no-show"]
+    },
+    {
+      "etapa": "call_feita",
+      "entrada": "Call realizada.",
+      "saida": "Pagamento ou sinal registrado, ou perda com motivo.",
+      "sdr_faz": ["Perguntar o que ficou claro.", "Tratar objeções com a resposta aprovada."],
+      "scripts": ["s-objecao-pensar", "s-objecao-preco"]
+    },
+    {
+      "etapa": "vendido",
+      "entrada": "Pagamento ou sinal ligado à call.",
+      "saida": "Pós-venda (fora deste CRM).",
+      "sdr_faz": ["Pedir indicação no momento da vitória."],
+      "scripts": ["s-indicacao-pos-venda"]
+    },
+    {
+      "etapa": "banco",
+      "entrada": "Cadência terminou sem resposta.",
+      "saida": "O lead voltou a falar (reengajamento).",
+      "sdr_faz": ["Reengajar perguntando o que mudou."],
+      "scripts": ["s-reengajamento-banco"]
+    }
+  ]
+}

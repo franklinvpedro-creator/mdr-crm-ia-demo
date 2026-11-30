@@ -1,0 +1,135 @@
+{
+  "lead_id": "L-0009",
+  "analisado_em": "2026-11-11T11:43:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "parcial",
+        "resumo": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo.",
+        "validado_na_conversa": true,
+        "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo.",
+        "validado_na_conversa": true,
+        "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+      },
+      "prazo": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      }
+    },
+    "decisores": [
+      {
+        "papel": "conjuge",
+        "vai_estar_na_call": "nao_colhido",
+        "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+      }
+    ],
+    "dor": {
+      "texto": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo.",
+      "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+    },
+    "desejo": {
+      "texto": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo.",
+      "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+    },
+    "objecoes": [],
+    "especialidade": "Pediatria",
+    "cidade": "Vila das Águas",
+    "quem_indicou": {
+      "nome": "Dr. Téo Brisamar",
+      "trecho": "Vim pelo Dr. Téo Brisamar, ele falou da organização da agenda."
+    },
+    "proximo_passo": {
+      "acao": "Combinar horário com o casal",
+      "data": "2026-11-12T09:00:00-03:00",
+      "trecho": "Pode me chamar amanhã às 9h pra combinarmos."
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "parcial",
+      "observacao": "Identificou o marido, falta confirmar a presença.",
+      "trecho": "Sou pediatra em Vila das Águas. Quero ter pacientes particulares recorrentes, hoje dependo do plantão. Meu marido decide comigo."
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Há retorno com hora.",
+      "trecho": "Pode me chamar amanhã às 9h pra combinarmos."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "fez",
+      "observacao": "Perguntou e registrou a indicação nominal.",
+      "trecho": "Vim pelo Dr. Téo Brisamar, ele falou da organização da agenda."
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "checks": [
+    [
+      "mais antigo primeiro entre as três ao vivo",
+      true
+    ],
+    [
+      "espera verde até 5 min",
+      true
+    ],
+    [
+      "espera âmbar até 15 min",
+      true
+    ],
+    [
+      "espera vermelha depois de 15 min",
+      true
+    ],
+    [
+      "menu mostra quantos esperam resposta",
+      true
+    ],
+    [
+      "próximo passo cita o dia pedido",
+      true
+    ],
+    [
+      "primeira resposta sugerida confirma o dia",
+      true
+    ],
+    [
+      "trecho acende na conversa",
+      true
+    ],
+    [
+      "fato acende no copiloto",
+      true
+    ],
+    [
+      "atalho 1 preenche o campo",
+      true
+    ],
+    [
+      "mensagem entra na conversa",
+      true
+    ],
+    [
+      "aviso diz que nada foi enviado",
+      true
+    ],
+    [
+      "lista não pula depois de agir",
+      true
+    ],
+    [
+      "passo seguinte vira agendar",
+      true
+    ],
+    [
+      "sugestão antiga da IA perde o destaque",
+      true
+    ],
+    [
+      "j abre a próxima conversa",
+      true
+    ],
+    [
+      "k volta",
+      true
+    ],
+    [
+      "e esconde eventos do CRM",
+      true
+    ],
+    [
+      "c fecha o copiloto",
+      true
+    ],
+    [
+      "c abre o copiloto",
+      true
+    ],
+    [
+      "? abre os atalhos",
+      true
+    ],
+    [
+      "paleta abre outra conversa",
+      true
+    ],
+    [
+      "filtro Responder agora só traz quem espera",
+      true
+    ],
+    [
+      "busca por especialidade",
+      true
+    ],
+    [
+      "não contatar sem campo de mensagem",
+      true
+    ],
+    [
+      "não contatar sem respostas sugeridas",
+      true
+    ],
+    [
+      "ligação aparece na conversa",
+      true
+    ],
+    [
+      "ligação zera a espera",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "produto": "MDR · CRM de conversa",
+  "finalidade": "Procedência dos ativos Verdelo e contrato da direção visual da demonstração local",
+  "direcao": {
+    "origem_da_decisao": "Escolha explícita do usuário pela referência Verdelo",
+    "foco": [
+      "fundo",
+      "animações",
+      "gráficos",
+      "usabilidade"
+    ],
+    "metodo": "Implementação a partir do código existente e da referência já escolhida",
+    "rodada_de_conceitos": false,
+    "documento_contrato": "docs/DIRECAO-VERDELO.md",
+    "primeiro_viewport": [
+      "fotografia original de sala",
+      "sidebar e área principal em vidro contínuo",
+      "Urbanist",
+      "menta",
+      "identidade MDR"
+    ],
+    "areas_crm_preservadas": [
+      {
+        "id": "conversas",
+        "nome": "Conversas"
+      },
+      {
+        "id": "prospeccao",
+        "nome": "Prospecção"
+      },
+      {
+        "id": "kanban",
+        "nome": "Funil de leads"
+      },
+      {
+        "id": "scripts",
+        "nome": "Scripts"
+      },
+      {
+        "id": "painel",
+        "nome": "Painel de growth"
+      },
+      {
+        "id": "apresentacao",
+        "nome": "Apresentação"
+      }
+    ],
+    "navegacao": {
+      "troca_imediata": true,
+      "entrada_ms": 460,
+      "respeita_prefers_reduced_motion": true
+    },
+    "dados_dos_graficos": "Fictícios, próprios da demonstração local",
+    "temas": {
+      "padrao": "dark",
+      "alternativo": "light",
+      "escuro_padrao_ja_preexistente": true,
+      "preferencia_existente_preservada": true
+    }
+  },
+  "referencia": {
+    "nome": "Verdelo",
+    "url_demo": "https://demo.codeandchill.store/verdelo/",
+    "diretorio_publico_das_imagens": "https://demo.codeandchill.store/verdelo/photos/284-verdelo/",
+    "autor_original_do_demo": "Hasib (OVERSHOOT)",
+    "evidencia_autoria": {
+      "tipo": "Comentário HTML da demonstração pública",
+      "trecho": "© 2026 Hasib (OVERSHOOT)",
+      "copia_inspecionada_na_sessao": "/private/tmp/mdr-verdelo-reference.html",
+      "linha": 2
+    },
+    "aviso_original": {
+      "direitos": "All rights reserved.",
+      "modelo": "Licensed, not sold",
+      "arquivo_de_licenca_referenciado": "LICENSE.md"
+    },
+    "autoria_das_fotografias": "Não individualizada no comentário HTML do demo",
+    "evidencia_estilos": {
+      "copia_inspecionada_na_sessao": "/private/tmp/mdr-verdelo-readable.css",
+      "fonte": "Urbanist",
+      "menta_tema_escuro": "#6EE0A1"
+    },
+    "video_fornecido_pelo_usuario": "verdelo.mp4",
+    "analise_do_video": "docs/referencia-verdelo/README.md"
+  },
+  "ativos": [
+    {
+      "arquivo_origem": "room.jpg",
+      "url_origem": "https://demo.codeandchill.store/verdelo/photos/284-verdelo/room.jpg",
+      "arquivo_local": "src/assets/verdelo-room.jpg",
+      "tema": "dark",
+      "papel": "Fotografia nítida da sala",
+      "bytes": 165994,
+      "sha256": "2d042a1db929284c137a3e3f9a4af234208ddf0f7a32240ffe91f8d09a6943db",
+      "uso": "Demonstração local do CRM MDR",
+      "proveniencia_embutida": "JPEG COM: URL de origem; pixels preservados"
+    },
+    {
+      "arquivo_origem": "room-blur.jpg",
+      "url_origem": "https://demo.codeandchill.store/verdelo/photos/284-verdelo/room-blur.jpg",
+      "arquivo_local": "src/assets/verdelo-room-blur.jpg",
+      "tema": "dark",
+      "papel": "Fotografia desfocada sob o vidro",
+      "bytes": 13315,
+      "sha256": "04e04b95b8b52e8f8780c40638d1e9f5490585a506151ff41d6d900e6478eb42",
+      "uso": "Demonstração local do CRM MDR",
+      "proveniencia_embutida": "JPEG COM: URL de origem; pixels preservados"
+    },
+    {
+      "arquivo_origem": "day.jpg",
+      "url_origem": "https://demo.codeandchill.store/verdelo/photos/284-verdelo/day.jpg",
+      "arquivo_local": "src/assets/verdelo-day.jpg",
+      "tema": "light",
+      "papel": "Fotografia nítida do tema claro",
+      "bytes": 207713,
+      "sha256": "fe77a7feeda4a1bfbc4c5a7910761adf8871a41f41dfad4ebdcaf105716bfd0a",
+      "uso": "Demonstração local do CRM MDR",
+      "proveniencia_embutida": "JPEG COM: URL de origem; pixels preservados"
+    },
+    {
+      "arquivo_origem": "day-blur.jpg",
+      "url_origem": "https://demo.codeandchill.store/verdelo/photos/284-verdelo/day-blur.jpg",
+      "arquivo_local": "src/assets/verdelo-day-blur.jpg",
+      "tema": "light",
+      "papel": "Fotografia desfocada sob o vidro",
+      "bytes": 15687,
+      "sha256": "99f762b929ae12ef6ee8325aa43ee953593b2424f9c2e51ffc2003cb7482a8db",
+      "uso": "Demonstração local do CRM MDR",
+      "proveniencia_embutida": "JPEG COM: URL de origem; pixels preservados"
+    }
+  ],
+  "integracao": {
+    "arquivo_que_importa_as_imagens": "src/App.tsx",
+    "fonte_dos_fundos": "Quatro JPEGs baixados da referência pública e utilizados na demonstração local",
+    "fundo_gerado_ou_conceito_alternativo": false,
+    "arquivos_temporarios_sao_dependencias_do_app": false
+  },
+  "revisao_visual": {
+    "contrato": "docs/DIRECAO-VERDELO.md",
+    "aprovacao_nao_declarada_por_este_registro": true
+  },
+  "modo_da_superficie": "Operate",
+  "autor_documentacao": "Pedro"
+}

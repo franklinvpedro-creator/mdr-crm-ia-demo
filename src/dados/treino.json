@@ -1,0 +1,22 @@
+[
+  {
+    "id": "treino-preco",
+    "titulo": "Lead que pergunta o valor logo de cara",
+    "lead": { "nome": "Dra. Íris Lagoalva", "especialidade": "Dermatologia" },
+    "turnos": [
+      { "lead": "Oi, vi o anúncio. Quanto custa a mentoria?", "categoria": "objecao", "objecao": "preço", "espera": "Deixar valores para a call e voltar para a dor." },
+      { "lead": "Entendi. É que eu tô muito presa no plantão, não sei se dou conta de mais uma coisa.", "categoria": "qualificacao", "espera": "Pergunta aberta sobre a rotina, uma por vez." },
+      { "lead": "Faz sentido conversar sim. Mas quero ver com meu marido antes.", "categoria": "decisor", "objecao": "cônjuge ou sócio", "espera": "Convidar o marido para a call, com dia e hora." }
+    ]
+  },
+  {
+    "id": "treino-pensar",
+    "titulo": "Lead que vai pensar",
+    "lead": { "nome": "Dr. Caio Serrabela", "especialidade": "Ortopedia" },
+    "turnos": [
+      { "lead": "Oi! Preenchi o formulário ontem.", "categoria": "abertura", "espera": "Abrir com pergunta de dor ou desejo." },
+      { "lead": "Quero sair de dois plantões até março. Mas vou pensar um pouco antes de marcar.", "categoria": "objecao", "objecao": "vou pensar", "espera": "Acolher e perguntar o que falta ficar claro, sem pressão." },
+      { "lead": "Acho que é o tempo mesmo. Minha agenda é uma loucura.", "categoria": "objecao", "objecao": "tempo", "espera": "Pergunta aberta sobre o tempo, e propor um horário curto." }
+    ]
+  }
+]

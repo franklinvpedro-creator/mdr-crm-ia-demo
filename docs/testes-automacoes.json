@@ -1,0 +1,110 @@
+{
+  "checks": [
+    [
+      "rascunho da primeira mensagem aparece como sugestão",
+      true
+    ],
+    [
+      "lead que não vai poder ganha Reagendar",
+      true
+    ],
+    [
+      "reagendar registra a call nova",
+      true
+    ],
+    [
+      "comentário fora dos 7 dias recusado com motivo",
+      true
+    ],
+    [
+      "live encerrada recusada",
+      true
+    ],
+    [
+      "segunda DM para a mesma pessoa recusada",
+      true
+    ],
+    [
+      "formulário pelo link vira lead",
+      true
+    ],
+    [
+      "lead do anúncio entra como Tráfego",
+      true
+    ],
+    [
+      "três anúncios sugeridos",
+      true
+    ],
+    [
+      "terceiro sem autorização fora",
+      true
+    ],
+    [
+      "aprovar marca sobe pausado",
+      true
+    ],
+    [
+      "lead novo esperando no topo da fila",
+      true
+    ],
+    [
+      "Quentes do Insta",
+      true
+    ],
+    [
+      "agenda com lembretes",
+      true
+    ],
+    [
+      "disparo é simulação",
+      true
+    ],
+    [
+      "depois do disparo, ninguém recebe de novo hoje",
+      true
+    ],
+    [
+      "clique no e-mail vira tarefa",
+      true
+    ],
+    [
+      "alerta de 5 minutos no Painel",
+      true
+    ],
+    [
+      "eventos pro Meta só de Tráfego",
+      true
+    ],
+    [
+      "call repetida não conta de novo",
+      true
+    ],
+    [
+      "biblioteca mantém três calls depois da repetida",
+      true
+    ],
+    [
+      "importar call nova encontra objeção",
+      true
+    ],
+    [
+      "call nova soma uma vez na biblioteca",
+      true
+    ],
+    [
+      "ranking por embaixador",
+      true
+    ],
+    [
+      "novo código gerado",
+      true
+    ],
+    [
+      "Raio-X com convite para o formulário",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

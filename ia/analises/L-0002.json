@@ -1,0 +1,142 @@
+{
+  "lead_id": "L-0002",
+  "analisado_em": "2026-11-10T11:59:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "colhido",
+        "resumo": "Consigo separar uma reserva e avaliar parcelamento. Quero entender antes de assumir qualquer coisa.",
+        "validado_na_conversa": true,
+        "trecho": "Consigo separar uma reserva e avaliar parcelamento. Quero entender antes de assumir qualquer coisa."
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias.",
+        "validado_na_conversa": true,
+        "trecho": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Se continuar, vou pegar mais dois plantões e quase não ver minha filha. Não tenho carteira de pacientes e preciso construir isso.",
+        "validado_na_conversa": true,
+        "trecho": "Se continuar, vou pegar mais dois plantões e quase não ver minha filha. Não tenho carteira de pacientes e preciso construir isso."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias.",
+        "validado_na_conversa": true,
+        "trecho": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias."
+      }
+    },
+    "decisores": [
+      {
+        "papel": "proprio",
+        "vai_estar_na_call": "sim",
+        "trecho": "Funciona. Quero organizar a agenda e depender menos dos plantões."
+      }
+    ],
+    "dor": {
+      "texto": "Se continuar, vou pegar mais dois plantões e quase não ver minha filha. Não tenho carteira de pacientes e preciso construir isso.",
+      "trecho": "Se continuar, vou pegar mais dois plantões e quase não ver minha filha. Não tenho carteira de pacientes e preciso construir isso."
+    },
+    "desejo": {
+      "texto": "Funciona. Quero organizar a agenda e depender menos dos plantões.",
+      "trecho": "Funciona. Quero organizar a agenda e depender menos dos plantões."
+    },
+    "objecoes": [
+      {
+        "tipo": "preco",
+        "texto": "Acabei de investir e não sobra. Pensei em deixar pra daqui a três meses.",
+        "tratada": true,
+        "trecho": "Acabei de investir e não sobra. Pensei em deixar pra daqui a três meses."
+      }
+    ],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "Call para avaliar o plano",
+      "data": "2026-11-13T10:00:00-03:00",
+      "trecho": "A call é pra avaliar isso, inclusive os valores. Sexta às 10h funciona?"
+    }
+  },
+  "sugestao": {
+    "etapa": "qualificacao",
+    "motivo": "A conversa confirmou necessidade, decisão própria, recursos possíveis e prazo em 30 dias.",
+    "confianca": 0.86,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias."
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "fez",
+      "observacao": "Investigou o momento.",
+      "trecho": "Oi, Breno! Vi seu formulário. O que faria diferença na sua rotina?"
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "fez",
+      "observacao": "Atualizou o prazo usando a resposta do lead.",
+      "trecho": "Eu decido sozinho. Se o plano fizer sentido, quero começar nos próximos 30 dias."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "fez",
+      "observacao": "Explorou viabilidade sem pressionar nem inventar urgência.",
+      "trecho": "Dá pra pensar em separar recursos ou avaliar parcelamento, sem comprometer o básico?"
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "fez",
+      "observacao": "Explicou que os valores são apresentados na call.",
+      "trecho": "A call é pra avaliar isso, inclusive os valores. Sexta às 10h funciona?"
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Combinou o horário da call.",
+      "trecho": "A call é pra avaliar isso, inclusive os valores. Sexta às 10h funciona?"
+    },
+    {
+      "item": "objecao",
+      "resultado": "fez",
+      "observacao": "Tratou a objeção com uma pergunta concreta.",
+      "trecho": "Dá pra pensar em separar recursos ou avaliar parcelamento, sem comprometer o básico?"
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

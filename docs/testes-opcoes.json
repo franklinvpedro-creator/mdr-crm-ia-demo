@@ -1,0 +1,996 @@
+{
+  "checks": [
+    {
+      "name": "verdelo: arquivo abre na opção certa",
+      "pass": true
+    },
+    {
+      "name": "verdelo: assinatura original Michroma",
+      "pass": true
+    },
+    {
+      "name": "verdelo: somente MDR na assinatura",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/dark/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1440/light/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/dark/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "verdelo/1280/light/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "verdelo: números do gráfico batem com total",
+      "pass": true
+    },
+    {
+      "name": "verdelo: calls filtra decisor",
+      "pass": true
+    },
+    {
+      "name": "verdelo: barra mostra status escolhido",
+      "pass": true
+    },
+    {
+      "name": "verdelo: células somam entradas do gráfico",
+      "pass": true
+    },
+    {
+      "name": "verdelo: dia selecionado",
+      "pass": true
+    },
+    {
+      "name": "verdelo: teclado navega pelos dias",
+      "pass": true
+    },
+    {
+      "name": "verdelo: call sem base mostra N/D",
+      "pass": true
+    },
+    {
+      "name": "verdelo: mapa sem base mostra zeros",
+      "pass": true
+    },
+    {
+      "name": "verdelo: seletor troca sem recarregar",
+      "pass": true
+    },
+    {
+      "name": "verdelo: filtro/dados preservados",
+      "pass": true
+    },
+    {
+      "name": "verdelo: recarregar volta à opção do arquivo",
+      "pass": true
+    },
+    {
+      "name": "verdelo: controles inferiores no notebook",
+      "pass": true
+    },
+    {
+      "name": "verdelo: indicadores estáveis após animação",
+      "pass": true
+    },
+    {
+      "name": "verdelo: gráfico de calls revela ao rolar",
+      "pass": true
+    },
+    {
+      "name": "verdelo: mapa animado ao rolar",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: arquivo abre na opção certa",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: assinatura original Michroma",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: somente MDR na assinatura",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/dark/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1440/light/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/dark/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/conversas: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/conversas: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/conversas: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/conversas: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/prospeccao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/prospeccao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/prospeccao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/prospeccao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/kanban: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/kanban: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/kanban: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/kanban: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/scripts: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/scripts: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/scripts: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/scripts: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/painel: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/painel: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/painel: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/painel: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/apresentacao: sem overflow externo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/apresentacao: dados fictícios identificados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/apresentacao: marca contida",
+      "pass": true
+    },
+    {
+      "name": "esmeralda/1280/light/apresentacao: logo não encosta no controle",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: números do gráfico batem com total",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: calls filtra decisor",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: barra mostra status escolhido",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: células somam entradas do gráfico",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: dia selecionado",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: teclado navega pelos dias",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: call sem base mostra N/D",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: mapa sem base mostra zeros",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: seletor troca sem recarregar",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: filtro/dados preservados",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: recarregar volta à opção do arquivo",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: controles inferiores no notebook",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: indicadores estáveis após animação",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: gráfico de calls revela ao rolar",
+      "pass": true
+    },
+    {
+      "name": "esmeralda: mapa animado ao rolar",
+      "pass": true
+    },
+    {
+      "name": "sem erros no console",
+      "pass": true
+    },
+    {
+      "name": "sem chamadas externas",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "captures": [
+    "docs/prints-opcoes/verdelo-1440-dark-conversas.png",
+    "docs/prints-opcoes/verdelo-1440-dark-prospeccao.png",
+    "docs/prints-opcoes/verdelo-1440-dark-kanban.png",
+    "docs/prints-opcoes/verdelo-1440-dark-scripts.png",
+    "docs/prints-opcoes/verdelo-1440-dark-painel.png",
+    "docs/prints-opcoes/verdelo-1440-dark-calls.png",
+    "docs/prints-opcoes/verdelo-1440-dark-mapa.png",
+    "docs/prints-opcoes/verdelo-1440-dark-apresentacao.png",
+    "docs/prints-opcoes/verdelo-1440-light-conversas.png",
+    "docs/prints-opcoes/verdelo-1440-light-prospeccao.png",
+    "docs/prints-opcoes/verdelo-1440-light-kanban.png",
+    "docs/prints-opcoes/verdelo-1440-light-scripts.png",
+    "docs/prints-opcoes/verdelo-1440-light-painel.png",
+    "docs/prints-opcoes/verdelo-1440-light-calls.png",
+    "docs/prints-opcoes/verdelo-1440-light-mapa.png",
+    "docs/prints-opcoes/verdelo-1440-light-apresentacao.png",
+    "docs/prints-opcoes/verdelo-1280-dark-conversas.png",
+    "docs/prints-opcoes/verdelo-1280-dark-prospeccao.png",
+    "docs/prints-opcoes/verdelo-1280-dark-kanban.png",
+    "docs/prints-opcoes/verdelo-1280-dark-scripts.png",
+    "docs/prints-opcoes/verdelo-1280-dark-painel.png",
+    "docs/prints-opcoes/verdelo-1280-dark-calls.png",
+    "docs/prints-opcoes/verdelo-1280-dark-mapa.png",
+    "docs/prints-opcoes/verdelo-1280-dark-apresentacao.png",
+    "docs/prints-opcoes/verdelo-1280-light-conversas.png",
+    "docs/prints-opcoes/verdelo-1280-light-prospeccao.png",
+    "docs/prints-opcoes/verdelo-1280-light-kanban.png",
+    "docs/prints-opcoes/verdelo-1280-light-scripts.png",
+    "docs/prints-opcoes/verdelo-1280-light-painel.png",
+    "docs/prints-opcoes/verdelo-1280-light-calls.png",
+    "docs/prints-opcoes/verdelo-1280-light-mapa.png",
+    "docs/prints-opcoes/verdelo-1280-light-apresentacao.png",
+    "docs/prints-opcoes/verdelo-aparencia.png",
+    "docs/prints-opcoes/verdelo-1280x720.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-conversas.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-prospeccao.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-kanban.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-scripts.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-painel.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-calls.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-mapa.png",
+    "docs/prints-opcoes/esmeralda-1440-dark-apresentacao.png",
+    "docs/prints-opcoes/esmeralda-1440-light-conversas.png",
+    "docs/prints-opcoes/esmeralda-1440-light-prospeccao.png",
+    "docs/prints-opcoes/esmeralda-1440-light-kanban.png",
+    "docs/prints-opcoes/esmeralda-1440-light-scripts.png",
+    "docs/prints-opcoes/esmeralda-1440-light-painel.png",
+    "docs/prints-opcoes/esmeralda-1440-light-calls.png",
+    "docs/prints-opcoes/esmeralda-1440-light-mapa.png",
+    "docs/prints-opcoes/esmeralda-1440-light-apresentacao.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-conversas.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-prospeccao.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-kanban.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-scripts.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-painel.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-calls.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-mapa.png",
+    "docs/prints-opcoes/esmeralda-1280-dark-apresentacao.png",
+    "docs/prints-opcoes/esmeralda-1280-light-conversas.png",
+    "docs/prints-opcoes/esmeralda-1280-light-prospeccao.png",
+    "docs/prints-opcoes/esmeralda-1280-light-kanban.png",
+    "docs/prints-opcoes/esmeralda-1280-light-scripts.png",
+    "docs/prints-opcoes/esmeralda-1280-light-painel.png",
+    "docs/prints-opcoes/esmeralda-1280-light-calls.png",
+    "docs/prints-opcoes/esmeralda-1280-light-mapa.png",
+    "docs/prints-opcoes/esmeralda-1280-light-apresentacao.png",
+    "docs/prints-opcoes/esmeralda-aparencia.png",
+    "docs/prints-opcoes/esmeralda-1280x720.png"
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "checks": [
+    {
+      "name": "esmeralda-light-1280x800-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 721,
+        "profileBottom": 773,
+        "sidebarTop": 16,
+        "sidebarBottom": 784,
+        "navBottom": 467,
+        "bottomTop": 545,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1280x800-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x800-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x800-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 726,
+        "profileBottom": 773,
+        "sidebarTop": 16,
+        "sidebarBottom": 784,
+        "navBottom": 517,
+        "bottomTop": 562,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1280x800-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x800-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x720-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 641,
+        "profileBottom": 693,
+        "sidebarTop": 16,
+        "sidebarBottom": 704,
+        "navBottom": 465,
+        "bottomTop": 465,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1280x720-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x720-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x720-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 646,
+        "profileBottom": 693,
+        "sidebarTop": 16,
+        "sidebarBottom": 704,
+        "navBottom": 482,
+        "bottomTop": 482,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1280x720-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1280x720-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1440x1000-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 903,
+        "profileBottom": 963,
+        "sidebarTop": 22,
+        "sidebarBottom": 978,
+        "navBottom": 574,
+        "bottomTop": 661,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1440x1000-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1440x1000-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1440x1000-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 908,
+        "profileBottom": 963,
+        "sidebarTop": 22,
+        "sidebarBottom": 978,
+        "navBottom": 608,
+        "bottomTop": 678,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-light-1440x1000-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-light-1440x1000-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x800-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 721,
+        "profileBottom": 773,
+        "sidebarTop": 16,
+        "sidebarBottom": 784,
+        "navBottom": 467,
+        "bottomTop": 545,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1280x800-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x800-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x800-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 726,
+        "profileBottom": 773,
+        "sidebarTop": 16,
+        "sidebarBottom": 784,
+        "navBottom": 517,
+        "bottomTop": 562,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1280x800-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x800-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x720-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 641,
+        "profileBottom": 693,
+        "sidebarTop": 16,
+        "sidebarBottom": 704,
+        "navBottom": 465,
+        "bottomTop": 465,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1280x720-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x720-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x720-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 646,
+        "profileBottom": 693,
+        "sidebarTop": 16,
+        "sidebarBottom": 704,
+        "navBottom": 482,
+        "bottomTop": 482,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1280x720-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1280x720-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 903,
+        "profileBottom": 963,
+        "sidebarTop": 22,
+        "sidebarBottom": 978,
+        "navBottom": 574,
+        "bottomTop": 661,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 908,
+        "profileBottom": 963,
+        "sidebarTop": 22,
+        "sidebarBottom": 978,
+        "navBottom": 608,
+        "bottomTop": 678,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "esmeralda-dark-1440x1000-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x800-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 715,
+        "profileBottom": 768,
+        "sidebarTop": 18,
+        "sidebarBottom": 782,
+        "navBottom": 473,
+        "bottomTop": 473,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1280x800-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x800-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x800-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 720,
+        "profileBottom": 768,
+        "sidebarTop": 18,
+        "sidebarBottom": 782,
+        "navBottom": 490,
+        "bottomTop": 490,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1280x800-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x800-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x720-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 635,
+        "profileBottom": 688,
+        "sidebarTop": 18,
+        "sidebarBottom": 702,
+        "navBottom": 435,
+        "bottomTop": 435,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1280x720-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x720-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x720-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 640,
+        "profileBottom": 688,
+        "sidebarTop": 18,
+        "sidebarBottom": 702,
+        "navBottom": 446,
+        "bottomTop": 446,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1280x720-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1280x720-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1440x1000-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 915,
+        "profileBottom": 968,
+        "sidebarTop": 18,
+        "sidebarBottom": 982,
+        "navBottom": 526,
+        "bottomTop": 673,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1440x1000-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1440x1000-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1440x1000-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 920,
+        "profileBottom": 968,
+        "sidebarTop": 18,
+        "sidebarBottom": 982,
+        "navBottom": 564,
+        "bottomTop": 690,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-light-1440x1000-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-light-1440x1000-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x800-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 715,
+        "profileBottom": 768,
+        "sidebarTop": 18,
+        "sidebarBottom": 782,
+        "navBottom": 473,
+        "bottomTop": 473,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1280x800-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x800-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x800-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 720,
+        "profileBottom": 768,
+        "sidebarTop": 18,
+        "sidebarBottom": 782,
+        "navBottom": 490,
+        "bottomTop": 490,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1280x800-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x800-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x720-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 635,
+        "profileBottom": 688,
+        "sidebarTop": 18,
+        "sidebarBottom": 702,
+        "navBottom": 435,
+        "bottomTop": 435,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1280x720-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x720-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x720-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 640,
+        "profileBottom": 688,
+        "sidebarTop": 18,
+        "sidebarBottom": 702,
+        "navBottom": 446,
+        "bottomTop": 446,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1280x720-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1280x720-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1440x1000-aberto: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 915,
+        "profileBottom": 968,
+        "sidebarTop": 18,
+        "sidebarBottom": 982,
+        "navBottom": 526,
+        "bottomTop": 673,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1440x1000-aberto: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1440x1000-aberto: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1440x1000-recolhido: perfil visível e sem sobreposição",
+      "ok": true,
+      "detail": {
+        "profileTop": 920,
+        "profileBottom": 968,
+        "sidebarTop": 18,
+        "sidebarBottom": 982,
+        "navBottom": 564,
+        "bottomTop": 690,
+        "profileHit": true,
+        "pageOverflow": false
+      }
+    },
+    {
+      "name": "verdelo-dark-1440x1000-recolhido: última aba acessível pelo teclado",
+      "ok": true
+    },
+    {
+      "name": "verdelo-dark-1440x1000-recolhido: indicador acompanha a aba",
+      "ok": true
+    },
+    {
+      "name": "zero erros no console",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero requisições de rede",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

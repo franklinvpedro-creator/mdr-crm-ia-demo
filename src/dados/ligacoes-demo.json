@@ -1,0 +1,17 @@
+{
+  "_sobre": "Ligações fictícias da demonstração (reunião de 13/11, item 10). Entram no meio do histórico de leads de exemplo, sem mudar o último contato. Só a App aplica.",
+  "eventos": [
+    { "id": "LIG-L-0029-1", "lead_id": "L-0029", "em": "2026-11-12T06:08:00-03:00", "autor": "sdr-1", "resultado": "nao_atendeu", "duracao": 0 },
+    { "id": "LIG-L-0025-1", "lead_id": "L-0025", "em": "2026-11-11T07:06:00-03:00", "autor": "sdr-1", "resultado": "caixa_postal", "duracao": 0 },
+    { "id": "LIG-L-0034-1", "lead_id": "L-0034", "em": "2026-11-06T07:05:00-03:00", "autor": "sdr-1", "resultado": "nao_atendeu", "duracao": 0 },
+    { "id": "LIG-L-0042-1", "lead_id": "L-0042", "em": "2026-11-08T08:35:00-03:00", "autor": "sdr-1", "resultado": "conversou", "duracao": 360, "texto": "Conversamos sobre a rotina de plantão. Ficou de pensar no melhor dia para a call." },
+    { "id": "LIG-L-0024-1", "lead_id": "L-0024", "em": "2026-10-20T08:20:00-03:00", "autor": "sdr-1", "resultado": "conversou", "duracao": 240 },
+    { "id": "LIG-L-0040-1", "lead_id": "L-0040", "em": "2026-10-24T07:20:00-03:00", "autor": "sdr-1", "resultado": "sem_interesse", "duracao": 120, "texto": "Disse que agora não quer mudar a rotina." },
+    { "id": "LIG-L-0054-1", "lead_id": "L-0054", "em": "2026-11-11T08:38:00-03:00", "autor": "sdr-2", "resultado": "agendou", "duracao": 180 },
+    { "id": "LIG-L-0058-1", "lead_id": "L-0058", "em": "2026-11-12T07:42:00-03:00", "autor": "sdr-2", "resultado": "agendou", "duracao": 120 },
+    { "id": "LIG-L-0050-1", "lead_id": "L-0050", "em": "2026-11-10T06:51:00-03:00", "autor": "sdr-2", "resultado": "agendou", "duracao": 120 },
+    { "id": "LIG-L-0047-1", "lead_id": "L-0047", "em": "2026-11-02T06:55:00-03:00", "autor": "sdr-2", "resultado": "nao_atendeu", "duracao": 0 },
+    { "id": "LIG-L-0059-1", "lead_id": "L-0059", "em": "2026-11-05T10:05:00-03:00", "autor": "sdr-2", "resultado": "sem_interesse", "duracao": 180, "texto": "Depois da call, disse que não vai seguir agora." },
+    { "id": "LIG-L-0043-1", "lead_id": "L-0043", "em": "2026-11-01T07:50:00-03:00", "autor": "sdr-2", "resultado": "caixa_postal", "duracao": 0 }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "checks": [
+    [
+      "prévia da importação conta scripts e pendências",
+      true
+    ],
+    [
+      "importação avisa e oferece desfazer",
+      true
+    ],
+    [
+      "importados entram em validação",
+      true
+    ],
+    [
+      "bloqueio de promessa aparece no checklist",
+      true
+    ],
+    [
+      "bloqueio de urgência falsa aparece",
+      true
+    ],
+    [
+      "aprovar fica bloqueado",
+      true
+    ],
+    [
+      "checklist atualiza ao vivo",
+      true
+    ],
+    [
+      "gestor aprova sem bloqueio",
+      true
+    ],
+    [
+      "card aparece aprovado",
+      true
+    ],
+    [
+      "SDR não aprova",
+      true
+    ],
+    [
+      "S abre a busca de scripts",
+      true
+    ],
+    [
+      "busca só traz aprovados",
+      true
+    ],
+    [
+      "script entra preenchido com o lead",
+      true
+    ],
+    [
+      "mostra qual script e versão estão no campo",
+      true
+    ],
+    [
+      "Enter não registra com variável vazia",
+      true
+    ],
+    [
+      "aviso aparece no próprio campo",
+      true
+    ],
+    [
+      "depois de preencher, registra",
+      true
+    ],
+    [
+      "mensagem registrada com o dia e a hora",
+      true
+    ],
+    [
+      "nada foi enviado",
+      true
+    ],
+    [
+      "aviso de promessa aparece ao digitar",
+      true
+    ],
+    [
+      "promessa não é registrada",
+      true
+    ],
+    [
+      "arrastar muda a ordem da etapa",
+      true
+    ],
+    [
+      "arrastar avisa com desfazer",
+      true
+    ],
+    [
+      "Alt + seta também reordena",
+      true
+    ],
+    [
+      "copiar confirma",
+      true
+    ],
+    [
+      "registrar envio é simulação",
+      true
+    ],
+    [
+      "contador do dia anda",
+      true
+    ],
+    [
+      "respondeu pausa a cadência",
+      true
+    ],
+    [
+      "J seleciona a próxima linha",
+      true
+    ],
+    [
+      "relatório de scripts no Painel",
+      true
+    ],
+    [
+      "amostra pequena abaixo de 20 usos",
+      true
+    ],
+    [
+      "comparação avisa que é indicativa",
+      true
+    ],
+    [
+      "objeção sem resposta oferece criar script",
+      true
+    ],
+    [
+      "treino termina com checklist, sem nota",
+      true
+    ],
+    [
+      "mensagens da SDR mostram a leitura do roteiro",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

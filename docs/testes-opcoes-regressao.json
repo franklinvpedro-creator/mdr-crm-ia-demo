@@ -1,0 +1,785 @@
+{
+  "generatedAt": "2026-11-13T05:59:44.909Z",
+  "browser": "Chromium headless; offline; sem requisições externas permitidas",
+  "total": 182,
+  "passed": 182,
+  "runs": [
+    {
+      "visual": "verdelo",
+      "html": "DEMO-ABRIR-AQUI.html",
+      "suite": "kanban",
+      "exitCode": 0,
+      "log": "19 verificações do kanban passaram.\n",
+      "checks": [
+        {
+          "name": "Fila recolhida no início",
+          "pass": true
+        },
+        {
+          "name": "Fila abre pelo botão",
+          "pass": true
+        },
+        {
+          "name": "Cartão habilitado para arrastar",
+          "pass": true
+        },
+        {
+          "name": "Mover funciona pelo teclado",
+          "pass": true
+        },
+        {
+          "name": "Escape fecha sem mover",
+          "pass": true
+        },
+        {
+          "name": "Arrastar abre revisão do destino",
+          "pass": true
+        },
+        {
+          "name": "Destino do drop preselecionado",
+          "pass": true
+        },
+        {
+          "name": "Nada muda antes da confirmação",
+          "pass": true
+        },
+        {
+          "name": "Card mudou após confirmação",
+          "pass": true
+        },
+        {
+          "name": "Estado visual do drag limpo",
+          "pass": true
+        },
+        {
+          "name": "Soltar na mesma etapa não abre diálogo",
+          "pass": true
+        },
+        {
+          "name": "Banco recebe card pelo fluxo acessível",
+          "pass": true
+        },
+        {
+          "name": "Todas as saídas têm área de drop",
+          "pass": true
+        },
+        {
+          "name": "Opt-out não pode arrastar",
+          "pass": true
+        },
+        {
+          "name": "Opt-out informa bloqueio no Mover",
+          "pass": true
+        },
+        {
+          "name": "Seta desloca quadro horizontalmente",
+          "pass": true
+        },
+        {
+          "name": "Seta permite voltar às etapas iniciais",
+          "pass": true
+        },
+        {
+          "name": "Nenhum erro de console",
+          "pass": true
+        },
+        {
+          "name": "Nenhuma chamada de rede",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "report": "docs/regressao-opcoes/verdelo/kanban.json"
+    },
+    {
+      "visual": "verdelo",
+      "html": "DEMO-ABRIR-AQUI.html",
+      "suite": "usabilidade",
+      "exitCode": 0,
+      "log": "{\n  \"checks\": 72,\n  \"failures\": [],\n  \"errors\": [],\n  \"requests\": [],\n  \"captures\": [\n    \"docs/regressao-opcoes/verdelo/prints/1440-dark-sidebar-collapsed.png\",\n    \"docs/regressao-opcoes/verdelo/prints/1440-dark-modal-requalificacao.png\",\n    \"docs/regressao-opcoes/verdelo/prints/1440-dark-drag-confirmacao.png\",\n    \"docs/regressao-opcoes/verdelo/prints/1440-dark-drag-concluido.png\"\n  ]\n}\n",
+      "checks": [
+        {
+          "name": "conversas abre com menu recolhido",
+          "pass": true
+        },
+        {
+          "name": "funil abre com menu aberto",
+          "pass": true
+        },
+        {
+          "name": "menu recolhe sem ocultar navegação acessível",
+          "pass": true
+        },
+        {
+          "name": "navegação funciona com menu recolhido",
+          "pass": true
+        },
+        {
+          "name": "menu expande novamente",
+          "pass": true
+        },
+        {
+          "name": "busca herdada fica visível no painel",
+          "pass": true
+        },
+        {
+          "name": "painel reflete lead pesquisado",
+          "pass": true
+        },
+        {
+          "name": "limpar restaura base completa",
+          "pass": true
+        },
+        {
+          "name": "gráfico troca de entradas para contatos",
+          "pass": true
+        },
+        {
+          "name": "tabela acessível do gráfico abre",
+          "pass": true
+        },
+        {
+          "name": "edição salva antes do reset",
+          "pass": true
+        },
+        {
+          "name": "reset restaura base",
+          "pass": true
+        },
+        {
+          "name": "desfazer reset recupera edição",
+          "pass": true
+        },
+        {
+          "name": "destino igual mostra erro no formulário",
+          "pass": true
+        },
+        {
+          "name": "erro preserva motivo digitado",
+          "pass": true
+        },
+        {
+          "name": "desqualificação exige requalificação com erro inline",
+          "pass": true
+        },
+        {
+          "name": "erro não move o lead",
+          "pass": true
+        },
+        {
+          "name": "mover para agendado abre agenda",
+          "pass": true
+        },
+        {
+          "name": "escolher agendado não altera etapa antes de salvar call",
+          "pass": true
+        },
+        {
+          "name": "cancelar agenda mantém etapa",
+          "pass": true
+        },
+        {
+          "name": "venda sem call mostra orientação inline",
+          "pass": true
+        },
+        {
+          "name": "venda sem call não altera etapa",
+          "pass": true
+        },
+        {
+          "name": "mover call feita pede comparecimento",
+          "pass": true
+        },
+        {
+          "name": "comparecimento não muda sem confirmação",
+          "pass": true
+        },
+        {
+          "name": "confirmar comparecimento move etapa",
+          "pass": true
+        },
+        {
+          "name": "confirmar comparecimento atualiza call",
+          "pass": true
+        },
+        {
+          "name": "venda abre registro financeiro",
+          "pass": true
+        },
+        {
+          "name": "valor começa vazio",
+          "pass": true
+        },
+        {
+          "name": "valor vazio impede pagamento",
+          "pass": true
+        },
+        {
+          "name": "pagamento confirmado move para vendido",
+          "pass": true
+        },
+        {
+          "name": "pagamento registrado na conversa",
+          "pass": true
+        },
+        {
+          "name": "recebido no painel cresce pelo sinal registrado",
+          "pass": true
+        },
+        {
+          "name": "perda começa sem motivo preselecionado",
+          "pass": true
+        },
+        {
+          "name": "perda exige seleção explícita do motivo",
+          "pass": true
+        },
+        {
+          "name": "perda não muda sem motivo",
+          "pass": true
+        },
+        {
+          "name": "card oferece arrastar nativo",
+          "pass": true
+        },
+        {
+          "name": "arrastar abre confirmação no destino",
+          "pass": true
+        },
+        {
+          "name": "arrastar não muda card antes da confirmação",
+          "pass": true
+        },
+        {
+          "name": "confirmar arrasto coloca card na coluna escolhida",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "nenhuma chamada de rede",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "report": "docs/regressao-opcoes/verdelo/usabilidade.json"
+    },
+    {
+      "visual": "esmeralda",
+      "html": "DEMO-OPCAO-2-ESMERALDA.html",
+      "suite": "kanban",
+      "exitCode": 0,
+      "log": "19 verificações do kanban passaram.\n",
+      "checks": [
+        {
+          "name": "Fila recolhida no início",
+          "pass": true
+        },
+        {
+          "name": "Fila abre pelo botão",
+          "pass": true
+        },
+        {
+          "name": "Cartão habilitado para arrastar",
+          "pass": true
+        },
+        {
+          "name": "Mover funciona pelo teclado",
+          "pass": true
+        },
+        {
+          "name": "Escape fecha sem mover",
+          "pass": true
+        },
+        {
+          "name": "Arrastar abre revisão do destino",
+          "pass": true
+        },
+        {
+          "name": "Destino do drop preselecionado",
+          "pass": true
+        },
+        {
+          "name": "Nada muda antes da confirmação",
+          "pass": true
+        },
+        {
+          "name": "Card mudou após confirmação",
+          "pass": true
+        },
+        {
+          "name": "Estado visual do drag limpo",
+          "pass": true
+        },
+        {
+          "name": "Soltar na mesma etapa não abre diálogo",
+          "pass": true
+        },
+        {
+          "name": "Banco recebe card pelo fluxo acessível",
+          "pass": true
+        },
+        {
+          "name": "Todas as saídas têm área de drop",
+          "pass": true
+        },
+        {
+          "name": "Opt-out não pode arrastar",
+          "pass": true
+        },
+        {
+          "name": "Opt-out informa bloqueio no Mover",
+          "pass": true
+        },
+        {
+          "name": "Seta desloca quadro horizontalmente",
+          "pass": true
+        },
+        {
+          "name": "Seta permite voltar às etapas iniciais",
+          "pass": true
+        },
+        {
+          "name": "Nenhum erro de console",
+          "pass": true
+        },
+        {
+          "name": "Nenhuma chamada de rede",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "report": "docs/regressao-opcoes/esmeralda/kanban.json"
+    },
+    {
+      "visual": "esmeralda",
+      "html": "DEMO-OPCAO-2-ESMERALDA.html",
+      "suite": "usabilidade",
+      "exitCode": 0,
+      "log": "{\n  \"checks\": 72,\n  \"failures\": [],\n  \"errors\": [],\n  \"requests\": [],\n  \"captures\": [\n    \"docs/regressao-opcoes/esmeralda/prints/1440-dark-sidebar-collapsed.png\",\n    \"docs/regressao-opcoes/esmeralda/prints/1440-dark-modal-requalificacao.png\",\n    \"docs/regressao-opcoes/esmeralda/prints/1440-dark-drag-confirmacao.png\",\n    \"docs/regressao-opcoes/esmeralda/prints/1440-dark-drag-concluido.png\"\n  ]\n}\n",
+      "checks": [
+        {
+          "name": "conversas abre com menu recolhido",
+          "pass": true
+        },
+        {
+          "name": "funil abre com menu aberto",
+          "pass": true
+        },
+        {
+          "name": "menu recolhe sem ocultar navegação acessível",
+          "pass": true
+        },
+        {
+          "name": "navegação funciona com menu recolhido",
+          "pass": true
+        },
+        {
+          "name": "menu expande novamente",
+          "pass": true
+        },
+        {
+          "name": "busca herdada fica visível no painel",
+          "pass": true
+        },
+        {
+          "name": "painel reflete lead pesquisado",
+          "pass": true
+        },
+        {
+          "name": "limpar restaura base completa",
+          "pass": true
+        },
+        {
+          "name": "gráfico troca de entradas para contatos",
+          "pass": true
+        },
+        {
+          "name": "tabela acessível do gráfico abre",
+          "pass": true
+        },
+        {
+          "name": "edição salva antes do reset",
+          "pass": true
+        },
+        {
+          "name": "reset restaura base",
+          "pass": true
+        },
+        {
+          "name": "desfazer reset recupera edição",
+          "pass": true
+        },
+        {
+          "name": "destino igual mostra erro no formulário",
+          "pass": true
+        },
+        {
+          "name": "erro preserva motivo digitado",
+          "pass": true
+        },
+        {
+          "name": "desqualificação exige requalificação com erro inline",
+          "pass": true
+        },
+        {
+          "name": "erro não move o lead",
+          "pass": true
+        },
+        {
+          "name": "mover para agendado abre agenda",
+          "pass": true
+        },
+        {
+          "name": "escolher agendado não altera etapa antes de salvar call",
+          "pass": true
+        },
+        {
+          "name": "cancelar agenda mantém etapa",
+          "pass": true
+        },
+        {
+          "name": "venda sem call mostra orientação inline",
+          "pass": true
+        },
+        {
+          "name": "venda sem call não altera etapa",
+          "pass": true
+        },
+        {
+          "name": "mover call feita pede comparecimento",
+          "pass": true
+        },
+        {
+          "name": "comparecimento não muda sem confirmação",
+          "pass": true
+        },
+        {
+          "name": "confirmar comparecimento move etapa",
+          "pass": true
+        },
+        {
+          "name": "confirmar comparecimento atualiza call",
+          "pass": true
+        },
+        {
+          "name": "venda abre registro financeiro",
+          "pass": true
+        },
+        {
+          "name": "valor começa vazio",
+          "pass": true
+        },
+        {
+          "name": "valor vazio impede pagamento",
+          "pass": true
+        },
+        {
+          "name": "pagamento confirmado move para vendido",
+          "pass": true
+        },
+        {
+          "name": "pagamento registrado na conversa",
+          "pass": true
+        },
+        {
+          "name": "recebido no painel cresce pelo sinal registrado",
+          "pass": true
+        },
+        {
+          "name": "perda começa sem motivo preselecionado",
+          "pass": true
+        },
+        {
+          "name": "perda exige seleção explícita do motivo",
+          "pass": true
+        },
+        {
+          "name": "perda não muda sem motivo",
+          "pass": true
+        },
+        {
+          "name": "card oferece arrastar nativo",
+          "pass": true
+        },
+        {
+          "name": "arrastar abre confirmação no destino",
+          "pass": true
+        },
+        {
+          "name": "arrastar não muda card antes da confirmação",
+          "pass": true
+        },
+        {
+          "name": "confirmar arrasto coloca card na coluna escolhida",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1280 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 light: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 light: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Conversas 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Funil de leads 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Painel de growth 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 dark: sem rolagem horizontal da página",
+          "pass": true
+        },
+        {
+          "name": "Apresentação 1440 dark: selo permanece visível",
+          "pass": true
+        },
+        {
+          "name": "nenhuma chamada de rede",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "requests": [],
+      "report": "docs/regressao-opcoes/esmeralda/usabilidade.json"
+    }
+  ],
+  "harness": "A opção Esmeralda abre no Painel; a cópia da suíte de usabilidade navega para Conversas antes de cada cenário. Os testes originais não foram alterados."
+}

@@ -1,0 +1,387 @@
+/* Gráficos Verdelo. Escopo local, sem alterar o shell ou os tokens globais. */
+.vc-activity,
+.vc-origins {
+  --vc-data: var(--primary);
+  --vc-data-top: #42ad76;
+  --vc-data-bottom: #096b43;
+  --vc-curve: #467c62;
+  --vc-tube: #153b2621;
+  --vc-tube-rim: #244c3433;
+  --vc-grid: #244c3420;
+  --vc-muted: var(--muted);
+  --vc-origin-0: var(--primary);
+  --vc-origin-1: #477e67;
+  --vc-origin-2: #a2914e;
+  --vc-origin-3: #637fa0;
+  --vc-origin-4: #a47669;
+  --vc-origin-5: #657b53;
+  --vc-origin-6: #678a8b;
+  --vc-origin-7: #8a789d;
+  --vc-origin-8: #ac874a;
+  --vc-origin-9: #538c7c;
+  --vc-origin-10: #88958d;
+  --vc-origin-11: #9c6e83;
+  min-width: 0;
+  font-family: "Urbanist", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+[data-theme="dark"] :is(.vc-activity, .vc-origins) {
+  --vc-data: #7bdba6;
+  --vc-data-top: #b0edc9;
+  --vc-data-bottom: #4ba77c;
+  --vc-curve: #d1ddad;
+  --vc-tube: #d7f5e416;
+  --vc-tube-rim: #d7f5e41c;
+  --vc-grid: #d7f5e414;
+  --vc-muted: var(--vd-texto-2, var(--muted));
+  --vc-origin-0: #7bdba6;
+  --vc-origin-1: #82a893;
+  --vc-origin-2: #bdcba3;
+  --vc-origin-3: #9bb3c7;
+  --vc-origin-4: #c4a599;
+  --vc-origin-5: #8caa75;
+  --vc-origin-6: #80aeb0;
+  --vc-origin-7: #a497b7;
+  --vc-origin-8: #c4ac74;
+  --vc-origin-9: #5fa88e;
+  --vc-origin-10: #afbab3;
+  --vc-origin-11: #bf95aa;
+}
+.vc-activity.activity-panel .panel-head,
+.vc-origins .panel-head {
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.vc-activity .panel-head h2,
+.vc-origins .panel-head h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.vc-activity .panel-head p,
+.vc-origins .panel-head p {
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--vc-muted);
+}
+.vc-chart-controls {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 7px;
+}
+.vc-activity :is(.activity-switch, .vc-period) {
+  min-height: 31px;
+  padding: 3px;
+  border-radius: 11px;
+}
+.vc-activity :is(.activity-switch, .vc-period) button {
+  min-height: 28px;
+  padding: 5px 9px;
+  font-size: 11px;
+  border-radius: 8px;
+}
+.shell .vc-period button[aria-pressed="true"] {
+  color: var(--vd-menta-ink);
+}
+.vc-activity .activity-switch span {
+  font-size: 11px;
+}
+.vc-activity .activity-total {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin: 0 0 9px;
+}
+.vc-activity .activity-total strong {
+  font-family: "Urbanist", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+.vc-activity .activity-total span {
+  color: var(--vc-muted);
+  font-size: 12px;
+}
+.vc-activity .vc-plot {
+  height: 230px;
+  min-width: 0;
+}
+.vc-activity .recharts-wrapper:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+.vc-activity .recharts-cartesian-axis-tick text {
+  fill: var(--vc-muted);
+}
+.vc-activity .recharts-bar-rectangle {
+  filter: none;
+}
+.vc-chart-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 12px;
+  color: var(--vc-muted);
+  font-size: 11px;
+}
+.vc-chart-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.vc-key-bar {
+  width: 8px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--vc-data);
+}
+.vc-key-line {
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--vc-curve);
+}
+.vc-activity .activity-footer {
+  display: block;
+  margin-top: 16px;
+  padding-top: 11px;
+  border-top: 1px solid var(--vc-grid);
+}
+.vc-activity .activity-footer p {
+  line-height: 1.5;
+  font-size: 11px;
+}
+.vc-activity .activity-data {
+  margin-top: 8px;
+  padding-top: 0;
+  border-top: 0;
+}
+.vc-activity .activity-data summary {
+  color: var(--vc-muted);
+  font-size: 11px;
+  text-underline-offset: 3px;
+}
+.vc-activity .activity-data summary:hover {
+  color: var(--text);
+}
+.vc-activity .activity-data .table-scroll {
+  max-height: 230px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.vc-activity .activity-data th {
+  font-weight: 600;
+  text-align: left;
+}
+.vc-activity .activity-data td:not(:first-child),
+.vc-activity .activity-data thead th:not(:first-child) {
+  text-align: right;
+}
+.vc-activity .recharts-active-dot circle {
+  filter: none;
+}
+.vc-tooltip {
+  min-width: 175px;
+  padding: 11px 13px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 9px 28px #00000024;
+  font-family: "Urbanist", sans-serif;
+  font-size: 12px;
+}
+.vc-tooltip > b {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.vc-tooltip-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  line-height: 1.7;
+}
+.vc-tooltip-row strong {
+  font-weight: 600;
+}
+.vc-origins .vc-origins-body {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.85fr) minmax(160px, 1.15fr);
+  align-items: center;
+  gap: 16px;
+  min-height: 260px;
+}
+.vc-donut-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 215px;
+  margin-inline: auto;
+  aspect-ratio: 1;
+}
+.vc-donut {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.vc-donut-track {
+  fill: none;
+  stroke: var(--vc-tube);
+  stroke-width: 16;
+}
+.vc-donut-arc {
+  fill: none;
+  stroke-width: 16;
+  cursor: pointer;
+  transition:
+    stroke-dasharray 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    stroke-dashoffset 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    stroke-width 220ms,
+    opacity 220ms;
+}
+.vc-donut-arc.is-dimmed {
+  opacity: 0.24;
+}
+.vc-donut-arc.is-active {
+  stroke-width: 19;
+}
+.vc-donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  pointer-events: none;
+}
+.vc-donut-center strong {
+  color: var(--text);
+  font-family: "Urbanist", sans-serif;
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.vc-donut-center span {
+  color: var(--vc-muted);
+  font-size: 11px;
+}
+.vc-origin-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 278px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.vc-origin-list li + li {
+  margin-top: 2px;
+}
+.vc-origin-list button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 7px minmax(0, 1fr) auto auto;
+  gap: 7px;
+  align-items: center;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 7px;
+  padding: 7px 5px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 180ms;
+}
+.vc-origin-list button:hover,
+.vc-origin-list button.is-active {
+  background: var(--vc-tube);
+}
+.vc-origin-list button:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+.vc-origin-list i {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--vc-origin-color);
+}
+.vc-origin-list span {
+  font-size: 11px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.vc-origin-list strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+.vc-origin-list small {
+  min-width: 27px;
+  text-align: right;
+  color: var(--vc-muted);
+  font-size: 10px;
+}
+.vc-origin-insight {
+  min-height: 32px;
+  margin: 15px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--vc-grid);
+  color: var(--vc-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.vc-origin-insight b {
+  color: var(--text);
+  font-weight: 600;
+}
+.vc-origin-empty {
+  color: var(--vc-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.vc-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 1200px) {
+  .vc-origins .vc-origins-body {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .vc-donut-wrap {
+    max-width: 165px;
+  }
+  .vc-origin-list {
+    max-height: 150px;
+  }
+  .vc-activity.activity-panel .panel-head {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .vc-chart-controls {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vc-donut-arc,
+  .vc-origin-list button {
+    transition: none;
+  }
+}

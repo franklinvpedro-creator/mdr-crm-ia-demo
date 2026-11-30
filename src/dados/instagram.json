@@ -1,0 +1,32 @@
+{
+  "publicacoes": [
+    { "id": "P-01", "tipo": "post", "titulo": "Cinco sinais de que o plantão está tomando sua semana", "em": "2026-11-10T08:00:00-03:00" },
+    { "id": "R-01", "tipo": "reel", "titulo": "Como foi o primeiro dia fixo no consultório", "em": "2026-11-03T12:00:00-03:00" },
+    { "id": "A-01", "tipo": "anuncio", "ad_id": "AD-2026-1108", "titulo": "Anúncio: agenda própria sem largar tudo de uma vez", "em": "2026-11-08T07:00:00-03:00" },
+    { "id": "LV-01", "tipo": "live", "titulo": "MDR Talk: a primeira semana fora do plantão", "em": "2026-11-11T20:00:00-03:00", "encerrada_em": "2026-11-11T21:30:00-03:00" },
+    { "id": "LV-02", "tipo": "live", "titulo": "MDR Talk ao vivo: perguntas sobre consultório", "em": "2026-11-12T18:00:00-03:00", "encerrada_em": null }
+  ],
+  "comentarios": [
+    { "id": "C-001", "publicacao_id": "P-01", "instagram": "amelia.valeverde.mfc", "texto": "MDR, quero entender como funciona", "em": "2026-11-10T09:12:00-03:00" },
+    { "id": "C-002", "publicacao_id": "P-01", "instagram": "joana.lirio.med", "texto": "Muito real isso, me vi aqui", "em": "2026-11-10T10:40:00-03:00" },
+    { "id": "C-003", "publicacao_id": "P-01", "instagram": "hugo.serratto", "texto": "RAIOX", "em": "2026-11-11T07:55:00-03:00" },
+    { "id": "C-004", "publicacao_id": "P-01", "instagram": "hugo.serratto", "texto": "raiox de novo, não chegou", "em": "2026-11-11T09:20:00-03:00" },
+    { "id": "C-005", "publicacao_id": "R-01", "instagram": "lara.monteverde", "texto": "NATAL", "em": "2026-11-03T15:00:00-03:00" },
+    { "id": "C-006", "publicacao_id": "R-01", "instagram": "ravi.brisalva", "texto": "natal! quero o material", "em": "2026-11-11T21:10:00-03:00" },
+    { "id": "C-007", "publicacao_id": "A-01", "instagram": "bruno.calmaria", "texto": "MDR", "em": "2026-11-09T19:30:00-03:00" },
+    { "id": "C-008", "publicacao_id": "A-01", "instagram": "tulio.brisalva", "texto": "MDR", "em": "2026-11-08T08:15:00-03:00", "dm_enviada": true },
+    { "id": "C-009", "publicacao_id": "LV-01", "instagram": "dante.monteclaro", "texto": "RAIOX por favor", "em": "2026-11-11T20:31:00-03:00" },
+    { "id": "C-010", "publicacao_id": "LV-01", "instagram": "olivia.ventolago", "texto": "Que conversa boa", "em": "2026-11-11T20:44:00-03:00" },
+    { "id": "C-011", "publicacao_id": "LV-02", "instagram": "mirela.brisalva.derm", "texto": "MDR quero participar", "em": "2026-11-12T18:10:00-03:00" },
+    { "id": "C-012", "publicacao_id": "LV-02", "instagram": "nilo.brisalva.med", "texto": "Que aula", "em": "2026-11-12T18:12:00-03:00" },
+    { "id": "C-013", "publicacao_id": "LV-02", "instagram": "marta.calderon", "texto": "RAIOX", "em": "2026-11-12T18:20:00-03:00" }
+  ],
+  "interacoes": [
+    { "instagram": "elisa.rioalto", "tipo": "story", "em": "2026-11-12T09:05:00-03:00", "texto": "Isso sou eu todo plantão" },
+    { "instagram": "luan.pedraluz", "tipo": "dm", "em": "2026-11-11T22:14:00-03:00", "texto": "Vi o reel, quero saber mais" },
+    { "instagram": "kiara.nascente", "tipo": "story", "em": "2026-11-12T12:30:00-03:00", "texto": "Preciso disso" },
+    { "instagram": "kiara.nascente", "tipo": "dm", "em": "2026-11-12T12:31:00-03:00", "texto": "Como faço pra conversar com vocês?" },
+    { "instagram": "perfil.sem.cadastro", "tipo": "dm", "em": "2026-11-12T10:00:00-03:00", "texto": "Oi" },
+    { "instagram": "breno.luzmar.ped", "tipo": "story", "em": "2026-10-20T10:00:00-03:00", "texto": "Boa" }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "H-040",
+    "em": "2026-10-29T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": null
+  },
+  {
+    "id": "H-047",
+    "em": "2026-10-29T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-054",
+    "em": "2026-10-29T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-041",
+    "em": "2026-10-30T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-048",
+    "em": "2026-10-30T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": null
+  },
+  {
+    "id": "H-055",
+    "em": "2026-10-30T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-042",
+    "em": "2026-10-31T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-049",
+    "em": "2026-10-31T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-056",
+    "em": "2026-10-31T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": null
+  },
+  {
+    "id": "H-043",
+    "em": "2026-11-01T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-050",
+    "em": "2026-11-01T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-057",
+    "em": "2026-11-01T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-044",
+    "em": "2026-11-02T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": null
+  },
+  {
+    "id": "H-051",
+    "em": "2026-11-02T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-058",
+    "em": "2026-11-02T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-045",
+    "em": "2026-11-03T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-052",
+    "em": "2026-11-03T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": null
+  },
+  {
+    "id": "H-059",
+    "em": "2026-11-03T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-046",
+    "em": "2026-11-04T10:30:00-03:00",
+    "usuario_id": "sdr-1",
+    "texto": "Posso falar o preço?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-053",
+    "em": "2026-11-04T10:30:00-03:00",
+    "usuario_id": "sdr-2",
+    "texto": "Qual o link do formulário?",
+    "ajudou": "sim"
+  },
+  {
+    "id": "H-060",
+    "em": "2026-11-04T10:30:00-03:00",
+    "usuario_id": "gestor-1",
+    "texto": "De onde vieram os leads?",
+    "ajudou": null
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como respondo quando o lead diz que precisa falar com o marido?",
+    "ajudou": "sim",
+    "id": "H-001",
+    "em": "2026-11-06T09:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como funciona o acompanhamento depois que fecha?",
+    "ajudou": null,
+    "id": "H-029",
+    "em": "2026-11-06T10:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "O lead falou que tá caro",
+    "ajudou": "sim",
+    "id": "H-022",
+    "em": "2026-11-06T12:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Qual é minha fila de hoje?",
+    "ajudou": "sim",
+    "id": "H-015",
+    "em": "2026-11-06T14:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Quem eu chamo agora?",
+    "ajudou": "sim",
+    "id": "H-008",
+    "em": "2026-11-06T16:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-036",
+    "em": "2026-11-06T17:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-037",
+    "em": "2026-11-07T09:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como respondo quando o lead diz que precisa falar com o marido?",
+    "ajudou": "sim",
+    "id": "H-002",
+    "em": "2026-11-07T10:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Como funciona o acompanhamento depois que fecha?",
+    "ajudou": null,
+    "id": "H-030",
+    "em": "2026-11-07T11:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "O lead falou que tá caro",
+    "ajudou": "sim",
+    "id": "H-023",
+    "em": "2026-11-07T13:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Qual é minha fila de hoje?",
+    "ajudou": "sim",
+    "id": "H-016",
+    "em": "2026-11-07T15:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Quem eu chamo agora?",
+    "ajudou": "sim",
+    "id": "H-009",
+    "em": "2026-11-07T17:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Quem eu chamo agora?",
+    "ajudou": "sim",
+    "id": "H-010",
+    "em": "2026-11-08T09:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-038",
+    "em": "2026-11-08T10:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como respondo quando o lead diz que precisa falar com o marido?",
+    "ajudou": "sim",
+    "id": "H-003",
+    "em": "2026-11-08T11:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Quem está quente no Insta?",
+    "ajudou": "nao",
+    "id": "H-031",
+    "em": "2026-11-08T12:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Tem horário livre do closer amanhã?",
+    "ajudou": null,
+    "id": "H-024",
+    "em": "2026-11-08T14:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Que horas ligo pro L-0002?",
+    "ajudou": "sim",
+    "id": "H-017",
+    "em": "2026-11-08T16:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Quem eu chamo agora?",
+    "ajudou": "sim",
+    "id": "H-011",
+    "em": "2026-11-09T10:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-039",
+    "em": "2026-11-09T11:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como respondo quando o lead diz que precisa falar com o marido?",
+    "ajudou": "sim",
+    "id": "H-004",
+    "em": "2026-11-09T12:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Quem está quente no Insta?",
+    "ajudou": "nao",
+    "id": "H-032",
+    "em": "2026-11-09T13:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Tem horário livre do closer amanhã?",
+    "ajudou": null,
+    "id": "H-025",
+    "em": "2026-11-09T15:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Que horas ligo pro L-0002?",
+    "ajudou": "sim",
+    "id": "H-018",
+    "em": "2026-11-09T17:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Que horas ligo pro L-0002?",
+    "ajudou": "sim",
+    "id": "H-019",
+    "em": "2026-11-10T09:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Quem eu chamo agora?",
+    "ajudou": "sim",
+    "id": "H-012",
+    "em": "2026-11-10T11:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "O lead disse que vai falar com o sócio, como respondo?",
+    "ajudou": "sim",
+    "id": "H-005",
+    "em": "2026-11-10T13:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Quem está quente no Insta?",
+    "ajudou": "sim",
+    "id": "H-033",
+    "em": "2026-11-10T14:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Tem horário livre do closer amanhã?",
+    "ajudou": null,
+    "id": "H-026",
+    "em": "2026-11-10T16:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Que horas ligo pro L-0002?",
+    "ajudou": "sim",
+    "id": "H-020",
+    "em": "2026-11-11T10:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Qual é minha fila de hoje?",
+    "ajudou": "sim",
+    "id": "H-013",
+    "em": "2026-11-11T12:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "O lead disse que vai falar com o sócio, como respondo?",
+    "ajudou": "sim",
+    "id": "H-006",
+    "em": "2026-11-11T14:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-034",
+    "em": "2026-11-11T15:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Tem horário livre do closer amanhã?",
+    "ajudou": null,
+    "id": "H-027",
+    "em": "2026-11-11T17:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "Como funciona o acompanhamento depois que fecha?",
+    "ajudou": null,
+    "id": "H-028",
+    "em": "2026-11-12T09:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-1",
+    "texto": "O lead falou que tá caro",
+    "ajudou": "sim",
+    "id": "H-021",
+    "em": "2026-11-12T11:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "Qual é minha fila de hoje?",
+    "ajudou": "sim",
+    "id": "H-014",
+    "em": "2026-11-12T13:15:00-03:00"
+  },
+  {
+    "usuario_id": "sdr-2",
+    "texto": "O lead disse que vai falar com o sócio, como respondo?",
+    "ajudou": "sim",
+    "id": "H-007",
+    "em": "2026-11-12T15:15:00-03:00"
+  },
+  {
+    "usuario_id": "gestor-1",
+    "texto": "Como está o funil?",
+    "ajudou": "sim",
+    "id": "H-035",
+    "em": "2026-11-12T16:15:00-03:00"
+  }
+]

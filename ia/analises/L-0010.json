@@ -1,0 +1,142 @@
+{
+  "lead_id": "L-0010",
+  "analisado_em": "2026-11-10T11:51:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "colhido",
+        "resumo": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar.",
+        "validado_na_conversa": true,
+        "trecho": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar."
+      },
+      "decisor": {
+        "status": "colhido",
+        "resumo": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar.",
+        "validado_na_conversa": true,
+        "trecho": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar."
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Faltou me ajudar na gestão e na conversa com o paciente, não só postar.",
+        "validado_na_conversa": true,
+        "trecho": "Faltou me ajudar na gestão e na conversa com o paciente, não só postar."
+      },
+      "prazo": {
+        "status": "colhido",
+        "resumo": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar.",
+        "validado_na_conversa": true,
+        "trecho": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar."
+      }
+    },
+    "decisores": [
+      {
+        "papel": "proprio",
+        "vai_estar_na_call": "sim",
+        "trecho": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar."
+      }
+    ],
+    "dor": {
+      "texto": "Faltou me ajudar na gestão e na conversa com o paciente, não só postar.",
+      "trecho": "Faltou me ajudar na gestão e na conversa com o paciente, não só postar."
+    },
+    "desejo": {
+      "texto": "",
+      "trecho": ""
+    },
+    "objecoes": [
+      {
+        "tipo": "preco",
+        "texto": "Esperava um valor menor. Acabei de investir em agência e tenho receio de gastar de novo sem saber aplicar.",
+        "tratada": true,
+        "trecho": "Esperava um valor menor. Acabei de investir em agência e tenho receio de gastar de novo sem saber aplicar."
+      }
+    ],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "Call de diagnóstico",
+      "data": "2026-11-12T10:00:00-03:00",
+      "trecho": "Sim, quinta às 10h está confirmado."
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "fez",
+      "observacao": "Há evidência para os quatro itens.",
+      "trecho": "Tenho reserva para investir, quero começar agora e decido sozinho. Se fizer sentido, vamos conversar."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "fez",
+      "observacao": "Não apresentou preço; explicou o papel da call.",
+      "trecho": "Na call vocês avaliam se o acompanhamento faz sentido. Os valores são apresentados lá, sem compromisso."
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "fez",
+      "observacao": "Horário confirmado pelo lead.",
+      "trecho": "Sim, quinta às 10h está confirmado."
+    },
+    {
+      "item": "objecao",
+      "resultado": "fez",
+      "observacao": "Ouviu a experiência anterior antes de orientar a próxima conversa.",
+      "trecho": "Entendo. O que faltou naquele acompanhamento?"
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

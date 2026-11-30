@@ -1,0 +1,772 @@
+[
+  {
+    "id": "funil",
+    "titulo": "Funil",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Como está o funil?",
+      "Qual etapa mais perde?",
+      "Onde está a quebra do funil?",
+      "Como está a conversão entre etapas?",
+      "Mostra o funil dos últimos 30 dias"
+    ],
+    "palavras": [
+      "funil",
+      "quebra",
+      "conversão entre etapas"
+    ],
+    "ferramenta": "painel",
+    "botao": "Painel"
+  },
+  {
+    "id": "novos_sem_resposta",
+    "titulo": "Novos sem primeiro contato",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Tem lead esperando há mais de 5 min?",
+      "Tem lead novo sem resposta há cinco minutos?",
+      "Quantos novos aguardam o primeiro contato?",
+      "Quais leads novos estão sem mensagem da SDR?",
+      "Tem lead esperando há mais de 5 minutos?"
+    ],
+    "palavras": [
+      "5 min",
+      "cinco minutos",
+      "primeiro contato",
+      "novos sem resposta"
+    ],
+    "ferramenta": "alertasSemResposta",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "esperando_resposta",
+    "titulo": "Esperando resposta",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quem está esperando resposta?",
+      "Quem aguarda minha resposta?",
+      "Quais conversas preciso responder?",
+      "Tem mensagem do lead sem resposta?",
+      "Quem eu preciso responder agora?"
+    ],
+    "palavras": [
+      "esperando resposta",
+      "aguarda resposta",
+      "conversas responder",
+      "mensagem sem resposta"
+    ],
+    "ferramenta": "passaFiltro",
+    "botao": "Abrir conversa"
+  },
+  {
+    "id": "parados",
+    "titulo": "Leads parados",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quantos leads parados?",
+      "Quais estão parados da Lia?",
+      "Mostra os leads sem contato há 24 horas",
+      "Quem ficou parado há mais de um dia?",
+      "Leads parados da Nina"
+    ],
+    "palavras": [
+      "parados",
+      "24 horas",
+      "um dia"
+    ],
+    "ferramenta": "parado",
+    "botao": "Funil de leads"
+  },
+  {
+    "id": "sdr",
+    "titulo": "Operação das SDRs",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Como a Lia está indo?",
+      "Tempo de resposta das SDRs",
+      "Como a Nina está indo?",
+      "Qual o desempenho das SDRs?",
+      "Como estão os números da Lia?"
+    ],
+    "palavras": [
+      "desempenho",
+      "SDRs",
+      "tempo de resposta",
+      "números da SDR"
+    ],
+    "ferramenta": "painel.sdrs",
+    "botao": "Painel"
+  },
+  {
+    "id": "origem",
+    "titulo": "Origem dos leads",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "De onde vieram os leads?",
+      "Qual canal mais vende?",
+      "Como estão as vendas por origem?",
+      "Quantos leads por canal?",
+      "Mostra as origens dos leads"
+    ],
+    "palavras": [
+      "origem",
+      "canal",
+      "de onde vieram"
+    ],
+    "ferramenta": "porOrigem",
+    "botao": "Painel"
+  },
+  {
+    "id": "agenda",
+    "titulo": "Agenda de calls",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quais calls hoje?",
+      "Calls da semana",
+      "Como está minha agenda?",
+      "Quais calls estão marcadas?",
+      "Tem call para reagendar?"
+    ],
+    "palavras": [
+      "agenda",
+      "calls hoje",
+      "calls semana",
+      "reagendar"
+    ],
+    "ferramenta": "agenda",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "no_show",
+    "titulo": "No-show",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Quantos no-show esta semana?",
+      "Qual a taxa de no show?",
+      "Quem faltou na call?",
+      "Quantas calls tiveram falta?",
+      "Mostra os no-shows dos últimos 30 dias"
+    ],
+    "palavras": [
+      "no-show",
+      "no show",
+      "faltou na call",
+      "calls falta"
+    ],
+    "ferramenta": "noShow",
+    "botao": "Painel"
+  },
+  {
+    "id": "perdas",
+    "titulo": "Motivos de perda",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Por que estamos perdendo?",
+      "Quais os motivos de perda?",
+      "Quantos leads perdemos?",
+      "Onde estamos perdendo leads?",
+      "Mostra as perdas por motivo"
+    ],
+    "palavras": [
+      "perdas",
+      "perdendo",
+      "motivo de perda",
+      "perdemos"
+    ],
+    "ferramenta": "painel.perdas",
+    "botao": "Painel"
+  },
+  {
+    "id": "objecoes_calls",
+    "titulo": "Objeções das calls",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quais objeções mais aparecem nas calls?",
+      "Mostra a biblioteca de objeções",
+      "Quais são as objeções mais frequentes?",
+      "Que objeções apareceram nas transcrições?",
+      "Resumo das objeções das calls"
+    ],
+    "palavras": [
+      "objeções calls",
+      "biblioteca de objeções",
+      "objeções frequentes",
+      "transcrições"
+    ],
+    "ferramenta": "bibliotecaDeObjecoes",
+    "botao": "Biblioteca de objeções"
+  },
+  {
+    "id": "como_responder",
+    "titulo": "Como responder uma objeção",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Como respondo 'tá caro'?",
+      "O lead disse que vai falar com o marido",
+      "Como respondo quando precisa falar com o sócio?",
+      "O que falo quando o lead diz que precisa pensar?",
+      "O lead falou que tá caro"
+    ],
+    "palavras": [
+      "como respondo",
+      "o que falo",
+      "lead disse",
+      "lead falou"
+    ],
+    "ferramenta": "detectarObjecoes",
+    "botao": "Biblioteca de objeções"
+  },
+  {
+    "id": "quentes_insta",
+    "titulo": "Quentes do Instagram",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quem está quente no Insta?",
+      "Quais leads estão quentes no Instagram?",
+      "Mostra os quentes do Insta",
+      "Quem mais interagiu no Instagram?",
+      "Quais leads têm sinais quentes no Insta?"
+    ],
+    "palavras": [
+      "quentes Insta",
+      "quente Instagram",
+      "interagiu Instagram"
+    ],
+    "ferramenta": "quentesDoInsta",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "base_parada",
+    "titulo": "Reabrir a base parada",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Quantos dá pra reabrir?",
+      "Quem da base parada pode voltar?",
+      "Mostra os segmentos de reativação",
+      "Quais leads têm opt-in para reabrir?",
+      "Como está a base parada?"
+    ],
+    "palavras": [
+      "reabrir",
+      "base parada",
+      "reativação",
+      "opt-in"
+    ],
+    "ferramenta": "segmentos",
+    "botao": "Base parada"
+  },
+  {
+    "id": "pendencias",
+    "titulo": "Pendências do gestor",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "O que está pendente pra mim?",
+      "Quais pendências do gestor?",
+      "Tem sugestão sem resposta há 24 horas?",
+      "Quais calls estão sem marcação?",
+      "Mostra as pendências"
+    ],
+    "palavras": [
+      "pendências",
+      "pendente",
+      "sem marcação",
+      "sugestão sem resposta"
+    ],
+    "ferramenta": "pendenciasGestor",
+    "botao": "Funil de leads"
+  },
+  {
+    "id": "scripts",
+    "titulo": "Desempenho dos scripts",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Qual script funciona melhor?",
+      "Qual o desempenho dos scripts?",
+      "Mostra os resultados dos scripts",
+      "Qual roteiro tem mais resposta?",
+      "A amostra dos scripts é suficiente?"
+    ],
+    "palavras": [
+      "script funciona",
+      "desempenho scripts",
+      "resultados scripts",
+      "amostra"
+    ],
+    "ferramenta": "desempenho",
+    "botao": "Scripts"
+  },
+  {
+    "id": "minha_fila",
+    "titulo": "Fila do dia",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Quem eu chamo agora?",
+      "Qual é minha fila de hoje?",
+      "Quem devo chamar primeiro?",
+      "Mostra a fila da Lia",
+      "Quem a Nina precisa chamar agora?"
+    ],
+    "palavras": [
+      "fila",
+      "chamo agora",
+      "chamar primeiro",
+      "precisa chamar"
+    ],
+    "ferramenta": "filaDoDia",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "metas",
+    "titulo": "Metas do dia",
+    "quem": [
+      "sdr"
+    ],
+    "exemplos": [
+      "Quanto falta pra minha meta hoje?",
+      "Como estão minhas metas?",
+      "Já bati a meta do dia?",
+      "Quantos contatos faltam pra meta?",
+      "Mostra meu progresso da meta"
+    ],
+    "palavras": [
+      "meta",
+      "metas"
+    ],
+    "ferramenta": "metasDoDia",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "followups",
+    "titulo": "Follow-ups do dia",
+    "quem": [
+      "sdr"
+    ],
+    "exemplos": [
+      "Meus follow-ups de hoje",
+      "Quais followups estão devidos?",
+      "Quem tem follow-up hoje?",
+      "Quais retornos da cadência faltam?",
+      "O que devo fazer na cadência hoje?"
+    ],
+    "palavras": [
+      "follow-up",
+      "followups",
+      "cadência"
+    ],
+    "ferramenta": "followups",
+    "botao": "Prospecção"
+  },
+  {
+    "id": "lead",
+    "titulo": "Ficha de um lead",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Como está a Bárbara?",
+      "Status do L-0012",
+      "Qual a etapa da Bárbara?",
+      "Me mostra a ficha do L-0001",
+      "Qual o próximo passo da Bárbara?"
+    ],
+    "palavras": [
+      "status",
+      "ficha",
+      "etapa",
+      "próximo passo"
+    ],
+    "ferramenta": "lead",
+    "botao": "Abrir conversa"
+  },
+  {
+    "id": "horario",
+    "titulo": "Melhor horário para ligar",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Que horas ligo pra Bárbara?",
+      "Qual o melhor horário para ligar?",
+      "Quando devo ligar pro L-0012?",
+      "Em que horário a Bárbara responde?",
+      "Qual horário de resposta desse lead?"
+    ],
+    "palavras": [
+      "horas ligo",
+      "horário ligar",
+      "horário responde",
+      "horário de resposta"
+    ],
+    "ferramenta": "horarioDeResposta",
+    "botao": "Abrir conversa"
+  },
+  {
+    "id": "valores",
+    "titulo": "Regra sobre valores",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Posso falar o preço?",
+      "Quando apresento os valores?",
+      "Posso passar o valor pelo WhatsApp?",
+      "Onde falamos sobre o investimento?",
+      "Qual a regra de valores?"
+    ],
+    "palavras": [
+      "falar preço",
+      "apresento valores",
+      "passar valor",
+      "regra de valores"
+    ],
+    "ferramenta": "regraValores",
+    "botao": "Scripts"
+  },
+  {
+    "id": "link_formulario",
+    "titulo": "Link do formulário",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "Qual o link do formulário?",
+      "Me passa o link do BANT",
+      "Onde acho o formulário?",
+      "Preciso do endereço do formulário",
+      "Qual o link para preencher o BANT?"
+    ],
+    "palavras": [
+      "link formulário",
+      "link BANT",
+      "endereço formulário",
+      "onde formulário"
+    ],
+    "ferramenta": "LINK_FORMULARIO",
+    "botao": null
+  },
+  {
+    "id": "ajuda",
+    "titulo": "O que posso perguntar",
+    "quem": [
+      "sdr",
+      "gestor"
+    ],
+    "exemplos": [
+      "O que você sabe responder?",
+      "Como uso o MDR OS?",
+      "Quais perguntas posso fazer?",
+      "Me mostra suas funções",
+      "Preciso de ajuda com o chat"
+    ],
+    "palavras": [
+      "ajuda",
+      "sabe responder",
+      "perguntas posso",
+      "funções"
+    ],
+    "ferramenta": "catalogo",
+    "botao": null
+  },
+  {
+    "id": "aprendizados",
+    "titulo": "Aprendizados das perguntas",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "O que as SDRs mais perguntaram?",
+      "Quais temas mais perguntados?",
+      "Mostra os aprendizados",
+      "Quais perguntas ficaram sem resposta?",
+      "O que aprendemos com as perguntas?"
+    ],
+    "palavras": [
+      "aprendizados",
+      "mais perguntaram",
+      "temas perguntados",
+      "perguntas sem resposta"
+    ],
+    "ferramenta": "aprendizados",
+    "botao": "Ver aprendizados"
+  },
+  {
+    "id": "trocas",
+    "titulo": "Trocas de SDR",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quais leads trocaram de SDR?",
+      "Teve troca de SDR hoje?",
+      "Mostra as trocas de SDR",
+      "Quem foi redistribuído?",
+      "Algum lead mudou de SDR essa semana?"
+    ],
+    "palavras": [
+      "trocas de sdr",
+      "troca de sdr",
+      "redistribuição"
+    ],
+    "ferramenta": "trocasDevidas",
+    "botao": "Prospecção"
+  },
+{
+    "id": "plantao",
+    "titulo": "Plantão fora do horário",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quem está no plantão agora?",
+      "Quais leads chegaram fora do horário?",
+      "Como está o plantão?",
+      "Algum lead chegou depois das 17h?",
+      "Mostra o plantão de hoje"
+    ],
+    "palavras": [
+      "plantão",
+      "fora do horário"
+    ],
+    "ferramenta": "estadoPlantao",
+    "botao": "Prospecção"
+  },
+{
+    "id": "horarios_livres",
+    "titulo": "Horários livres do closer",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quais horários livres do closer?",
+      "Tem horário livre amanhã?",
+      "Qual a disponibilidade do closer?",
+      "Mostra a agenda do closer",
+      "Tem vaga na agenda pra call?"
+    ],
+    "palavras": [
+      "horários livres",
+      "horário livre",
+      "agenda do closer"
+    ],
+    "ferramenta": "horariosLivres",
+    "botao": "Prospecção"
+  },
+{
+    "id": "sinais",
+    "titulo": "Sinal pago e conversão",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quem pagou sinal?",
+      "Quantos sinais converteram em venda?",
+      "Quem desistiu do sinal?",
+      "Mostra os sinais em aberto",
+      "Quantos pagaram o restante?"
+    ],
+    "palavras": [
+      "sinal",
+      "sinais pagos"
+    ],
+    "ferramenta": "sinais",
+    "botao": "Painel"
+  },
+{
+    "id": "indicacoes",
+    "titulo": "Indicações por categoria",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Quantas indicações por categoria?",
+      "Quem mais indicou?",
+      "Como estão as indicações dos mentorados?",
+      "Mostra o ranking dos embaixadores",
+      "Quantos indicados vieram do Tools?"
+    ],
+    "palavras": [
+      "indicações",
+      "embaixadores",
+      "mentorados"
+    ],
+    "ferramenta": "rankingPorCategoria",
+    "botao": "Indicações"
+  },
+{
+    "id": "pedidos_indicacao",
+    "titulo": "Pedidos de indicação por SDR",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quantos pedidos de indicação a Nina fez?",
+      "Quem pediu indicação essa semana?",
+      "Mostra os pedidos de indicação por SDR",
+      "Quantas indicações obtidas por pedido?",
+      "Quantos pedidos de indicação eu fiz?"
+    ],
+    "palavras": [
+      "pedidos de indicação",
+      "pedido de indicação"
+    ],
+    "ferramenta": "indicacaoPorSdr",
+    "botao": "Painel"
+  },
+{
+    "id": "ligacoes",
+    "titulo": "Ligações e resultado",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quantas ligações a Lia fez?",
+      "Qual a taxa de atendimento das ligações?",
+      "Mostra o resultado das ligações",
+      "Quantas ligações caíram na caixa postal?",
+      "Como estão as ligações da semana?",
+      "Como foi o discador hoje?"
+    ],
+    "palavras": [
+      "ligações",
+      "caixa postal",
+      "discador"
+    ],
+    "ferramenta": "ligacoesPorSdr",
+    "botao": "Discador"
+  },
+{
+    "id": "social_seller",
+    "titulo": "Social Seller",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Como está a Social Seller?",
+      "Quantas abordagens hoje?",
+      "Qual a taxa de resposta das abordagens?",
+      "Quantos leads a Social Seller trouxe?",
+      "A Social Seller bateu a meta de abordagens?"
+    ],
+    "palavras": [
+      "social seller",
+      "abordagens"
+    ],
+    "ferramenta": "resumoSocialSeller",
+    "botao": "Painel"
+  },
+{
+    "id": "provas",
+    "titulo": "Provas sociais",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Qual prova social usar com pediatra?",
+      "Quais provas sociais temos?",
+      "Tem depoimento de dermatologia?",
+      "Qual prova mais teve resposta?",
+      "Mostra as provas sociais autorizadas"
+    ],
+    "palavras": [
+      "prova social",
+      "provas sociais",
+      "depoimento"
+    ],
+    "ferramenta": "provaSugerida",
+    "botao": "Scripts"
+  },
+{
+    "id": "capacidade",
+    "titulo": "Capacidade das SDRs",
+    "quem": [
+      "gestor"
+    ],
+    "exemplos": [
+      "Qual a carga das SDRs?",
+      "Quem tem mais folga?",
+      "Como está a capacidade da equipe?",
+      "Alguma SDR está sobrecarregada?",
+      "Mostra a capacidade de cada SDR"
+    ],
+    "palavras": [
+      "capacidade",
+      "carga",
+      "folga"
+    ],
+    "ferramenta": "capacidades",
+    "botao": "Prospecção"
+  },
+{
+    "id": "incoerencias",
+    "titulo": "Respostas que não batem",
+    "quem": [
+      "gestor",
+      "sdr"
+    ],
+    "exemplos": [
+      "Quais leads têm respostas que não batem?",
+      "Tem formulário inconsistente?",
+      "Mostra as incoerências do BANT",
+      "Algum lead se contradisse?",
+      "Quais respostas inconsistentes temos hoje?"
+    ],
+    "palavras": [
+      "não batem",
+      "inconsistente",
+      "incoerência"
+    ],
+    "ferramenta": "incoerencias",
+    "botao": "Conversas"
+  }
+]

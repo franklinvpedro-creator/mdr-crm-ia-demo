@@ -1,0 +1,138 @@
+{
+  "checks": [
+    [
+      "abre claro",
+      true
+    ],
+    [
+      "conversas 1440 light sem overflow",
+      true
+    ],
+    [
+      "conversas light selo",
+      true
+    ],
+    [
+      "kanban 1440 light sem overflow",
+      true
+    ],
+    [
+      "kanban light selo",
+      true
+    ],
+    [
+      "painel 1440 light sem overflow",
+      true
+    ],
+    [
+      "painel light selo",
+      true
+    ],
+    [
+      "apresentacao 1440 light sem overflow",
+      true
+    ],
+    [
+      "apresentacao light selo",
+      true
+    ],
+    [
+      "conversas 1440 dark sem overflow",
+      true
+    ],
+    [
+      "conversas dark selo",
+      true
+    ],
+    [
+      "kanban 1440 dark sem overflow",
+      true
+    ],
+    [
+      "kanban dark selo",
+      true
+    ],
+    [
+      "painel 1440 dark sem overflow",
+      true
+    ],
+    [
+      "painel dark selo",
+      true
+    ],
+    [
+      "apresentacao 1440 dark sem overflow",
+      true
+    ],
+    [
+      "apresentacao dark selo",
+      true
+    ],
+    [
+      "conversas 1280 light sem overflow",
+      true
+    ],
+    [
+      "conversas light selo",
+      true
+    ],
+    [
+      "kanban 1280 light sem overflow",
+      true
+    ],
+    [
+      "kanban light selo",
+      true
+    ],
+    [
+      "painel 1280 light sem overflow",
+      true
+    ],
+    [
+      "painel light selo",
+      true
+    ],
+    [
+      "apresentacao 1280 light sem overflow",
+      true
+    ],
+    [
+      "apresentacao light selo",
+      true
+    ],
+    [
+      "conversas 1280 dark sem overflow",
+      true
+    ],
+    [
+      "conversas dark selo",
+      true
+    ],
+    [
+      "kanban 1280 dark sem overflow",
+      true
+    ],
+    [
+      "kanban dark selo",
+      true
+    ],
+    [
+      "painel 1280 dark sem overflow",
+      true
+    ],
+    [
+      "painel dark selo",
+      true
+    ],
+    [
+      "apresentacao 1280 dark sem overflow",
+      true
+    ],
+    [
+      "apresentacao dark selo",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

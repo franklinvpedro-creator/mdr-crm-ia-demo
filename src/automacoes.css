@@ -1,0 +1,425 @@
+/* Automações de aquisição. Base compartilhada e acabamento Esmeralda. Autor: Pedro. */
+.au-painel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+.au-num {
+  text-align: right;
+}
+.au-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.au-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface-soft);
+}
+.au-card span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.au-card strong {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.au-painel td small {
+  display: inline;
+  color: var(--muted);
+  margin-left: 6px;
+}
+.au-espera {
+  color: var(--amber);
+  font-weight: 600;
+}
+.au-aviso {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 14px;
+}
+.au-acoes {
+  white-space: nowrap;
+}
+.au-acoes > * + * {
+  margin-left: 8px;
+}
+.au-dm {
+  white-space: normal;
+  max-width: 360px;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  font-size: 13px;
+}
+.au-agenda td b + small,
+.au-base td b + small,
+.au-objecoes td b + small,
+[data-testid="tela-instagram"] td b + small,
+[data-testid="tela-conteudo"] td b + small,
+[data-testid="tela-indicacoes"] td b + small,
+.au-painel td b + small {
+  display: block;
+  color: var(--muted);
+}
+.au-base .au-texto {
+  max-width: 460px;
+  font-size: 13px;
+}
+.au-rodape {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 18px;
+}
+.au-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.au-insta,
+.au-base,
+.au-agenda {
+  margin-bottom: 14px;
+}
+.au-agenda h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.au-lembretes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.au-reagendar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 16px 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--amber-soft);
+  color: var(--amber);
+  font-size: 13px;
+}
+.au-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.au-lista li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+.au-lista li > span:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.au-lista small {
+  display: block;
+  color: var(--muted);
+}
+.au-lista .text-button {
+  color: var(--primary);
+  white-space: nowrap;
+}
+.au-h {
+  margin: 22px 0 12px;
+}
+.au-anuncios {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+.au-anuncio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.au-anuncio .panel-head {
+  margin-bottom: 4px;
+}
+.au-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.au-copy textarea {
+  min-height: 120px;
+  resize: vertical;
+  font-size: 13px;
+  color: var(--text);
+}
+.au-link {
+  font-size: 12px;
+  color: var(--muted);
+}
+.au-link code {
+  display: block;
+  margin-top: 4px;
+  font-family: "JetBrains Mono", monospace;
+  overflow-wrap: anywhere;
+  color: var(--text);
+}
+.au-alerta {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--amber);
+  background: var(--amber-soft);
+  border-radius: 9px;
+  padding: 8px 10px;
+}
+.au-anuncio .btn {
+  align-self: flex-start;
+}
+.au-objecoes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.au-objecoes .au-texto {
+  max-width: 260px;
+  font-size: 13px;
+}
+.au-objecoes .au-texto small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.au-prevencao {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.au-prevencao summary {
+  cursor: pointer;
+  color: var(--primary);
+}
+.au-prevencao ul {
+  margin: 6px 0 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.au-prevencao small {
+  display: block;
+  color: var(--muted);
+}
+.au-raiox {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.au-raiox h3 {
+  margin-bottom: 8px;
+}
+.au-raiox li svg {
+  flex: none;
+  color: var(--primary);
+}
+.au-dm code {
+  display: block;
+  margin-top: 4px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* A camada é específica para vencer os estilos globais importados depois,
+   sem alterar o tema Verdelo nem depender da ordem do bundle. */
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"],
+  [data-testid="tela-indicacoes"], .au-painel, .au-objecoes,
+  .au-insta, .au-base, .au-agenda, [data-testid="raiox"]
+) {
+  --au-surface: var(--vd-card);
+  --au-inner: var(--vd-chip);
+  --au-line: var(--es-stroke);
+  color: var(--vd-texto);
+  font-variant-numeric: tabular-nums;
+}
+html[data-visual="esmeralda"] .shell :is(.au-painel, .au-objecoes) { gap: 20px; }
+html[data-visual="esmeralda"] .shell .au-painel > .full-panel { margin-bottom: 0; }
+html[data-visual="esmeralda"] .shell :is(.au-insta, .au-base, .au-agenda) { margin-bottom: 20px; }
+html[data-visual="esmeralda"] .shell .au-h { margin-top: 26px; margin-bottom: 16px; }
+html[data-visual="esmeralda"] .shell :is(.au-sub, h2.au-h) {
+  color: var(--vd-texto); font-size: 18px; font-weight: 600; letter-spacing: -.02em;
+}
+html[data-visual="esmeralda"] .shell .au-sub { margin-top: 24px; margin-bottom: 14px; }
+html[data-visual="esmeralda"] .shell .au-sub svg,
+html[data-visual="esmeralda"] .shell .au-agenda h2 svg { color: var(--vd-menta-texto); flex: none; }
+html[data-visual="esmeralda"] .shell :is(.au-painel, .au-objecoes, .au-agenda) .panel-head {
+  align-items: flex-start; gap: 16px; flex-wrap: wrap;
+}
+html[data-visual="esmeralda"] .shell :is(.au-painel, .au-objecoes, .au-base, .au-agenda, [data-testid="raiox"]) .panel-head p { max-width: 75ch; }
+
+/* Mesmo ritmo da faixa de indicadores do Painel, com divisórias discretas. */
+html[data-visual="esmeralda"] .shell .au-cards {
+  gap: 0; border-radius: 14px; padding: 6px 0; margin-bottom: 20px;
+  background: var(--es-metric); box-shadow: inset 0 0 0 1px var(--au-line);
+}
+html[data-visual="esmeralda"] .shell .au-card {
+  gap: 8px; padding: 16px 20px; border: 0; border-radius: 0; background: transparent;
+}
+html[data-visual="esmeralda"] .shell .au-card + .au-card { border-left: 1px solid var(--au-line); }
+html[data-visual="esmeralda"] .shell .au-card span { color: var(--vd-texto-2); font-size: 13px; }
+html[data-visual="esmeralda"] .shell .au-card strong {
+  font-family: var(--font-ui); font-size: 30px; font-weight: 500; line-height: 1.15; letter-spacing: -.03em;
+  color: var(--vd-menta-texto);
+}
+
+/* Tabelas com cabeçalho estável; texto longo pode rolar sem comprimir os dados. */
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"],
+  .au-painel, .au-objecoes, .au-base, .au-agenda
+) .table-scroll {
+  max-height: 520px; overflow: auto; border-radius: 12px;
+  scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"],
+  .au-painel, .au-objecoes, .au-base, .au-agenda
+) :is(th, td) { padding: 14px 12px; font-size: 13px; line-height: 1.5; vertical-align: top; }
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"],
+  .au-painel, .au-objecoes, .au-base, .au-agenda
+) th {
+  position: sticky; top: 0; z-index: 1; background: var(--es-metric);
+  color: var(--vd-texto-2); font-size: 11px; font-weight: 600; border-bottom: 1px solid var(--au-line);
+}
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"],
+  .au-painel, .au-objecoes, .au-base, .au-agenda
+) tbody tr { transition: background 180ms var(--vd-ease); }
+html[data-visual="esmeralda"] .shell :is(
+  [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"],
+  .au-painel, .au-objecoes, .au-base, .au-agenda
+) tbody tr:hover { background: var(--vd-chip-hover); }
+html[data-visual="esmeralda"] .shell :is(.au-base, .au-objecoes) .au-texto { line-height: 1.65; min-width: 210px; }
+html[data-visual="esmeralda"] .shell .au-objecoes table { min-width: 1100px; }
+html[data-visual="esmeralda"] .shell .au-objecoes td:first-child { min-width: 145px; }
+html[data-visual="esmeralda"] .shell .au-objecoes td:nth-child(3) { min-width: 150px; }
+html[data-visual="esmeralda"] .shell .au-objecoes .table-scroll { max-height: 600px; }
+html[data-visual="esmeralda"] .shell [data-testid="tela-instagram"] table { min-width: 880px; }
+html[data-visual="esmeralda"] .shell [data-testid="tela-instagram"] td:nth-child(1) { min-width: 160px; }
+html[data-visual="esmeralda"] .shell [data-testid="tela-instagram"] td:nth-child(3) { min-width: 150px; }
+html[data-visual="esmeralda"] .shell .au-painel td small { margin-left: 0; margin-top: 4px; font-size: 12px; }
+html[data-visual="esmeralda"] .shell .au-lembretes { gap: 6px; }
+html[data-visual="esmeralda"] .shell .au-lembretes .pill { white-space: normal; line-height: 1.5; }
+html[data-visual="esmeralda"] .shell .au-acoes .text-button {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 32px;
+  padding: 6px 8px; border-radius: 8px; vertical-align: middle; color: var(--vd-menta-texto);
+}
+html[data-visual="esmeralda"] .shell .au-acoes .text-button:hover { background: var(--vd-chip-hover); }
+html[data-visual="esmeralda"] .shell .au-acoes .text-button svg { flex: none; }
+
+/* Avisos e mensagens herdam a mesma linguagem da conversa e do copiloto. */
+html[data-visual="esmeralda"] .shell .au-aviso {
+  align-items: flex-start; flex-wrap: wrap; gap: 6px 8px;
+  padding: 12px 14px; margin: 14px 0 18px;
+  background: var(--vd-chip); border: 1px solid var(--au-line); border-radius: 12px;
+  color: var(--vd-texto-2); font-size: 13px; line-height: 1.6;
+}
+html[data-visual="esmeralda"] .shell .au-aviso > svg { flex: none; margin-top: 3px; color: var(--vd-menta-texto); }
+html[data-visual="esmeralda"] .shell :is(.au-dm, .au-link) {
+  padding: 14px; border: 1px solid var(--au-line); border-radius: 12px;
+  background: var(--es-chat); color: var(--vd-texto-2); font-size: 13px; line-height: 1.65;
+}
+html[data-visual="esmeralda"] .shell .au-dm { margin-top: 12px; max-width: 420px; }
+html[data-visual="esmeralda"] .shell .au-link code { font-size: 11px; line-height: 1.7; color: var(--vd-menta-texto); }
+html[data-visual="esmeralda"] .shell :is(.au-alerta, .au-reagendar) {
+  padding: 12px 14px; border: 1px solid color-mix(in srgb, var(--amber) 28%, transparent);
+  border-radius: 12px; background: var(--amber-soft); color: var(--amber); line-height: 1.6;
+}
+html[data-visual="esmeralda"] .shell .au-alerta svg { flex: none; margin-top: 3px; }
+html[data-visual="esmeralda"] .shell .au-reagendar { margin: 0 16px 12px; }
+html[data-visual="esmeralda"] .shell .au-lista { gap: 0; }
+html[data-visual="esmeralda"] .shell .au-lista li {
+  padding: 14px 10px; border: 0; border-radius: 0; background: transparent; line-height: 1.6;
+}
+html[data-visual="esmeralda"] .shell .au-lista li + li { border-top: 1px solid var(--au-line); }
+html[data-visual="esmeralda"] .shell .au-lista small { margin-top: 3px; font-size: 12px; color: var(--vd-texto-2); }
+html[data-visual="esmeralda"] .shell .au-lista .counter {
+  color: var(--vd-menta-texto); background: var(--es-selected); border-radius: 8px; padding: 5px 10px; font-weight: 600;
+}
+html[data-visual="esmeralda"] .shell .au-lista .text-button { flex: none; }
+
+/* Formulários e anúncios: alinhamento, área de leitura e ações consistentes. */
+html[data-visual="esmeralda"] .shell :is(.au-copy, .au-objecoes .form-grid > label, [data-testid="tela-instagram"] .toolbar > label) {
+  display: flex; flex-direction: column; gap: 8px; color: var(--vd-texto-2); font-size: 12px;
+}
+html[data-visual="esmeralda"] .shell [data-testid="tela-instagram"] .toolbar > label { min-width: 180px; max-width: 360px; }
+html[data-visual="esmeralda"] .shell [data-testid="tela-instagram"] .toolbar select { width: 100%; }
+html[data-visual="esmeralda"] .shell .au-rodape { align-items: flex-end; gap: 12px; margin: 18px 0; }
+html[data-visual="esmeralda"] .shell [data-testid="tela-indicacoes"] .au-copy { flex: 1; max-width: 440px; }
+html[data-visual="esmeralda"] .shell .au-objecoes .form-grid {
+  grid-template-columns: minmax(180px, 1fr) minmax(200px, 1.2fr) minmax(140px, .8fr);
+  gap: 18px; align-items: end;
+}
+html[data-visual="esmeralda"] .shell .au-objecoes .form-grid > .au-rodape { grid-column: 1 / -1; margin: 0; }
+html[data-visual="esmeralda"] .shell .au-objecoes .sc-file {
+  flex-direction: row; align-items: center; min-height: 76px; border: 1px dashed var(--es-stroke);
+  border-radius: 12px; padding: 14px; background: var(--vd-chip); color: var(--vd-texto);
+}
+html[data-visual="esmeralda"] .shell .au-objecoes .sc-file:focus-within { outline: 2px solid var(--ring); outline-offset: 3px; }
+html[data-visual="esmeralda"] .shell .au-anuncios { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+html[data-visual="esmeralda"] .shell .au-anuncio { gap: 16px; min-width: 0; }
+html[data-visual="esmeralda"] .shell .au-anuncio .panel-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+html[data-visual="esmeralda"] .shell .au-anuncio h3 { font-size: 17px; line-height: 1.4; font-weight: 600; }
+html[data-visual="esmeralda"] .shell .au-copy textarea { min-height: 190px; line-height: 1.65; font-size: 14px; }
+html[data-visual="esmeralda"] .shell .au-anuncio > .btn { margin-top: auto; }
+html[data-visual="esmeralda"] .shell .au-anuncio :is(textarea, .au-link) { width: 100%; min-width: 0; }
+html[data-visual="esmeralda"] .shell .au-raiox { gap: 24px; }
+html[data-visual="esmeralda"] .shell .au-raiox h3 { font-size: 15px; }
+html[data-visual="esmeralda"] .shell .au-base .sc-seg { display: flex; flex-wrap: wrap; width: fit-content; margin-bottom: 12px; }
+html[data-visual="esmeralda"] .shell .au-prevencao { padding: 12px; border: 1px solid var(--au-line); border-radius: 10px; line-height: 1.6; }
+html[data-visual="esmeralda"] .shell .au-prevencao summary { font-weight: 600; }
+html[data-visual="esmeralda"] .shell .sidebar { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--es-stroke) transparent; }
+@media (max-width: 1320px) {
+  html[data-visual="esmeralda"] .shell .au-anuncios { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html[data-visual="esmeralda"] .shell .au-anuncio:last-child { grid-column: 1 / -1; }
+  html[data-visual="esmeralda"] .shell .au-card { padding-inline: 16px; }
+}
+@media (max-height: 900px) {
+  html[data-visual="esmeralda"] .shell .sidebar { padding-block: 14px 10px; }
+  html[data-visual="esmeralda"] .shell .sidebar .brand { margin-bottom: 12px; }
+  html[data-visual="esmeralda"] .shell .sidebar .nav { gap: 3px; }
+  html[data-visual="esmeralda"] .shell .sidebar .nav button { height: 40px; min-height: 40px; }
+  html[data-visual="esmeralda"] .shell .sidebar .sidebar-bottom { padding-top: 12px; gap: 0; }
+  html[data-visual="esmeralda"] .shell .sidebar-bottom .btn { min-height: 30px; padding-block: 5px; }
+  html[data-visual="esmeralda"] .shell .sidebar .offline { margin-top: 0; padding-block: 8px; }
+  html[data-visual="esmeralda"] .shell .sidebar .user { padding-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-visual="esmeralda"] .shell :is(.au-painel, .au-objecoes, [data-testid="tela-instagram"], [data-testid="tela-conteudo"], [data-testid="tela-indicacoes"]) tbody tr { transition: none; }
+}

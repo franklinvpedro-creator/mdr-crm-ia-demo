@@ -1,0 +1,38 @@
+[
+  {
+    "instagram": "dra.helena.rosmar",
+    "nome": "Dra. Helena Rosmar",
+    "especialidade": "Dermatologia",
+    "cidade": "Vila Aurora",
+    "seguidores": 820,
+    "posts_semana": 0.5,
+    "temas": ["procedimentos", "antes e depois"],
+    "bio": "Médica. Amo minha profissão.",
+    "link_na_bio": false,
+    "destaques": 0
+  },
+  {
+    "instagram": "dr.otavio.pedrafina",
+    "nome": "Dr. Otávio Pedrafina",
+    "especialidade": "Ortopedia",
+    "cidade": "Campina Serena",
+    "seguidores": 4300,
+    "posts_semana": 3,
+    "temas": ["dor no joelho", "rotina do consultório", "dúvidas de pacientes", "bastidores"],
+    "bio": "Ortopedista em Campina Serena. Joelho e quadril. Agende pelo link.",
+    "link_na_bio": true,
+    "destaques": 5
+  },
+  {
+    "instagram": "dra.livia.cascalvo",
+    "nome": "Dra. Lívia Cascalvo",
+    "especialidade": "Ginecologia e obstetrícia",
+    "cidade": "Porto Brisa",
+    "seguidores": 1900,
+    "posts_semana": 1,
+    "temas": ["artigos científicos", "congressos"],
+    "bio": "Ginecologista e obstetra em Porto Brisa.",
+    "link_na_bio": true,
+    "destaques": 1
+  }
+]

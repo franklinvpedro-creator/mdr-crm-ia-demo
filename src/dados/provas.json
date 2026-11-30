@@ -1,0 +1,19 @@
+{
+  "_sobre": "Biblioteca de provas sociais fictícia (reunião de 13/11, item 14). Só títulos e tipos: na versão real, cada item é um arquivo real com autorização registrada. Prova sem autorização não sai.",
+  "provas": [
+    { "id": "PV-01", "tipo": "video", "titulo": "Relato em vídeo sobre a rotina no consultório", "especialidade": "Pediatria", "area": "Consultório", "autorizada": true, "duracao": "1 min 20 s" },
+    { "id": "PV-02", "tipo": "print", "titulo": "Print de conversa com aluna de dermatologia", "especialidade": "Dermatologia", "area": "Agenda", "autorizada": true },
+    { "id": "PV-03", "tipo": "audio", "titulo": "Áudio de aluno da clínica médica sobre a família", "especialidade": "Clínica médica ou MFC", "area": "Rotina", "autorizada": true, "duracao": "48 s" },
+    { "id": "PV-04", "tipo": "video", "titulo": "Vídeo de aluna da ginecologia sobre plantão e consultório", "especialidade": "Ginecologia e obstetrícia", "area": "Plantão", "autorizada": false, "duracao": "2 min" },
+    { "id": "PV-05", "tipo": "print", "titulo": "Print de depoimento da mentoria em grupo", "especialidade": "Todas", "area": "Mentoria", "autorizada": true },
+    { "id": "PV-06", "tipo": "audio", "titulo": "Áudio de aluno da endocrinologia sobre consultório alugado", "especialidade": "Endocrinologia ou nutrologia", "area": "Consultório", "autorizada": true, "duracao": "1 min 05 s" }
+  ],
+  "usos": [
+    { "id": "PVU-L-0026", "lead_id": "L-0026", "em": "2026-11-04T06:06:00-03:00", "autor": "sdr-1", "prova_id": "PV-01" },
+    { "id": "PVU-L-0032", "lead_id": "L-0032", "em": "2026-10-22T06:06:00-03:00", "autor": "sdr-1", "prova_id": "PV-01" },
+    { "id": "PVU-L-0035", "lead_id": "L-0035", "em": "2026-10-30T06:10:00-03:00", "autor": "sdr-1", "prova_id": "PV-06" },
+    { "id": "PVU-L-0044", "lead_id": "L-0044", "em": "2026-10-25T06:20:00-03:00", "autor": "sdr-2", "prova_id": "PV-01" },
+    { "id": "PVU-L-0045", "lead_id": "L-0045", "em": "2026-10-18T08:21:00-03:00", "autor": "sdr-2", "prova_id": "PV-05" },
+    { "id": "PVU-L-0018", "lead_id": "L-0018", "em": "2026-11-02T08:05:00-03:00", "autor": "sdr-1", "prova_id": "PV-05" }
+  ]
+}

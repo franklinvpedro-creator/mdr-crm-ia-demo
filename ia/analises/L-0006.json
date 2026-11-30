@@ -1,0 +1,129 @@
+{
+  "lead_id": "L-0006",
+  "analisado_em": "2026-11-10T11:24:00-03:00",
+  "fatos": {
+    "bant": {
+      "orcamento": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "decisor": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      },
+      "necessidade": {
+        "status": "colhido",
+        "resumo": "Quero montar a carteira particular, mas tô na correria da escala. Não sei por onde começar.",
+        "validado_na_conversa": true,
+        "trecho": "Quero montar a carteira particular, mas tô na correria da escala. Não sei por onde começar."
+      },
+      "prazo": {
+        "status": "nao_colhido",
+        "resumo": "",
+        "validado_na_conversa": false,
+        "trecho": ""
+      }
+    },
+    "decisores": [],
+    "dor": {
+      "texto": "",
+      "trecho": ""
+    },
+    "desejo": {
+      "texto": "Quero montar a carteira particular, mas tô na correria da escala. Não sei por onde começar.",
+      "trecho": "Quero montar a carteira particular, mas tô na correria da escala. Não sei por onde começar."
+    },
+    "objecoes": [],
+    "especialidade": "",
+    "cidade": "",
+    "quem_indicou": {
+      "nome": "",
+      "trecho": ""
+    },
+    "proximo_passo": {
+      "acao": "",
+      "data": "",
+      "trecho": ""
+    }
+  },
+  "sugestao": {
+    "etapa": "",
+    "motivo": "",
+    "confianca": 0.0,
+    "motivo_perda": null,
+    "data_retorno": null,
+    "trecho": ""
+  },
+  "qualidade": [
+    {
+      "item": "velocidade",
+      "resultado": "nao_se_aplica",
+      "observacao": "Calculado pelo relógio dos eventos, fora da análise da IA.",
+      "trecho": ""
+    },
+    {
+      "item": "abertura",
+      "resultado": "fez",
+      "observacao": "Deu espaço ao objetivo do lead.",
+      "trecho": "Felipe, tudo bem? O que te trouxe até o MDR?"
+    },
+    {
+      "item": "bant_validado",
+      "resultado": "nao_fez",
+      "observacao": "A necessidade apareceu; os outros três itens ainda não.",
+      "trecho": "Quero montar a carteira particular, mas tô na correria da escala. Não sei por onde começar."
+    },
+    {
+      "item": "requalificacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "decisores_na_call",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "informacao_correta",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há condição comercial suficiente para comparar com a régua.",
+      "trecho": ""
+    },
+    {
+      "item": "follow_up",
+      "resultado": "nao_fez",
+      "observacao": "Substituir a cobrança vazia por algo ligado à dor e uma pergunta útil.",
+      "trecho": "e aí?"
+    },
+    {
+      "item": "proximo_passo",
+      "resultado": "nao_fez",
+      "observacao": "Combinar data e objetivo para o retorno.",
+      "trecho": "Entendi. Te chamo depois."
+    },
+    {
+      "item": "objecao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "indicacao",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não há evidência suficiente de uma situação aplicável.",
+      "trecho": ""
+    },
+    {
+      "item": "respeito_ao_pare",
+      "resultado": "nao_se_aplica",
+      "observacao": "Não houve pedido de interrupção.",
+      "trecho": ""
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "checks": [
+    [
+      "conversas abre com menu recolhido",
+      true
+    ],
+    [
+      "funil abre com menu aberto",
+      true
+    ],
+    [
+      "menu recolhe sem ocultar navegação acessível",
+      true
+    ],
+    [
+      "navegação funciona com menu recolhido",
+      true
+    ],
+    [
+      "menu expande novamente",
+      true
+    ],
+    [
+      "busca herdada fica visível no painel",
+      true
+    ],
+    [
+      "painel reflete lead pesquisado",
+      true
+    ],
+    [
+      "limpar restaura base completa",
+      true
+    ],
+    [
+      "gráfico troca de entradas para contatos",
+      true
+    ],
+    [
+      "tabela acessível do gráfico abre",
+      true
+    ],
+    [
+      "edição salva antes do reset",
+      true
+    ],
+    [
+      "reset restaura base",
+      true
+    ],
+    [
+      "desfazer reset recupera edição",
+      true
+    ],
+    [
+      "destino igual mostra erro no formulário",
+      true
+    ],
+    [
+      "erro preserva motivo digitado",
+      true
+    ],
+    [
+      "desqualificação exige requalificação com erro inline",
+      true
+    ],
+    [
+      "erro não move o lead",
+      true
+    ],
+    [
+      "mover para agendado abre agenda",
+      true
+    ],
+    [
+      "escolher agendado não altera etapa antes de salvar call",
+      true
+    ],
+    [
+      "cancelar agenda mantém etapa",
+      true
+    ],
+    [
+      "venda sem call mostra orientação inline",
+      true
+    ],
+    [
+      "venda sem call não altera etapa",
+      true
+    ],
+    [
+      "mover call feita pede comparecimento",
+      true
+    ],
+    [
+      "comparecimento não muda sem confirmação",
+      true
+    ],
+    [
+      "confirmar comparecimento move etapa",
+      true
+    ],
+    [
+      "confirmar comparecimento atualiza call",
+      true
+    ],
+    [
+      "venda abre registro financeiro",
+      true
+    ],
+    [
+      "valor começa vazio",
+      true
+    ],
+    [
+      "valor vazio impede pagamento",
+      true
+    ],
+    [
+      "pagamento confirmado move para vendido",
+      true
+    ],
+    [
+      "pagamento registrado na conversa",
+      true
+    ],
+    [
+      "recebido no painel cresce pelo sinal registrado",
+      true
+    ],
+    [
+      "perda começa sem motivo preselecionado",
+      true
+    ],
+    [
+      "perda exige seleção explícita do motivo",
+      true
+    ],
+    [
+      "perda não muda sem motivo",
+      true
+    ],
+    [
+      "card oferece arrastar nativo",
+      true
+    ],
+    [
+      "arrastar abre confirmação no destino",
+      true
+    ],
+    [
+      "arrastar não muda card antes da confirmação",
+      true
+    ],
+    [
+      "confirmar arrasto coloca card na coluna escolhida",
+      true
+    ],
+    [
+      "Conversas 1280 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Conversas 1280 light: selo permanece visível",
+      true
+    ],
+    [
+      "Funil de leads 1280 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Funil de leads 1280 light: selo permanece visível",
+      true
+    ],
+    [
+      "Painel de growth 1280 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Painel de growth 1280 light: selo permanece visível",
+      true
+    ],
+    [
+      "Apresentação 1280 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Apresentação 1280 light: selo permanece visível",
+      true
+    ],
+    [
+      "Conversas 1280 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Conversas 1280 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Funil de leads 1280 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Funil de leads 1280 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Painel de growth 1280 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Painel de growth 1280 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Apresentação 1280 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Apresentação 1280 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Conversas 1440 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Conversas 1440 light: selo permanece visível",
+      true
+    ],
+    [
+      "Funil de leads 1440 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Funil de leads 1440 light: selo permanece visível",
+      true
+    ],
+    [
+      "Painel de growth 1440 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Painel de growth 1440 light: selo permanece visível",
+      true
+    ],
+    [
+      "Apresentação 1440 light: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Apresentação 1440 light: selo permanece visível",
+      true
+    ],
+    [
+      "Conversas 1440 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Conversas 1440 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Funil de leads 1440 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Funil de leads 1440 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Painel de growth 1440 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Painel de growth 1440 dark: selo permanece visível",
+      true
+    ],
+    [
+      "Apresentação 1440 dark: sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "Apresentação 1440 dark: selo permanece visível",
+      true
+    ],
+    [
+      "nenhuma chamada de rede",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": [],
+  "captures": [
+    "docs/regressao-opcoes/esmeralda/prints/1440-dark-sidebar-collapsed.png",
+    "docs/regressao-opcoes/esmeralda/prints/1440-dark-modal-requalificacao.png",
+    "docs/regressao-opcoes/esmeralda/prints/1440-dark-drag-confirmacao.png",
+    "docs/regressao-opcoes/esmeralda/prints/1440-dark-drag-concluido.png"
+  ]
+}

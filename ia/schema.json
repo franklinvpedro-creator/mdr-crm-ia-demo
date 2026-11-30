@@ -1,0 +1,414 @@
+{
+  "type": "object",
+  "properties": {
+    "lead_id": {
+      "type": "string"
+    },
+    "analisado_em": {
+      "type": "string"
+    },
+    "fatos": {
+      "type": "object",
+      "properties": {
+        "bant": {
+          "type": "object",
+          "properties": {
+            "orcamento": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "colhido",
+                    "parcial",
+                    "nao_colhido"
+                  ]
+                },
+                "resumo": {
+                  "type": "string"
+                },
+                "validado_na_conversa": {
+                  "type": "boolean"
+                },
+                "trecho": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "status",
+                "resumo",
+                "validado_na_conversa",
+                "trecho"
+              ],
+              "additionalProperties": false
+            },
+            "decisor": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "colhido",
+                    "parcial",
+                    "nao_colhido"
+                  ]
+                },
+                "resumo": {
+                  "type": "string"
+                },
+                "validado_na_conversa": {
+                  "type": "boolean"
+                },
+                "trecho": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "status",
+                "resumo",
+                "validado_na_conversa",
+                "trecho"
+              ],
+              "additionalProperties": false
+            },
+            "necessidade": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "colhido",
+                    "parcial",
+                    "nao_colhido"
+                  ]
+                },
+                "resumo": {
+                  "type": "string"
+                },
+                "validado_na_conversa": {
+                  "type": "boolean"
+                },
+                "trecho": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "status",
+                "resumo",
+                "validado_na_conversa",
+                "trecho"
+              ],
+              "additionalProperties": false
+            },
+            "prazo": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "colhido",
+                    "parcial",
+                    "nao_colhido"
+                  ]
+                },
+                "resumo": {
+                  "type": "string"
+                },
+                "validado_na_conversa": {
+                  "type": "boolean"
+                },
+                "trecho": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "status",
+                "resumo",
+                "validado_na_conversa",
+                "trecho"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "orcamento",
+            "decisor",
+            "necessidade",
+            "prazo"
+          ],
+          "additionalProperties": false
+        },
+        "decisores": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "papel": {
+                "type": "string",
+                "enum": [
+                  "proprio",
+                  "conjuge",
+                  "pai",
+                  "mae",
+                  "socio",
+                  "outro"
+                ]
+              },
+              "vai_estar_na_call": {
+                "type": "string",
+                "enum": [
+                  "sim",
+                  "nao",
+                  "nao_colhido"
+                ]
+              },
+              "trecho": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "papel",
+              "vai_estar_na_call",
+              "trecho"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "dor": {
+          "type": "object",
+          "properties": {
+            "texto": {
+              "type": "string"
+            },
+            "trecho": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "texto",
+            "trecho"
+          ],
+          "additionalProperties": false
+        },
+        "desejo": {
+          "type": "object",
+          "properties": {
+            "texto": {
+              "type": "string"
+            },
+            "trecho": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "texto",
+            "trecho"
+          ],
+          "additionalProperties": false
+        },
+        "objecoes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tipo": {
+                "type": "string",
+                "enum": [
+                  "preco",
+                  "momento",
+                  "conjuge_socio",
+                  "tempo",
+                  "ja_tentou_agencia",
+                  "confianca",
+                  "outro"
+                ]
+              },
+              "texto": {
+                "type": "string"
+              },
+              "tratada": {
+                "type": "boolean"
+              },
+              "trecho": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "tipo",
+              "texto",
+              "tratada",
+              "trecho"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "especialidade": {
+          "type": "string"
+        },
+        "cidade": {
+          "type": "string"
+        },
+        "quem_indicou": {
+          "type": "object",
+          "properties": {
+            "nome": {
+              "type": "string"
+            },
+            "trecho": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "nome",
+            "trecho"
+          ],
+          "additionalProperties": false
+        },
+        "proximo_passo": {
+          "type": "object",
+          "properties": {
+            "acao": {
+              "type": "string"
+            },
+            "data": {
+              "type": "string"
+            },
+            "trecho": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "acao",
+            "data",
+            "trecho"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "bant",
+        "decisores",
+        "dor",
+        "desejo",
+        "objecoes",
+        "especialidade",
+        "cidade",
+        "quem_indicou",
+        "proximo_passo"
+      ],
+      "additionalProperties": false
+    },
+    "sugestao": {
+      "type": "object",
+      "properties": {
+        "etapa": {
+          "type": "string",
+          "enum": [
+            "",
+            "qualificacao",
+            "perdido",
+            "desqualificado",
+            "agora_nao"
+          ]
+        },
+        "motivo": {
+          "type": "string"
+        },
+        "confianca": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "motivo_perda": {
+          "enum": [
+            null,
+            "preço",
+            "não é o momento",
+            "cônjuge ou sócio",
+            "tempo",
+            "já tentou agência",
+            "não confia",
+            "sumiu",
+            "outro"
+          ]
+        },
+        "data_retorno": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "trecho": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "etapa",
+        "motivo",
+        "confianca",
+        "motivo_perda",
+        "data_retorno",
+        "trecho"
+      ],
+      "additionalProperties": false
+    },
+    "qualidade": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string",
+            "enum": [
+              "velocidade",
+              "abertura",
+              "bant_validado",
+              "requalificacao",
+              "decisores_na_call",
+              "informacao_correta",
+              "follow_up",
+              "proximo_passo",
+              "objecao",
+              "indicacao",
+              "respeito_ao_pare"
+            ]
+          },
+          "resultado": {
+            "type": "string",
+            "enum": [
+              "fez",
+              "parcial",
+              "nao_fez",
+              "nao_se_aplica"
+            ]
+          },
+          "observacao": {
+            "type": "string"
+          },
+          "trecho": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "item",
+          "resultado",
+          "observacao",
+          "trecho"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 11,
+      "maxItems": 11
+    }
+  },
+  "required": [
+    "lead_id",
+    "analisado_em",
+    "fatos",
+    "sugestao",
+    "qualidade"
+  ],
+  "additionalProperties": false,
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Análise de conversa MDR"
+}

@@ -1,0 +1,6 @@
+{
+  "_sobre": "Desfecho simulado das chamadas do discador (reunião de 13/11, item 18). Nada é discado. Quem não está aqui não atende. Os minutos são a duração sugerida de quem atende; a SDR corrige antes de salvar. Leads e números fictícios.",
+  "atendem": { "L-0003": 7, "L-0031": 3, "L-0044": 5 },
+  "caixaPostal": ["L-0022", "L-0025", "L-0009"],
+  "toqueMs": 1400
+}

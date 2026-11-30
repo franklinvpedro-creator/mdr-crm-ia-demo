@@ -1,0 +1,167 @@
+[
+  {
+    "id": "cad-padrao",
+    "nome": "Cadência padrão",
+    "descricao": "Oito toques em 14 dias depois da última mensagem do lead ou do primeiro contato: quatro mensagens e quatro ligações. Nenhum intervalo chega a 7 dias.",
+    "padrao": true,
+    "para_quem": [
+      {
+        "tipo": "funil",
+        "valor": "principal"
+      }
+    ],
+    "abertura": {
+      "canal": "mensagem",
+      "script_id": "s-abertura-whatsapp",
+      "horario": "09:00"
+    },
+    "gatilho": "resposta",
+    "etapas": [
+      {
+        "id": "cad-padrao-d1",
+        "dia": 1,
+        "nome": "Follow-up D1 com valor",
+        "canal": "mensagem",
+        "script_id": "s-followup-d1",
+        "horario": "09:30"
+      },
+      {
+        "id": "cad-padrao-d2",
+        "dia": 2,
+        "nome": "Ligação D2",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "16:00"
+      },
+      {
+        "id": "cad-padrao-d3",
+        "dia": 3,
+        "nome": "Follow-up D3 com caso",
+        "canal": "mensagem",
+        "script_id": "s-followup-d3",
+        "horario": "11:00"
+      },
+      {
+        "id": "cad-padrao-d5",
+        "dia": 5,
+        "nome": "Ligação D5",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "10:30"
+      },
+      {
+        "id": "cad-padrao-d7",
+        "dia": 7,
+        "nome": "Follow-up D7 sim ou não",
+        "canal": "mensagem",
+        "script_id": "s-followup-d7",
+        "horario": "18:00"
+      },
+      {
+        "id": "cad-padrao-d9",
+        "dia": 9,
+        "nome": "Ligação D9",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "11:30"
+      },
+      {
+        "id": "cad-padrao-d11",
+        "dia": 11,
+        "nome": "Ligação D11",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "15:00"
+      },
+      {
+        "id": "cad-padrao-d14",
+        "dia": 14,
+        "nome": "Encerramento respeitoso",
+        "canal": "mensagem",
+        "script_id": "s-followup-d14",
+        "horario": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "cad-noshow",
+    "nome": "Cadência no-show",
+    "descricao": "Começa quando a SDR marca o no-show. Remarcar sem cobrança, ligar no dia seguinte e encerrar com respeito.",
+    "para_quem": [
+      {
+        "tipo": "etapa",
+        "valor": "no-show"
+      }
+    ],
+    "gatilho": "no_show",
+    "etapas": [
+      {
+        "id": "cad-noshow-d0",
+        "dia": 0,
+        "nome": "Remarcar no mesmo dia",
+        "canal": "mensagem",
+        "script_id": "s-no-show",
+        "horario": "19:00"
+      },
+      {
+        "id": "cad-noshow-d1",
+        "dia": 1,
+        "nome": "Ligação para remarcar",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "10:00"
+      },
+      {
+        "id": "cad-noshow-d3",
+        "dia": 3,
+        "nome": "Encerramento respeitoso",
+        "canal": "mensagem",
+        "script_id": "s-followup-d14",
+        "horario": "10:00"
+      }
+    ]
+  },
+  {
+    "id": "cad-reengajamento",
+    "nome": "Reengajamento do banco",
+    "descricao": "Para leads de reativação. Uma pergunta sobre o que mudou, uma ligação e uma saída respeitosa.",
+    "para_quem": [
+      {
+        "tipo": "funil",
+        "valor": "reativacao"
+      }
+    ],
+    "abertura": {
+      "canal": "mensagem",
+      "script_id": "s-reengajamento-banco",
+      "horario": "10:00"
+    },
+    "gatilho": "resposta",
+    "etapas": [
+      {
+        "id": "cad-reeng-d2",
+        "dia": 2,
+        "nome": "Ligação de retomada",
+        "canal": "ligacao",
+        "script_id": "s-ligacao-inicial",
+        "horario": "11:00"
+      },
+      {
+        "id": "cad-reeng-d5",
+        "dia": 5,
+        "nome": "Caso da mesma especialidade",
+        "canal": "mensagem",
+        "script_id": "s-followup-d3",
+        "horario": "10:00"
+      },
+      {
+        "id": "cad-reeng-d10",
+        "dia": 10,
+        "nome": "Encerramento respeitoso",
+        "canal": "mensagem",
+        "script_id": "s-followup-d14",
+        "horario": "10:00"
+      }
+    ]
+  }
+]

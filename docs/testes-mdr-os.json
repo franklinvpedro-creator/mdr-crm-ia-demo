@@ -1,0 +1,166 @@
+{
+  "checks": [
+    [
+      "MDR OS é a primeira aba e abre por padrão",
+      true
+    ],
+    [
+      "Apresentação saiu da navegação",
+      true
+    ],
+    [
+      "padrão é Caio, gestor",
+      true
+    ],
+    [
+      "chat anuncia respostas com aria-live polite",
+      true
+    ],
+    [
+      "resposta de novos esperando bate com badge da Prospecção",
+      true
+    ],
+    [
+      "resposta tem regra recolhida e fonte do relógio",
+      true
+    ],
+    [
+      "botão do funil leva ao Painel",
+      true
+    ],
+    [
+      "histórico persiste ao mudar de aba",
+      true
+    ],
+    [
+      "Shift+Enter quebra a linha sem enviar",
+      true
+    ],
+    [
+      "Enter envia a pergunta imediatamente",
+      true
+    ],
+    [
+      "feedback fica marcado",
+      true
+    ],
+    [
+      "pergunta desconhecida recebe resposta honesta",
+      true
+    ],
+    [
+      "aprovar estratégia coloca em Aprovadas",
+      true
+    ],
+    [
+      "Desfazer remove aprovação e recupera sugestão",
+      true
+    ],
+    [
+      "Desfazer preserva pergunta posterior e permite avaliar",
+      true
+    ],
+    [
+      "Lia não vê o histórico visual nem os aprendizados do gestor",
+      true
+    ],
+    [
+      "SDR recebe aviso transparente sobre as perguntas",
+      true
+    ],
+    [
+      "fila da Lia só mostra leads dela",
+      true
+    ],
+    [
+      "Não contatar fica fora da sugestão de contato",
+      true
+    ],
+    [
+      "comparação individual é restrita ao gestor",
+      true
+    ],
+    [
+      "lead de outra SDR informa apenas a dona",
+      true
+    ],
+    [
+      "dica aprovada aparece no topo da resposta da Lia",
+      true
+    ],
+    [
+      "combinado aprovado aparece para a SDR",
+      true
+    ],
+    [
+      "primeiro contato foi registrado somente na demo",
+      true
+    ],
+    [
+      "resposta ao vivo diminui um após contato em outra aba",
+      true
+    ],
+    [
+      "atalho abre diretamente a biblioteca de objeções",
+      true
+    ],
+    [
+      "MDR OS enxerga a call importada na sessão",
+      true
+    ],
+    [
+      "descartar exige motivo",
+      true
+    ],
+    [
+      "descarte tira a estratégia da fila",
+      true
+    ],
+    [
+      "Desfazer restaura estratégia descartada",
+      true
+    ],
+    [
+      "resposta padrão precisa ser escrita antes de aprovar",
+      true
+    ],
+    [
+      "resposta padrão aprovada responde a lacuna com autoria e data",
+      true
+    ],
+    [
+      "Reiniciar limpa chat e volta ao gestor",
+      true
+    ],
+    [
+      "Reiniciar recupera memória inicial sem aprovações",
+      true
+    ],
+    [
+      "Reiniciar restaura os leads iniciais",
+      true
+    ],
+    [
+      "Reiniciar restaura calls iniciais",
+      true
+    ],
+    [
+      "HTML principal também abre e responde offline",
+      true
+    ],
+    [
+      "modo claro em notebook sem rolagem horizontal da página",
+      true
+    ],
+    [
+      "sem erro no console",
+      true
+    ],
+    [
+      "nenhuma requisição de rede",
+      true
+    ]
+  ],
+  "errors": [],
+  "requests": []
+}

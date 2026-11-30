@@ -1,0 +1,5 @@
+[
+  { "codigo": "ana", "nome": "Dra. Ana Lírio", "especialidade": "Dermatologia", "desde": "2026-03-10" },
+  { "codigo": "rui", "nome": "Dr. Rui Albuquerdo", "especialidade": "Ortopedia", "desde": "2026-05-02" },
+  { "codigo": "lis", "nome": "Dra. Lis Monteclaro", "especialidade": "Pediatria", "desde": "2026-08-20" }
+]
